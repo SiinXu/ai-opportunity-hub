@@ -538,7 +538,7 @@ def main():
         done(f'digest {ds}: already published; nothing to do (idempotent)', changed=0, date=ds)
     data = json.load(open(os.path.join(S, 'data/items.json'), encoding='utf-8'))
     tr = Tr(); RW = rewrites_for(ds)
-    print('llm rewrite:', 'enabled' if digest_llm.key() else 'off (no DIGEST_LLM_API_KEY / OPENAI_API_KEY)', '· editor rewrites:', len(RW))
+    print('llm rewrite:', 'enabled' if digest_llm.key() else 'off (deterministic default; set DIGEST_ALLOW_LLM=1 to opt in)', '· editor rewrites:', len(RW))
 
     if exists:   # forced in-place rebuild of an existing issue: keep its selection and metadata
         if not old or not old.get('auto'): done(f'digest {ds}: --force only rebuilds auto-generated issues (hand-made issue left untouched)', changed=0, date=ds)

@@ -1,13 +1,20 @@
 name: refresh-feed
+# Why not */15: GitHub Actions often delays or drops high-frequency schedules, and this
+# job previously shared a concurrency group with daily-digest (timeout 60–90 min,
+# cancel-in-progress: false), so runs queued and effectively landed about every 8 hours.
+# Hourly cron is honoured more reliably and meets the "at least hourly" rule.
 on:
-  schedule: [{cron: "*/15 * * * *"}]   # every 15 minutes
+  schedule:
+    - cron: "17 * * * *"
   workflow_dispatch:
 permissions: {contents: write}
-concurrency: {group: refresh-feed, cancel-in-progress: false}
+concurrency:
+  group: radar-refresh
+  cancel-in-progress: false
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,17 +34,27 @@ jobs:
               if p: P.install_from_path(p.download()); print('installed',a,b)
               else: print('missing',a,b)
           PY
-      - name: Refresh feed
-        run: python3 scripts/refresh.py
+      - name: Refresh feed (retry, keep last good items.json on failure)
         env: {GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
+        run: |
+          set -e
+          cp -f site/data/items.json /tmp/items.json.bak || true
+          ok=0
+          for i in 1 2 3; do
+            if python3 scripts/refresh.py; then ok=1; break; fi
+            echo "refresh attempt $i failed"
+            if [ -f /tmp/items.json.bak ]; then cp -f /tmp/items.json.bak site/data/items.json; fi
+            sleep $((i*20))
+          done
+          if [ "$ok" != 1 ]; then echo "refresh failed after retries; last good items.json kept" >&2; exit 1; fi
       - name: Commit
         id: commit
         run: |
           git config user.name "XU SIYIN"; git config user.email sinxu.xsy@gmail.com
           git add site/data/items.json scripts/i18n_cache.json
-          if git diff --cached --quiet; then echo "changed=0" >> $GITHUB_OUTPUT; else git commit -m "chore: daily feed refresh $(date -u +%F)" && git push && echo "changed=1" >> $GITHUB_OUTPUT; fi
+          if git diff --cached --quiet; then echo "changed=0" >> $GITHUB_OUTPUT; else git commit -m "chore: hourly feed refresh $(date -u +%F-%H%M)" && git push && echo "changed=1" >> $GITHUB_OUTPUT; fi
       - name: Publish site/ to gh-pages
-        if: steps.commit.outputs.changed == '1'
+        if: steps.commit.outputs.changed == '1' && github.ref == 'refs/heads/main'
         run: |
           python3 scripts/split_data.py   # slim per-locale feed + latest digest for the home page (not committed)
           cd site && git init -q -b gh-pages && git add -A

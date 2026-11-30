@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Optional LLM rewrite for digest items (OpenAI-compatible chat completions API, stdlib only).
 
-Enabled only when a key is present:  DIGEST_LLM_API_KEY  (or OPENAI_API_KEY)
+Enabled only when DIGEST_ALLOW_LLM=1 AND a key is present (DIGEST_LLM_API_KEY or OPENAI_API_KEY). Off by default.
 Optional: DIGEST_LLM_BASE_URL (default https://api.openai.com/v1), DIGEST_LLM_MODEL (default gpt-4o-mini).
 Without a key, or on any error / failed check, rewrite() returns None and the item falls back to summary + excerpt
 (marked not rewritten); the run is never blocked.
@@ -14,7 +14,15 @@ Checks on every rewrite (also applied to editor-written rewrites in scripts/dige
 import json, os, re, urllib.request
 HAN = re.compile(r'[\u3400-\u9fff\uf900-\ufaff]'); KANA = re.compile(r'[\u3040-\u30ff]')
 
-def key(): return os.environ.get('DIGEST_LLM_API_KEY') or os.environ.get('OPENAI_API_KEY') or ''
+def _flag(name):
+    return (os.environ.get(name) or '').strip().lower() in ('1', 'true', 'yes', 'on')
+
+def key():
+    # Default path is deterministic (summary + excerpt). A key is used only when
+    # DIGEST_ALLOW_LLM is explicitly enabled; leftover OPENAI_API_KEY alone is ignored.
+    if not _flag('DIGEST_ALLOW_LLM'):
+        return ''
+    return os.environ.get('DIGEST_LLM_API_KEY') or os.environ.get('OPENAI_API_KEY') or ''
 
 PROMPT = """You write for OPC Radar, a daily digest for indie developers, designers and one-person companies.
 Rewrite the SOURCE below as an original short article in our own voice, then give our opinion.
