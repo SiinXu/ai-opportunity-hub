@@ -1,6 +1,281 @@
 {
- "latest": "2026-11-29",
+ "latest": "2026-11-30",
  "digests": [
+  {
+   "date": "2026-11-30",
+   "path": "digest/2026-11-30/",
+   "title": {
+    "zh-Hans": "早间技术热点 · 2026-11-30",
+    "en": "Morning tech digest · 2026-11-30",
+    "zh-Hant": "早間技術熱點 · 2026-11-30"
+   },
+   "lede": {
+    "zh-Hans": "上海时间早间例行简报：MIT 一场密码学研讨会的日程删掉了“理解 Anthropic 的结果”，21 位密码学家成立事件审查组，AI 破解密码的传闻升温但未经证实；Google Antigravity 的自定义代理按 4 倍速度消耗配额，Google 称是有意为之；“用 Gemini 被封号”的恐慌让人重新审视 Google 账号这个单点故障；欧盟规则让小服务商卖不了 1 欧元邮箱；Nvidia 本周面临盗版书指控、走私案汇总和国会质询；约 20 亿条凭据裸奔等泄露事件；让 AI 代理直接改权重植入后门的论文；过半 WordPress 站点 1 月起跑在已停止支持的 PHP 上，以及面向普通人和小商家的可执行方向。",
+    "en": "Morning brief (Asia/Shanghai): an MIT cryptography workshop renamed its “Understanding the Anthropic results” panel and 21 cryptographers launched an incident review group, as unverified rumours of AI cracking cryptography spread; Google Antigravity charges custom agents quota at four times the rate and says this is intentional; the “banned for using Gemini” scare puts the Google account as a single point of failure back in focus; EU rules stop a small provider from selling a €1 inbox; Nvidia faces a pirated-books complaint, a tally of smuggling cases and Congress this week; a database of about 2 billion credentials left open and other breaches; a paper on AI agents planting backdoors by editing weights directly; more than half of WordPress sites will run unsupported PHP from January; and ideas ordinary people and small businesses can use.",
+    "zh-Hant": "上海時間早間例行簡報：MIT 一場密碼學研討會的日程刪掉了“理解 Anthropic 的結果”，21 位密碼學家成立事件審查組，AI 破解密碼的傳聞升溫但未經證實；Google Antigravity 的自定義代理按 4 倍速度消耗配額，Google 稱是有意為之；“用 Gemini 被封號”的恐慌讓人重新審視 Google 賬號這個單點故障；歐盟規則讓小服務商賣不了 1 歐元郵箱；Nvidia 本週面臨盜版書指控、走私案彙總和國會質詢；約 20 億條憑據裸奔等洩露事件；讓 AI 代理直接改權重植入後門的論文；過半 WordPress 站點 1 月起跑在已停止支援的 PHP 上，以及面向普通人和小商家的可執行方向。"
+   },
+   "top": [
+    {
+     "title": {
+      "zh-Hans": "AI 破解密码的传闻升温：MIT 研讨会日程删掉“理解 Anthropic 的结果”，21 位密码学家成立事件审查组",
+      "en": "Rumours of AI cracking cryptography grow: an MIT workshop drops “Understanding the Anthropic results” from its schedule, and 21 cryptographers form an incident review group",
+      "zh-Hant": "AI 破解密碼的傳聞升溫：MIT 研討會日程刪掉“理解 Anthropic 的結果”，21 位密碼學家成立事件審查組"
+     },
+     "summary": {
+      "zh-Hans": "本周末 X 上关于“AI 实验室攻破 RSA”的说法越传越多。能核实的部分：MIT 一场以格密码为主题的研讨会（Lattice Frontier）把日程网站放在 GitHub 上，11 月 29 日的一次提交把一场 30 分钟专题讨论的标题从“Understanding the Anthropic results”（理解 Anthropic 的结果）改成了“Discussion”（HN 约 260 分、151 条评论）。新上线的“密码学事件审查组”（CIRG）网站列出 21 位成员，包括 Dan Boneh、Matthew Green、Nadia Heninger、Chris Peikert、Vinod Vaikuntanathan 等，说要帮助各方处理密码分析突破的披露、沟通和应对，目前只有一条“即将发布的声明”（HN 约 162 分）。Vaikuntanathan 在 X 上说，社交媒体上的猜测有的被夸大、有的完全错误，应该讨论怎样在 AI 时代给密码学打牢基础。Scott Aaronson 11 月 27 日的博文半开玩笑地写道，他掌握的具体信息是实验室很快会发布理论密码分析上的重大突破，但不会给现有已部署的密码系统带来迫在眉睫的危险，更吓人的说法只是传闻。Andrew Curran 在 X 上的长帖（HN 约 121 分）推测是格密码相关进展。Anthropic 尚未公开说明，以上推测都未经证实，不必据此做恐慌性操作。X 话题摘要（由 X 自动生成，未经独立核实）也在讨论。",
+      "en": "Claims on X that “AI labs have broken RSA” spread over the weekend. What can be checked: an MIT workshop on lattice cryptography (Lattice Frontier) keeps its schedule site on GitHub, and a commit on 29 November renamed a 30-minute panel from “Understanding the Anthropic results” to “Discussion” (about 260 points and 151 comments on HN). A new Cryptography Incident Review Group (CIRG) site lists 21 members, including Dan Boneh, Matthew Green, Nadia Heninger, Chris Peikert and Vinod Vaikuntanathan, says it will help with disclosing a cryptanalytic break, communicating with those affected and planning a response, and so far shows only a “forthcoming statement” (about 162 points on HN). Vaikuntanathan wrote on X that some of the speculation on social media is blown up and some is flat out wrong, and that the question is how to put cryptography on firm foundations in the age of AI. In a half-joking post on 27 November, Scott Aaronson wrote that his specific information is that the labs will soon release a major breakthrough in theoretical cryptanalysis that will not lead to imminent danger for any currently deployed cryptosystem, and that scarier claims are only rumours. A long post on X by Andrew Curran (about 121 points on HN) guesses it involves lattice cryptanalysis. Anthropic has said nothing publicly; all of this is unconfirmed and no reason for panic. An X topic summary (generated automatically by X, not independently verified) is also covering it.",
+      "zh-Hant": "本週末 X 上關於“AI 實驗室攻破 RSA”的說法越傳越多。能核實的部分：MIT 一場以格密碼為主題的研討會（Lattice Frontier）把日程網站放在 GitHub 上，11 月 29 日的一次提交把一場 30 分鐘專題討論的標題從“Understanding the Anthropic results”（理解 Anthropic 的結果）改成了“Discussion”（HN 約 260 分、151 條評論）。新上線的“密碼學事件審查組”（CIRG）網站列出 21 位成員，包括 Dan Boneh、Matthew Green、Nadia Heninger、Chris Peikert、Vinod Vaikuntanathan 等，說要幫助各方處理密碼分析突破的披露、溝通和應對，目前只有一條“即將釋出的宣告”（HN 約 162 分）。Vaikuntanathan 在 X 上說，社交媒體上的猜測有的被誇大、有的完全錯誤，應該討論怎樣在 AI 時代給密碼學打牢基礎。Scott Aaronson 11 月 27 日的博文半開玩笑地寫道，他掌握的具體資訊是實驗室很快會發布理論密碼分析上的重大突破，但不會給現有已部署的密碼系統帶來迫在眉睫的危險，更嚇人的說法只是傳聞。Andrew Curran 在 X 上的長帖（HN 約 121 分）推測是格密碼相關進展。Anthropic 尚未公開說明，以上推測都未經證實，不必據此做恐慌性操作。X 話題摘要（由 X 自動生成，未經獨立核實）也在討論。"
+     },
+     "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+     "extra": [
+      "https://cirg.org/",
+      "https://x.com/Vinod_MIT/status/2127039884200468856",
+      "https://scottaaronson.blog/?p=10387",
+      "https://x.com/AndrewCurran_/status/2127127873802911864",
+      "https://news.ycombinator.com/item?id=50692564",
+      "https://news.ycombinator.com/item?id=50683945",
+      "https://x.com/i/trending/2126923881332330798"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "Google Antigravity CLI 的自定义代理按 4 倍速度消耗配额，Google 回应“有意为之”",
+      "en": "Google Antigravity CLI charges custom agents quota four times faster, and Google says it is intentional",
+      "zh-Hant": "Google Antigravity CLI 的自定義代理按 4 倍速度消耗配額，Google 回應“有意為之”"
+     },
+     "summary": {
+      "zh-Hans": "一位用户在 antigravity-cli 仓库报告：从 1.5.17 版起，用 agy acp --agent 运行自定义代理时，每个 token 消耗的 Gemini 周配额和 5 小时配额正好是 1.5.16 的 4.00 倍，而默认代理在两个版本里消耗相同，版本说明里没有提到。他附了完整的复现脚本：按 Gemini 4 Neon 的 API 价格换算，一个周配额百分点对应的用量从约 6 美元降到约 1.5 美元。Google 协作者回复说这是有意的，不是回归：自定义代理（.agents/agents/*、插件代理及其子代理）按“自定义代理请求”计费，消耗配额更快，默认代理和内置代理不变；想按标准速度，就不加 --agent，把指令放进 AGENTS.md、GEMINI.md 或技能里。issue 已关闭，抓取时有 45 条评论，多人说 5 小时配额几十分钟就用完，也有人指出 Antigravity 官方博客此前推荐用自定义代理来节省上下文和 token。HN 约 585 分、291 条评论。",
+      "en": "A user reported in the antigravity-cli repository that, starting with version 1.5.17, running a custom agent with agy acp --agent uses exactly 4.00 times as much Gemini weekly and 5-hour quota per token as version 1.5.16, while the default agent uses the same amount in both versions, and the release notes do not mention it. The report includes a full reproduction script: at Gemini 4 Neon API prices, one percentage point of weekly quota drops from about $6 of usage to about $1.50. A Google collaborator replied that this is intentional, not a regression: conversations run by a custom agent (.agents/agents/*, plugin agents and their subagents) are billed as custom-agent requests and draw quota faster, while the default and built-in agents are unchanged; for the standard rate, run without --agent and put instructions in AGENTS.md, GEMINI.md or skills. The issue is closed and had 45 comments when fetched; several people say their 5-hour quota now runs out in minutes, and others point out that Antigravity’s own blog recommended custom agents to save context and tokens. About 585 points and 291 comments on HN.",
+      "zh-Hant": "一位使用者在 antigravity-cli 倉庫報告：從 1.5.17 版起，用 agy acp --agent 執行自定義代理時，每個 token 消耗的 Gemini 周配額和 5 小時配額正好是 1.5.16 的 4.00 倍，而預設代理在兩個版本里消耗相同，版本說明裡沒有提到。他附了完整的復現指令碼：按 Gemini 4 Neon 的 API 價格換算，一個周配額百分點對應的用量從約 6 美元降到約 1.5 美元。Google 協作者回復說這是有意的，不是迴歸：自定義代理（.agents/agents/*、外掛代理及其子代理）按“自定義代理請求”計費，消耗配額更快，預設代理和內建代理不變；想按標準速度，就不加 --agent，把指令放進 AGENTS.md、GEMINI.md 或技能裡。issue 已關閉，抓取時有 45 條評論，多人說 5 小時配額幾十分鐘就用完，也有人指出 Antigravity 官方部落格此前推薦用自定義代理來節省上下文和 token。HN 約 585 分、291 條評論。"
+     },
+     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50686688"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "“用 Gemini 被封号”的恐慌：Google 账号成了单点故障",
+      "en": "The “banned for using Gemini” scare: the Google account as a single point of failure",
+      "zh-Hant": "“用 Gemini 被封號”的恐慌：Google 賬號成了單點故障"
+     },
+     "summary": {
+      "zh-Hans": "11 月 28 日一位用户在 X 上发帖说自己的 Google 账号被封。开发者 Jon Klaric 转发时写道，他用了近 20 年 Gmail，如果 Gemini 相关的封号波及整个账号，会毁掉他的日常生活和收入，要求 Google 限制封号的影响范围、写清规则、减少误判（HN 约 555 分、355 条评论）。据 X 话题摘要（由 X 自动生成，未经独立核实），当事人随后说账号已恢复，原因是账号长期不活跃又激活了赠送的试用，触发了反欺诈系统，与使用 Antigravity 无关，Google 员工也出面说明；Gergely Orosz 等人借此提醒，一个 Google 账号绑着邮箱、照片、支付和大量“用 Google 登录”，应该准备自有域名邮箱、定期导出数据、给 AI 工具单独开账号。一个整理账号被封后恢复步骤的网站 bannedfromgoogle.com 也上了 HN（约 123 分）。",
+      "en": "On 28 November a user posted on X that their Google account had been banned. Developer Jon Klaric quoted it, writing that after nearly 20 years on Gmail, a Gemini-related ban that took down his whole account would wreck his daily life and income, and asking Google to limit the blast radius of bans, spell out the rules and cut false positives (about 555 points and 355 comments on HN). According to an X topic summary (generated automatically by X, not independently verified), the user later said the account was restored and that the cause was long inactivity plus activating a gifted trial, which tripped fraud detection and had nothing to do with using Antigravity, and Google staff explained the same; Gergely Orosz and others used it as a reminder that one Google account holds email, photos, payments and many “Sign in with Google” logins, so people should keep a custom-domain address, export their data regularly and use a separate account for AI tools. bannedfromgoogle.com, a site collecting recovery steps for banned accounts, also reached HN (about 123 points).",
+      "zh-Hant": "11 月 28 日一位使用者在 X 上發帖說自己的 Google 賬號被封。開發者 Jon Klaric 轉發時寫道，他用了近 20 年 Gmail，如果 Gemini 相關的封號波及整個賬號，會毀掉他的日常生活和收入，要求 Google 限制封號的影響範圍、寫清規則、減少誤判（HN 約 555 分、355 條評論）。據 X 話題摘要（由 X 自動生成，未經獨立核實），當事人隨後說賬號已恢復，原因是賬號長期不活躍又啟用了贈送的試用，觸發了反欺詐系統，與使用 Antigravity 無關，Google 員工也出面說明；Gergely Orosz 等人藉此提醒，一個 Google 賬號綁著郵箱、照片、支付和大量“用 Google 登入”，應該準備自有域名郵箱、定期匯出資料、給 AI 工具單獨開賬號。一個整理賬號被封后恢復步驟的網站 bannedfromgoogle.com 也上了 HN（約 123 分）。"
+     },
+     "url": "https://x.com/complex_maths/status/2126864616538165581",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50687973",
+      "https://x.com/i/trending/2126843912824459607",
+      "https://x.com/i/trending/2127183530966831453",
+      "https://bannedfromgoogle.com/",
+      "https://news.ycombinator.com/item?id=50693315"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "1 欧元的邮箱为什么卖不了：欧盟 NIS2 让小服务商要在 25 个国家分别注册",
+      "en": "Why a €1 email inbox cannot be sold: EU NIS2 rules would make a small provider register in 25 countries",
+      "zh-Hant": "1 歐元的郵箱為什麼賣不了：歐盟 NIS2 讓小服務商要在 25 個國家分別註冊"
+     },
+     "summary": {
+      "zh-Hans": "奥地利 Ghost 托管商 Magic Pages 的创始人 Jannis 想给客户卖每月 1 欧元的自有域名邮箱：开源邮件服务器 Stalwart 已经在 Hetzner 上跑起来，mail-tester 测试 10 分满分，客户调查里有 23 人愿意每月付 1 到 3 欧元。但他发现，欧盟《电子通信法典》从 2020 年 12 月起把电子邮件算作“公共电子通信服务”，NIS2 网络安全指令对这类服务商不论规模一律适用；更麻烦的是第 26 条：电信类服务商要受每个提供服务的成员国管辖，而不是只对本国监管机构负责。Magic Pages 的客户分布在 25 个欧盟国家，卖出第一个邮箱就意味着要在 25 个国家分别注册、分别报告安全事件。他说自己愿意准备安全文档（大约一天的工作量），但重复注册对大公司无关痛痒，却把欧洲本土的小型替代方案挡在门外；他翻了立法记录，没有找到有人刻意这样设计的证据。HN 约 623 分、301 条评论，是今天分数最高的帖子。",
+      "en": "Jannis, founder of the Austrian Ghost host Magic Pages, wanted to sell customers custom-domain inboxes for €1 a month: the open-source Stalwart mail server was already running at Hetzner, mail-tester scored it 10 out of 10, and 23 customers in a survey said they would pay €1 to €3 a month. Then he found that since December 2020 the European Electronic Communications Code counts email as a “publicly available electronic communications service”, that the NIS2 cybersecurity directive covers such providers regardless of size, and, worse, that Article 26 puts telecom-type providers under the jurisdiction of every member state where they provide the service rather than only their home regulator. Magic Pages has customers in 25 EU countries, so selling the first inbox would mean registering and reporting incidents separately in 25 countries. He says he would happily do the security paperwork, about a day of work, but the repeated registrations barely touch big companies while shutting out the small European alternatives; he went through the legislative history and found no sign that anyone chose this on purpose. About 623 points and 301 comments on HN, the top post of the day.",
+      "zh-Hant": "奧地利 Ghost 託管商 Magic Pages 的創始人 Jannis 想給客戶賣每月 1 歐元的自有域名郵箱：開源郵件伺服器 Stalwart 已經在 Hetzner 上跑起來，mail-tester 測試 10 分滿分，客戶調查裡有 23 人願意每月付 1 到 3 歐元。但他發現，歐盟《電子通訊法典》從 2020 年 12 月起把電子郵件算作“公共電子通訊服務”，NIS2 網路安全指令對這類服務商不論規模一律適用；更麻煩的是第 26 條：電信類服務商要受每個提供服務的成員國管轄，而不是隻對本國監管機構負責。Magic Pages 的客戶分佈在 25 個歐盟國家，賣出第一個郵箱就意味著要在 25 個國家分別註冊、分別報告安全事件。他說自己願意準備安全文件（大約一天的工作量），但重複註冊對大公司無關痛癢，卻把歐洲本土的小型替代方案擋在門外；他翻了立法記錄，沒有找到有人刻意這樣設計的證據。HN 約 623 分、301 條評論，是今天分數最高的帖子。"
+     },
+     "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50690685"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "Nvidia 本周三线承压：盗版书“做种”指控、芯片走私案汇总、黄仁勋赴国会",
+      "en": "Nvidia under pressure on three fronts this week: a book “seeding” claim, a tally of smuggling cases and Jensen Huang before Congress",
+      "zh-Hant": "Nvidia 本週三線承壓：盜版書“做種”指控、晶片走私案彙總、黃仁勳赴國會"
+     },
+     "summary": {
+      "zh-Hans": "TorrentFreak 报道，起诉 Nvidia 用盗版书训练 AI 的作家集体诉讼提交了第二次修改的起诉状：作家方根据 Nvidia 交出的下载代码称，Nvidia 用 aria2c 和 put.io 从 Anna’s Archive、LibGen 等影子图书馆下载时没有完全关闭上传，也就是“做种”分享了盗版书（这一点是“基于信息和信念”的指控）；还称 Nvidia 在一个 2.5 亿页的“PDF 提取项目”里把这些书分享给了 Adobe 等合作方（HN 约 292 分）。AI Lately 汇总了过去一年的四起联邦案件：检方共起诉 11 人，涉及约 9.74 亿美元被转运到中国的 Nvidia 芯片和服务器，套路都是空壳公司买货、伪造文件、经东南亚港口中转（HN 约 196 分）。The Verge 报道，黄仁勋本周二将闭门接受众议院三个委员会的质询，周四出席参议院银行委员会的公开听证，问题包括芯片经中间商流向中国。",
+      "en": "TorrentFreak reports that authors suing Nvidia for training AI on pirated books have filed a second amended complaint. Based on download code Nvidia handed over, they say Nvidia did not fully disable uploading when it used aria2c and put.io to download from shadow libraries such as Anna’s Archive and LibGen, meaning it “seeded” pirated books (a claim made “on information and belief”), and that it shared the books with partners including Adobe through a 250-million-page “PDF Extraction Project” (about 292 points on HN). AI Lately tallies four federal cases from the past year in which prosecutors charged 11 people over roughly $974 million in Nvidia chips and servers diverted to China, all following the same pattern: a shell company buys the hardware, forged papers hide the buyer, and the boxes pass through a Southeast Asian port (about 196 points on HN). The Verge reports that Jensen Huang will be questioned behind closed doors by three House committees on Tuesday and face a public Senate Banking Committee hearing on Thursday, including on chips reaching China through intermediaries.",
+      "zh-Hant": "TorrentFreak 報道，起訴 Nvidia 用盜版書訓練 AI 的作家集體訴訟提交了第二次修改的起訴狀：作家方根據 Nvidia 交出的下載程式碼稱，Nvidia 用 aria2c 和 put.io 從 Anna’s Archive、LibGen 等影子圖書館下載時沒有完全關閉上傳，也就是“做種”分享了盜版書（這一點是“基於資訊和信念”的指控）；還稱 Nvidia 在一個 2.5 億頁的“PDF 提取專案”裡把這些書分享給了 Adobe 等合作方（HN 約 292 分）。AI Lately 彙總了過去一年的四起聯邦案件：檢方共起訴 11 人，涉及約 9.74 億美元被轉運到中國的 Nvidia 晶片和伺服器，套路都是空殼公司買貨、偽造檔案、經東南亞港口中轉（HN 約 196 分）。The Verge 報道，黃仁勳本週二將閉門接受眾議院三個委員會的質詢，週四出席參議院銀行委員會的公開聽證，問題包括晶片經中間商流向中國。"
+     },
+     "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+     "extra": [
+      "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "https://news.ycombinator.com/item?id=50689389",
+      "https://news.ycombinator.com/item?id=50690625"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "泄露汇总：约 20 亿条凭据公开裸奔，RuneScape 被入侵，KARTE 平台波及 570 家日本企业",
+      "en": "Breach round-up: about 2 billion credentials left open, RuneScape hacked, and the KARTE breach reaches 570 Japanese companies",
+      "zh-Hant": "洩露彙總：約 20 億條憑據公開裸奔，RuneScape 被入侵，KARTE 平臺波及 570 家日本企業"
+     },
+     "summary": {
+      "zh-Hans": "安全研究员 Jeremiah Fowler 在 ExpressVPN 发布的报告说，他发现一个既没设密码也没加密的公开数据库，里面约有 20 亿条凭据，包括邮箱、用户名和密码，抽查的样本里还有浏览器保存的密码、cookie、会话令牌和设备信息，像是窃密木马收集的日志，共 8,471 个文件夹，部分按国家分类；他说这是他发现过的最大一批凭据（HN 约 178 分）。The Verge 报道，RuneScape 开发商 Jagex 确认系统被入侵，数百万玩家的邮箱以及可能的哈希密码和验证器信息被暴露；验证器 App 两步验证被临时停用，改用邮件验证，官方建议所有玩家立即改密码。BleepingComputer 报道，New Balance 日本因营销分析平台 KARTE（PLAID 公司）被入侵，泄露 374 万条顾客记录（含生日、购买商品和 12 万个哈希邮箱，不含姓名和信用卡）；PLAID 11 月 20 日的更新说受影响的企业共 570 家。",
+      "en": "In a report published by ExpressVPN, security researcher Jeremiah Fowler says he found a public database with no password and no encryption holding about 2 billion credentials, including email addresses, usernames and passwords; the sample he reviewed also had saved browser passwords, cookies, session tokens and device details that look like infostealer logs, in 8,471 folders, some sorted by country, and he calls it the largest collection of credentials he has found (about 178 points on HN). The Verge reports that RuneScape developer Jagex confirmed a breach exposing millions of players’ email addresses and possibly hashed passwords and authenticator data; authenticator-app two-factor has been temporarily switched off in favour of email codes, and all players are told to change their passwords now. BleepingComputer reports that New Balance Japan lost 3.74 million customer records, including birth dates, purchased products and 120,000 hashed email addresses but no names or card numbers, through a breach of the marketing analytics platform KARTE from PLAID; a PLAID update on 20 November put the number of affected companies at 570.",
+      "zh-Hant": "安全研究員 Jeremiah Fowler 在 ExpressVPN 釋出的報告說，他發現一個既沒設密碼也沒加密的公開資料庫，裡面約有 20 億條憑據，包括郵箱、使用者名稱和密碼，抽查的樣本里還有瀏覽器儲存的密碼、cookie、會話令牌和裝置資訊，像是竊密木馬收集的日誌，共 8,471 個資料夾，部分按國家分類；他說這是他發現過的最大一批憑據（HN 約 178 分）。The Verge 報道，RuneScape 開發商 Jagex 確認系統被入侵，數百萬玩家的郵箱以及可能的雜湊密碼和驗證器資訊被暴露；驗證器 App 兩步驗證被臨時停用，改用郵件驗證，官方建議所有玩家立即改密碼。BleepingComputer 報道，New Balance 日本因營銷分析平臺 KARTE（PLAID 公司）被入侵，洩露 374 萬條顧客記錄（含生日、購買商品和 12 萬個雜湊郵箱，不含姓名和信用卡）；PLAID 11 月 20 日的更新說受影響的企業共 570 家。"
+     },
+     "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+     "extra": [
+      "https://www.theverge.com/tech/1045947/runescape-breach",
+      "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "https://news.ycombinator.com/item?id=50690043"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "TrojanMaxxing：让 AI 代理直接改权重，给视觉语言模型植入后门",
+      "en": "TrojanMaxxing: AI agents edit weights directly to plant backdoors in vision-language models",
+      "zh-Hant": "TrojanMaxxing：讓 AI 代理直接改權重，給視覺語言模型植入後門"
+     },
+     "summary": {
+      "zh-Hans": "一篇 11 月 20 日提交到 arXiv、今天上 HN 的论文（约 183 分、67 条评论）把后门攻击当成“权重空间编程”任务：只给一个自然语言目标，让 Claude Opus 5.5 和 Mythos 5.2 代理去检查视觉语言模型的权重、做定点修改，并一起设计一个肉眼难以察觉的视觉触发图案，全程不需要训练或梯度优化。论文报告，在内容审核任务上攻击成功率 93% 到 100%，OCR 任务 78% 到 100%，正常准确率基本不受影响。作者认为最值得警惕的是，植入后门只需要“让代理去做”。这意味着从第三方拿到的微调模型，只看评测分数不足以判断有没有被动过手脚。",
+      "en": "A paper submitted to arXiv on 20 November that reached HN today (about 183 points and 67 comments) treats backdooring as a “weight-space programming” task: given only a natural-language goal, Claude Opus 5.5 and Mythos 5.2 agents inspect a vision-language model’s weights, make targeted edits and co-design a visual trigger that is hard to notice, with no training or gradient optimisation at all. The paper reports attack success rates of 93% to 100% on content moderation and 78% to 100% on OCR while clean accuracy is largely unchanged. The authors say the most worrying part is that planting a backdoor takes nothing more than asking an agent to do it. In practice, benchmark scores alone cannot tell you whether a fine-tuned model from a third party has been tampered with.",
+      "zh-Hant": "一篇 11 月 20 日提交到 arXiv、今天上 HN 的論文（約 183 分、67 條評論）把後門攻擊當成“權重空間程式設計”任務：只給一個自然語言目標，讓 Claude Opus 5.5 和 Mythos 5.2 代理去檢查視覺語言模型的權重、做定點修改，並一起設計一個肉眼難以察覺的視覺觸發圖案，全程不需要訓練或梯度最佳化。論文報告，在內容稽核任務上攻擊成功率 93% 到 100%，OCR 任務 78% 到 100%，正常準確率基本不受影響。作者認為最值得警惕的是，植入後門只需要“讓代理去做”。這意味著從第三方拿到的微調模型，只看評測分數不足以判斷有沒有被動過手腳。"
+     },
+     "url": "https://arxiv.org/abs/2611.27425",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50689903"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "过半自托管 WordPress 站点 1 月起跑在已停止支持的 PHP 上",
+      "en": "More than half of self-hosted WordPress sites will run unsupported PHP from January",
+      "zh-Hant": "過半自託管 WordPress 站點 1 月起跑在已停止支援的 PHP 上"
+     },
+     "summary": {
+      "zh-Hans": "Adam Greenough 整理了 WordPress.org 自 2015 年以来的 PHP 版本统计（11 月 28 日核对）：31% 的站点已经在跑 PHP 官方不再修复的版本，PHP 8.2 在 12 月 31 日停止支持后，这一比例会升到 53%；PHP 7.4 停止修复已经四年，仍占 14%，比 PHP 8.4 还多。他提醒，统计看不出哪些站点由主机商或发行版打了补丁；但即使打了补丁，旧 PHP 也会拿不到插件更新，WooCommerce、Contact Form 7 等正在提高最低 PHP 要求，而 WordPress 的安全漏洞几乎都出在插件里。他建议主机商公开自己还给哪些旧版本打补丁、打多久，插件也写明测试过的最新 PHP 版本。HN 约 265 分、124 条评论。",
+      "en": "Adam Greenough went through WordPress.org’s PHP version statistics back to 2015, checked on 28 November: 31% of sites already run a PHP version the PHP project no longer fixes, and when PHP 8.2 loses support on 31 December that rises to 53%; PHP 7.4, unsupported for four years, is still on 14% of sites, more than PHP 8.4. He notes that the figures cannot show which sites are patched by their host or Linux distribution, but even patched old PHP cannot get plugin updates: WooCommerce, Contact Form 7 and others are raising their minimum PHP version, and almost all WordPress security bugs are in plugins. He suggests hosts say which old versions they still patch and for how long, and that plugins state the newest PHP they have been tested on. About 265 points and 124 comments on HN.",
+      "zh-Hant": "Adam Greenough 整理了 WordPress.org 自 2015 年以來的 PHP 版本統計（11 月 28 日核對）：31% 的站點已經在跑 PHP 官方不再修復的版本，PHP 8.2 在 12 月 31 日停止支援後，這一比例會升到 53%；PHP 7.4 停止修復已經四年，仍佔 14%，比 PHP 8.4 還多。他提醒，統計看不出哪些站點由主機商或發行版打了補丁；但即使打了補丁，舊 PHP 也會拿不到外掛更新，WooCommerce、Contact Form 7 等正在提高最低 PHP 要求，而 WordPress 的安全漏洞幾乎都出在外掛裡。他建議主機商公開自己還給哪些舊版本打補丁、打多久，外掛也寫明測試過的最新 PHP 版本。HN 約 265 分、124 條評論。"
+     },
+     "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50683972"
+     ]
+    }
+   ],
+   "opportunities": {
+    "zh-Hans": [
+     "密码算法盘点和迁移清单 — 不管这次传闻真假，密码学家都在强调“能随时换算法”：一周做一个扫描器，找出代码库、证书和依赖里用到的 RSA、椭圆曲线和后量子算法，标出密钥长度和替换难度，生成按优先级排序的迁移清单。先卖给中小 SaaS 和合规团队；不要借传闻制造恐慌。",
+     "AI 编程订阅的配额计量器 — Antigravity 自定义代理按 4 倍消耗配额，是用户自己从本地日志里反推出来的：一周做一个本地工具，读取各家编程 CLI 的用量和日志，按任务、代理和模型显示消耗速度，速度突变时提醒，并在版本升级后自动对比前后差异。",
+     "第三方模型的权重改动审计 — TrojanMaxxing 说明不训练也能植入后门：一周做一个服务，把下载的微调模型和它声称的基座模型逐层比较权重差异，标出改动异常集中的位置，再用一组常见触发图案做抽查，给出风险报告。只做提示，不承诺“无后门”。",
+     "小服务商的欧盟多国合规助手 — 1 欧元邮箱的故事说明，跨境小服务商最怕的是 25 套流程：一周做一个工具，按服务类型和客户所在国列出要注册的机构、期限和事件报告流程，生成一套可复用的安全文档模板，并提醒各国要求的差异。要注明不构成法律意见。",
+     "故障切换演练服务 — “经常用才可靠”：一周做一个小工具，按计划把一小部分流量切到备用环境，检查连接、凭据、证书和容量，记录结果并生成演练报告，面向没有专职 SRE 的小团队。"
+    ],
+    "en": [
+     "A cryptography inventory and migration checklist — Whether or not the rumours hold, cryptographers keep stressing the ability to swap algorithms. In a week, build a scanner that finds RSA, elliptic-curve and post-quantum algorithms in code, certificates and dependencies, notes key sizes and how hard each is to replace, and produces a prioritised migration list. Sell it to small SaaS and compliance teams first, and do not use the rumours to stoke fear.",
+     "A quota meter for AI coding subscriptions — The fourfold quota rate for Antigravity custom agents was worked out by a user from local logs. In a week, build a local tool that reads usage data and logs from coding CLIs, shows burn rate by task, agent and model, alerts on sudden changes, and compares before and after each version upgrade.",
+     "Weight-change audits for third-party models — TrojanMaxxing shows backdoors can be planted without training. In a week, build a service that compares a downloaded fine-tuned model layer by layer with the base model it claims to come from, flags where changes cluster unusually, spot-checks it with a set of common trigger patterns and writes a risk report. Present it as a warning, never as a guarantee of no backdoor.",
+     "An EU multi-country compliance helper for small providers — The €1 inbox story shows that what small cross-border providers fear most is 25 sets of procedures. In a week, build a tool that lists, by service type and customer country, which authorities to register with, the deadlines and the incident reporting steps, generates one reusable set of security documents and points out where countries differ. State clearly that it is not legal advice.",
+     "Failover drills as a service — “Use it often or it will not work.” In a week, build a small tool that shifts a slice of traffic to the standby environment on a schedule, checks connections, credentials, certificates and capacity, and records the results in a drill report, for small teams without a dedicated SRE."
+    ],
+    "zh-Hant": [
+     "密碼演算法盤點和遷移清單 — 不管這次傳聞真假，密碼學家都在強調“能隨時換演算法”：一週做一個掃描器，找出程式碼庫、證書和依賴裡用到的 RSA、橢圓曲線和後量子演算法，標出金鑰長度和替換難度，生成按優先順序排序的遷移清單。先賣給中小 SaaS 和合規團隊；不要借傳聞製造恐慌。",
+     "AI 程式設計訂閱的配額計量器 — Antigravity 自定義代理按 4 倍消耗配額，是使用者自己從本地日誌裡反推出來的：一週做一個本地工具，讀取各家程式設計 CLI 的用量和日誌，按任務、代理和模型顯示消耗速度，速度突變時提醒，並在版本升級後自動對比前後差異。",
+     "第三方模型的權重改動審計 — TrojanMaxxing 說明不訓練也能植入後門：一週做一個服務，把下載的微調模型和它聲稱的基座模型逐層比較權重差異，標出改動異常集中的位置，再用一組常見觸發圖案做抽查，給出風險報告。只做提示，不承諾“無後門”。",
+     "小服務商的歐盟多國合規助手 — 1 歐元郵箱的故事說明，跨境小服務商最怕的是 25 套流程：一週做一個工具，按服務型別和客戶所在國列出要註冊的機構、期限和事件報告流程，生成一套可複用的安全文件模板，並提醒各國要求的差異。要註明不構成法律意見。",
+     "故障切換演練服務 — “經常用才可靠”：一週做一個小工具，按計劃把一小部分流量切到備用環境，檢查連線、憑據、證書和容量，記錄結果並生成演練報告，面向沒有專職 SRE 的小團隊。"
+    ]
+   },
+   "opportunities_broad": {
+    "zh-Hans": [
+     "家庭防诈“暗号”工具 — 帮一家人生成共享的动态验证码（大家扫同一个 TOTP 二维码），配上给老人看的大字使用卡、来电核验话术和定期练习提醒；接到“我换号了”“急需转账”时，双方各报一半验证码再谈正事。 冒充亲人借钱的“妈，我换号了”类诈骗针对的是所有有父母和子女的家庭，AI 克隆声音让这类骗局更难识别。Terence Eden 讲家庭共享两步验证码的文章在 HN 上约 337 分、117 条评论，他还做了一个只在浏览器里运行的生成器。没有查到可核实的受害规模数字，这里不写。",
+     "个人和小商家的“Google 账号被封怎么办”预案 — 一个向导：列出你用 Google 登录的服务、绑在 Gmail 上的银行和政务账号、照片和文档存在哪里，帮你设置自有域名邮箱转发、定期导出数据和第二种登录方式，最后生成一份“账号被封后怎么办”的应急清单。 几乎所有人都把邮箱、照片、支付和大量“用 Google 登录”绑在一个账号上。本周“用 Gemini 被封号”的讨论在 HN 上约 555 分、355 条评论，转发者说封号会毁掉他的生活和收入；整理恢复步骤的 bannedfromgoogle.com 也有约 123 分。据 X 话题摘要（由 X 自动生成，未经独立核实），当事人的账号后来已经恢复，但“一个账号就是单点故障”的担忧被广泛讨论。",
+     "小商家 WordPress 网站的 PHP 升级体检 — 输入网址或装一个插件，检查网站的 PHP 版本、主题和插件对新版 PHP 的兼容性、哪些插件已经不更新了，给出“能不能升级、先升什么、出问题怎么回滚”的报告，可选代办升级。 小店、诊所、餐馆和工作室大量使用 WordPress。Adam Greenough 根据 WordPress.org 统计（11 月 28 日核对）算出，53% 的站点在 1 月 1 日后会跑在官方不再支持的 PHP 上，PHP 7.4 仍占 14%；WooCommerce 等插件正在提高最低 PHP 要求。",
+     "泄露通知的“我该做什么”助手 — 用户贴上收到的泄露通知，或选择涉事公司（如 RuneScape、New Balance 日本），工具用大白话解释泄露了什么、没泄露什么，给出按优先级排好的步骤（改哪些密码、换哪种两步验证、警惕哪类钓鱼），并提醒检查是否在别处用了同一个密码。 几乎每个人都会收到泄露通知，但多数人看不懂。仅本周就有：约 20 亿条凭据的公开数据库（含 cookie 和会话令牌），Jagex 确认数百万 RuneScape 玩家的邮箱等信息被暴露，New Balance 日本泄露 374 万条记录，KARTE 平台波及 570 家日本企业。",
+     "停服 AI 建站平台的“搬家”服务 — 帮在 AI 建站或“氛围编程”平台上做了网站和小工具的非程序员，把代码和数据导出来，部署到便宜稳定的托管上，配好域名和数据库，再写一页“以后怎么改”的说明。 TechCrunch 报道，对标 Lovable 和 Replit 的印度公司 Rocket 将在 12 月 31 日停服，已停止新购买并提醒用户下载代码和数据；该公司去年宣布种子轮时，CEO 称用户超过 40 万（公司自述，未核实）。这类平台很多，它们的用户大多不会自己部署。",
+     "小商家和创作者的邮件通讯“体检” — 导入 Substack、beehiiv、Mailchimp 等平台的导出数据，分析打开率和点击率的变化、哪些订阅者长期不打开、哪些主题效果好，由 AI 给出清理名单、改标题和调整发送时间的建议。 小商家和个人创作者普遍靠邮件通讯留住客户。TechCrunch 转述《华尔街日报》：Substack 收入增长放缓、beehiiv 第三季度没完成收入目标；Omeda 的数据显示，2025 年初以来整体打开率从 34% 降到 33%；beehiiv 自己的报告说 AI 工具大量抓取内容，却很少带回读者。"
+    ],
+    "en": [
+     "A family anti-scam “code word” kit — Helps a family set up a shared rotating code (everyone scans the same TOTP QR code), with large-print cards for older relatives, scripts for checking a call and regular practice reminders; when someone says “I’ve got a new number” or “I need money now”, each side reads out half of the code before anything else. “Hi mum, I’ve got a new number” scams that impersonate relatives target every family with parents or children, and AI voice cloning makes them harder to spot. Terence Eden’s post on a shared family two-factor code has about 337 points and 117 comments on HN, and he built a generator that runs only in the browser. No verifiable figure for the number of victims was found, so none is given.",
+     "A “what if Google locks me out” plan for individuals and small businesses — A wizard that lists the services you sign into with Google, the bank and government accounts tied to your Gmail and where your photos and documents live, then helps you set up custom-domain forwarding, regular data exports and a second way to sign in, ending with a checklist for what to do if the account is locked. Almost everyone ties email, photos, payments and many “Sign in with Google” logins to one account. This week’s “banned for using Gemini” thread has about 555 points and 355 comments on HN, with the poster saying a ban would wreck his life and income, and bannedfromgoogle.com, which collects recovery steps, has about 123 points. According to an X topic summary (generated automatically by X, not independently verified), the user’s account was later restored, but the worry that one account is a single point of failure was widely discussed.",
+     "A PHP upgrade check-up for small-business WordPress sites — Enter a URL or install a plugin to check the site’s PHP version, whether the theme and plugins work on newer PHP and which plugins are no longer updated, then get a report on whether to upgrade, what to do first and how to roll back, with an optional done-for-you upgrade. Shops, clinics, restaurants and studios use WordPress in large numbers. Using WordPress.org statistics checked on 28 November, Adam Greenough finds that 53% of sites will run PHP without official support after 1 January and that PHP 7.4 is still on 14%, while plugins such as WooCommerce are raising their minimum PHP version.",
+     "A “what should I do” helper for breach notices — Users paste a breach notice they received or pick the company involved, such as RuneScape or New Balance Japan, and the tool explains in plain words what leaked and what did not, gives steps in order of priority (which passwords to change, which two-factor method to switch to, which phishing to expect) and reminds them to check where else they reused the same password. Almost everyone gets breach notices, and most people cannot make sense of them. This week alone: a public database of about 2 billion credentials including cookies and session tokens, Jagex confirming that millions of RuneScape players’ email addresses and other data were exposed, 3.74 million records from New Balance Japan, and a KARTE breach reaching 570 Japanese companies.",
+     "A moving service for users of shutting-down AI app builders — Helps non-programmers who built sites and small tools on AI app builders or “vibe coding” platforms export their code and data, deploy them to cheap, reliable hosting with their domain and database set up, and get a one-page guide on how to change things later. TechCrunch reports that Rocket, an Indian rival to Lovable and Replit, will shut down on 31 December, has stopped new purchases and has told users to download their code and data; when it announced its seed round last year its CEO said it had more than 400,000 users (the company’s own figure, not verified). There are many such platforms, and most of their users cannot deploy on their own.",
+     "A newsletter check-up for small businesses and creators — Imports exports from platforms such as Substack, beehiiv and Mailchimp, analyses changes in open and click rates, which subscribers have stopped opening and which topics work, and has AI suggest who to clean from the list, how to rewrite subject lines and when to send. Small businesses and individual creators widely rely on newsletters to keep customers. TechCrunch, citing The Wall Street Journal, reports that Substack’s revenue growth is slowing and beehiiv missed its third-quarter revenue target; Omeda data show overall open rates falling from 34% to 33% since early 2025; and a beehiiv report says AI tools scan more publishers’ work than ever but send very few readers back."
+    ],
+    "zh-Hant": [
+     "家庭防詐“暗號”工具 — 幫一家人生成共享的動態驗證碼（大家掃同一個 TOTP 二維碼），配上給老人看的大字使用卡、來電核驗話術和定期練習提醒；接到“我換號了”“急需轉賬”時，雙方各報一半驗證碼再談正事。 冒充親人借錢的“媽，我換號了”類詐騙針對的是所有有父母和子女的家庭，AI 克隆聲音讓這類騙局更難識別。Terence Eden 講家庭共享兩步驗證碼的文章在 HN 上約 337 分、117 條評論，他還做了一個只在瀏覽器裡執行的生成器。沒有查到可核實的受害規模數字，這裡不寫。",
+     "個人和小商家的“Google 賬號被封怎麼辦”預案 — 一個嚮導：列出你用 Google 登入的服務、綁在 Gmail 上的銀行和政務賬號、照片和文件存在哪裡，幫你設定自有域名郵箱轉發、定期匯出資料和第二種登入方式，最後生成一份“賬號被封后怎麼辦”的應急清單。 幾乎所有人都把郵箱、照片、支付和大量“用 Google 登入”綁在一個賬號上。本週“用 Gemini 被封號”的討論在 HN 上約 555 分、355 條評論，轉發者說封號會毀掉他的生活和收入；整理恢復步驟的 bannedfromgoogle.com 也有約 123 分。據 X 話題摘要（由 X 自動生成，未經獨立核實），當事人的賬號後來已經恢復，但“一個賬號就是單點故障”的擔憂被廣泛討論。",
+     "小商家 WordPress 網站的 PHP 升級體檢 — 輸入網址或裝一個外掛，檢查網站的 PHP 版本、主題和外掛對新版 PHP 的相容性、哪些外掛已經不更新了，給出“能不能升級、先升什麼、出問題怎麼回滾”的報告，可選代辦升級。 小店、診所、餐館和工作室大量使用 WordPress。Adam Greenough 根據 WordPress.org 統計（11 月 28 日核對）算出，53% 的站點在 1 月 1 日後會跑在官方不再支援的 PHP 上，PHP 7.4 仍佔 14%；WooCommerce 等外掛正在提高最低 PHP 要求。",
+     "洩露通知的“我該做什麼”助手 — 使用者貼上收到的洩露通知，或選擇涉事公司（如 RuneScape、New Balance 日本），工具用大白話解釋洩露了什麼、沒洩露什麼，給出按優先順序排好的步驟（改哪些密碼、換哪種兩步驗證、警惕哪類釣魚），並提醒檢查是否在別處用了同一個密碼。 幾乎每個人都會收到洩露通知，但多數人看不懂。僅本週就有：約 20 億條憑據的公開資料庫（含 cookie 和會話令牌），Jagex 確認數百萬 RuneScape 玩家的郵箱等資訊被暴露，New Balance 日本洩露 374 萬條記錄，KARTE 平臺波及 570 家日本企業。",
+     "停服 AI 建站平臺的“搬家”服務 — 幫在 AI 建站或“氛圍程式設計”平臺上做了網站和小工具的非程式設計師，把程式碼和資料匯出來，部署到便宜穩定的託管上，配好域名和資料庫，再寫一頁“以後怎麼改”的說明。 TechCrunch 報道，對標 Lovable 和 Replit 的印度公司 Rocket 將在 12 月 31 日停服，已停止新購買並提醒使用者下載程式碼和資料；該公司去年宣佈種子輪時，CEO 稱使用者超過 40 萬（公司自述，未核實）。這類平臺很多，它們的使用者大多不會自己部署。",
+     "小商家和創作者的郵件通訊“體檢” — 匯入 Substack、beehiiv、Mailchimp 等平臺的匯出資料，分析開啟率和點選率的變化、哪些訂閱者長期不開啟、哪些主題效果好，由 AI 給出清理名單、改標題和調整傳送時間的建議。 小商家和個人創作者普遍靠郵件通訊留住客戶。TechCrunch 轉述《華爾街日報》：Substack 收入增長放緩、beehiiv 第三季度沒完成收入目標；Omeda 的資料顯示，2025 年初以來整體開啟率從 34% 降到 33%；beehiiv 自己的報告說 AI 工具大量抓取內容，卻很少帶回讀者。"
+    ]
+   },
+   "follow": [
+    {
+     "title": {
+      "zh-Hans": "CIRG: Cryptography Incident Review Group",
+      "en": "CIRG: Cryptography Incident Review Group",
+      "zh-Hant": "CIRG: Cryptography Incident Review Group"
+     },
+     "summary": {
+      "zh-Hans": "21 位密码学家组成的新小组，目前只有成员名单和“即将发布的声明”；如果真有密码分析突破，比较可靠的第一份说法大概率出现在这里。",
+      "en": "A new group of 21 cryptographers that so far shows only its member list and a “forthcoming statement”; if there really is a cryptanalytic break, the first reliable account will probably appear here.",
+      "zh-Hant": "21 位密碼學家組成的新小組，目前只有成員名單和“即將釋出的宣告”；如果真有密碼分析突破，比較可靠的第一份說法大機率出現在這裡。"
+     },
+     "url": "https://cirg.org/"
+    },
+    {
+     "title": {
+      "zh-Hans": "Scott Aaronson: Every call",
+      "en": "Scott Aaronson: Every call",
+      "zh-Hant": "Scott Aaronson: Every call"
+     },
+     "summary": {
+      "zh-Hans": "问答体的玩笑文，但把“理论突破”和“对已部署系统的现实危险”分得很清楚，文末更新还记录了这段话怎样在 X 上被断章取义。",
+      "en": "A joking Q&A piece that still separates a theoretical breakthrough from real danger to deployed systems, with an update showing how the post was quoted out of context on X.",
+      "zh-Hant": "問答體的玩笑文，但把“理論突破”和“對已部署系統的現實危險”分得很清楚，文末更新還記錄了這段話怎樣在 X 上被斷章取義。"
+     },
+     "url": "https://scottaaronson.blog/?p=10387"
+    },
+    {
+     "title": {
+      "zh-Hans": "Vinod Vaikuntanathan on X: cryptography in the age of AI",
+      "en": "Vinod Vaikuntanathan on X: cryptography in the age of AI",
+      "zh-Hant": "Vinod Vaikuntanathan on X: cryptography in the age of AI"
+     },
+     "summary": {
+      "zh-Hans": "研讨会主办人之一的串推：社交媒体上的说法有的夸大、有的完全错误，与其猜测，不如讨论怎样在 AI 时代给密码学打牢基础。",
+      "en": "A thread by one of the workshop hosts: some social media claims are blown up and others wrong, and rather than guessing, the question is how to put cryptography on firm foundations in the age of AI.",
+      "zh-Hant": "研討會主辦人之一的串推：社交媒體上的說法有的誇大、有的完全錯誤，與其猜測，不如討論怎樣在 AI 時代給密碼學打牢基礎。"
+     },
+     "url": "https://x.com/Vinod_MIT/status/2127039884200468856"
+    },
+    {
+     "title": {
+      "zh-Hans": "jannis.io: Why I can’t sell you a €1 email inbox",
+      "en": "jannis.io: Why I can’t sell you a €1 email inbox",
+      "zh-Hant": "jannis.io: Why I can’t sell you a €1 email inbox"
+     },
+     "summary": {
+      "zh-Hans": "逐条引用 NIS2、欧盟电子通信法典和奥地利法律，还列出“重要实体”要做的具体义务；做跨境小型服务的人可以当合规入门读。",
+      "en": "Cites NIS2, the European Electronic Communications Code and Austrian law clause by clause and lists the concrete duties of an “important entity”; a good compliance primer for anyone running a small cross-border service.",
+      "zh-Hant": "逐條引用 NIS2、歐盟電子通訊法典和奧地利法律，還列出“重要實體”要做的具體義務；做跨境小型服務的人可以當合規入門讀。"
+     },
+     "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"
+    },
+    {
+     "title": {
+      "zh-Hans": "Adam Greenough: Elephant in the Server Room",
+      "en": "Adam Greenough: Elephant in the Server Room",
+      "zh-Hant": "Adam Greenough: Elephant in the Server Room"
+     },
+     "summary": {
+      "zh-Hans": "WordPress 站点 PHP 版本 2015 年以来的完整数据，以及主机商和发行版怎样处理旧版本补丁；做建站和托管的人可以直接引用。",
+      "en": "Full data on WordPress sites’ PHP versions since 2015, plus how hosts and Linux distributions handle patches for old versions; useful to cite for anyone who builds or hosts sites.",
+      "zh-Hant": "WordPress 站點 PHP 版本 2015 年以來的完整資料，以及主機商和發行版怎樣處理舊版本補丁；做建站和託管的人可以直接引用。"
+     },
+     "url": "https://adamgreenough.net/blog/wordpress-php-versions/"
+    }
+   ]
+  },
   {
    "date": "2026-11-29",
    "path": "digest/2026-11-29/",
