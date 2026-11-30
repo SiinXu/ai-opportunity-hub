@@ -85,6 +85,7 @@ jobs:
       - name: Publish site/ to gh-pages
         if: steps.commit.outputs.pushed == '1'
         run: |
+          python3 scripts/split_data.py   # slim per-locale feed + latest digest for the home page (not committed)
           cd site && git init -q -b gh-pages && git add -A
           git -c user.name="XU SIYIN" -c user.email=sinxu.xsy@gmail.com commit -qm "deploy digest ${{ steps.build.outputs.date }}"
           git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages

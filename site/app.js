@@ -78,10 +78,11 @@ const q=$('#q');if(q){q.focus();q.setSelectionRange(q.value.length,q.value.lengt
 document.querySelectorAll('.wtabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.wtabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');const w=$('#wbody');w.classList.add('fade');setTimeout(()=>{w.innerHTML=winList(b.dataset.c);w.classList.remove('fade')},160)})}
 function route2(){const q=$('#q');if(q){q.focus();q.setSelectionRange(q.value.length,q.value.length);q.oninput=()=>{clearTimeout(q._t);q._t=setTimeout(()=>{history.replaceState(null,'','#/search/'+encodeURIComponent(q.value));$('#app').innerHTML=search(q.value);route2()},250)}}}
 const sel=$('#langSel');sel.innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');sel.value=L;
-sel.onchange=()=>{L=sel.value;localStorage.setItem('lang',L);nav();route()};
+sel.onchange=()=>{L=sel.value;localStorage.setItem('lang',L);loadItems(L).then(d=>{if(d)DATA=d;nav();route()})};
 $('#themeBtn').onclick=()=>{const n=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=n;localStorage.setItem('theme',n);route()};
 $('#searchBtn').onclick=()=>location.hash='#/search';
 addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|SELECT/.test(document.activeElement.tagName)){e.preventDefault();location.hash='#/search'}});
 addEventListener('hashchange',route);
 addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.feat,.panel,.toast');if(c){const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}});
-Promise.all([fetch('data/items.json?'+Date.now()).then(r=>r.json()),fetch('data/digests.json?'+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([d,g])=>{DATA=d;DIGEST=g;nav();route()});
+/* perf 11-29: load the slim per-locale feed + latest digest (scripts/split_data.py); full files are the fallback. Cache key changes every 5 min (feed refresh cadence) instead of every load. */
+const CB='?'+Math.floor(Date.now()/3e5),getJ=(u,f)=>fetch(u+CB).then(r=>{if(!r.ok)throw r.status;return r.json()}).catch(()=>f?fetch(f+CB).then(r=>r.ok?r.json():null).catch(()=>null):null);const loadItems=l=>getJ('data/items.'+l+'.json','data/items.json');Promise.all([loadItems(L),getJ('data/digest-latest.json','data/digests.json')]).then(([d,g])=>{DATA=d||{items:[]};DIGEST=g;nav();route()});
