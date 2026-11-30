@@ -1,0 +1,24 @@
+name: Keepalive
+on:
+  schedule:
+    - cron: "19 8 1 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - name: Empty commit if the default branch has been quiet for 40+ days
+        run: |
+          last=$(git log -1 --format=%ct)
+          now=$(date +%s)
+          age=$(( (now - last) / 86400 ))
+          echo "days since last commit: $age"
+          if [ "$age" -lt 40 ]; then echo "recent activity; no keepalive commit"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --allow-empty -m "chore: keepalive to keep scheduled workflows enabled"
+          git push

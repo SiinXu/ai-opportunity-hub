@@ -1,7 +1,7 @@
 name: daily-digest
 # OPC Radar 每日简报: build today's issue (Asia/Shanghai date) from site/data/items.json, commit, deploy.
-# Every entry gets a real-source summary in 10 locales; the in-page reader uses an LLM rewrite only when the
-# DIGEST_LLM_API_KEY (or OPENAI_API_KEY) secret exists, otherwise summary + excerpt (marked not rewritten).
+# Default path is deterministic: source summary + excerpt, 10 locales via Argos. No LLM keys are passed.
+# An LLM rewrite runs only if DIGEST_ALLOW_LLM=1 is set together with a key (opt-in, not the default).
 on:
   schedule:
     - cron: "30 23 * * *"   # 07:30 Asia/Shanghai (previous UTC day) — main publish time
@@ -54,10 +54,8 @@ jobs:
           DATE_IN: "${{ github.event.inputs.date }}"
           FORCE_IN: "${{ github.event.inputs.force }}"
           GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
-          DIGEST_LLM_API_KEY: "${{ secrets.DIGEST_LLM_API_KEY }}"
-          OPENAI_API_KEY: "${{ secrets.OPENAI_API_KEY }}"
-          DIGEST_LLM_BASE_URL: "${{ vars.DIGEST_LLM_BASE_URL }}"
-          DIGEST_LLM_MODEL: "${{ vars.DIGEST_LLM_MODEL }}"
+          # LLM is off unless DIGEST_ALLOW_LLM=1 is set in repo variables AND a key is present.
+          DIGEST_ALLOW_LLM: "${{ vars.DIGEST_ALLOW_LLM }}"
         run: |
           git pull --rebase origin main
           ARGS=""
@@ -83,7 +81,7 @@ jobs:
           done
           echo "push failed after retries"; exit 1
       - name: Publish site/ to gh-pages
-        if: steps.commit.outputs.pushed == '1'
+        if: steps.commit.outputs.pushed == '1' && github.ref == 'refs/heads/main'
         run: |
           python3 scripts/split_data.py   # slim per-locale feed + latest digest for the home page (not committed)
           cd site && git init -q -b gh-pages && git add -A
