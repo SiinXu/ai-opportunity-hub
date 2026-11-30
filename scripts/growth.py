@@ -31,7 +31,7 @@ cfg = {'root': S, 'base': BASE, 'name': 'OPC Radar', 'site': 'opc', 'cf_token': 
        'sub_before': '<footer', 'sub_css': 'max-width:1120px;margin:24px auto;padding:0 20px;--ie-acc:#16a34a;--ie-acc-ink:#fff',
        'pages': [{'file': 'index.html', 'rel': '', 'ld': [{'@type': 'CollectionPage', 'name': 'OPC Radar', 'url': BASE, 'about': 'Opportunities for one-person companies', 'numberOfItems': n, 'dateModified': data.get('updated'), 'publisher': {'@id': 'https://incidental.site/#org'}}]}]}
 import sys; sys.path.insert(0, D)
-from crawl_pages import digest_title
+from crawl_pages import digest_title, slug
 _dgs = sorted(json.load(open(os.path.join(S, 'data/digests.json')))['digests'], key=lambda x: x['date'], reverse=True)
 _dgs = [x for x in _dgs if os.path.exists(os.path.join(S, 'digest', x['date'], 'index.html'))]
 LATEST = '## Latest daily digests\n' + ''.join(f'- [{digest_title(x)}]({BASE}digest/{x["date"]}/) — {x["lede"]["en"]}\n' for x in _dgs[:7]) + f'- [All daily digests]({BASE}digest/)\n\n'
@@ -42,6 +42,9 @@ cfg['llms-full.txt'] = llms + '\n' + ''.join(f'\n## {CH.get(c, c)}\n' + ''.join(
 # (site/digest/<date>/index.html). Read from digests.json so new issues appear automatically on the next refresh.
 _dg = json.load(open(os.path.join(S, 'data/digests.json')))['digests']
 cfg['extra_urls'] = [['digest/', max([x['date'] for x in _dg] or [data.get('updated', '')[:10]])]] + [[f'digest/{x["date"]}/', x['date']] for x in sorted(_dg, key=lambda x: x['date'], reverse=True) if os.path.exists(os.path.join(S, 'digest', x['date'], 'index.html'))]
+_upd = (data.get('updated') or '')[:10]
+cfg['extra_urls'] += [[f'channel/{c}/', _upd] for c in CH if cnt[c]]
+cfg['extra_urls'] += [[f'item/{slug(i)}/', (i.get('date') or _upd)[:10]] for i in items]
 p = '/tmp/opc-ia.json'; json.dump(cfg, open(p, 'w'), ensure_ascii=False)
 subprocess.run(['python3', os.path.join(D, 'ia_inject.py'), p], check=True)
 ip = os.path.join(S, 'index.html'); s = open(ip, encoding='utf-8').read()
