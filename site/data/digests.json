@@ -1,6 +1,279 @@
 {
- "latest": "2026-11-30",
+ "latest": "2026-12-01",
  "digests": [
+  {
+   "date": "2026-12-01",
+   "path": "digest/2026-12-01/",
+   "title": {
+    "zh-Hans": "早间技术热点 · 2026-12-01",
+    "en": "Morning tech digest · 2026-12-01",
+    "zh-Hant": "早間技術熱點 · 2026-12-01"
+   },
+   "lede": {
+    "zh-Hans": "上海时间早间例行简报：Anthropic 公开格密码论文，21 位密码学家的初步评估认为它理论上很重要、但对现行后量子标准“星系级”不实用；Anthropic 把下一代模型预训练推迟到至少 1 月，Amodei 提出五条立法原则，OpenAI 同日提议按困惑度设能力门槛；Google 将用短信解除自动锁号，而 Google Authenticator 新版在 iOS 27 上闪退；React2Keys 等 AI 加速的攻击和英国养老金部门遇袭；WP Rocket 严重漏洞被大规模利用、微软 Agent Framework 因恶意包仍下线；Valve 因新游戏太多取消 2 月 Steam 新品节；开源 Rust 版 Nvidia 驱动 nvdriver；亚马逊推出 AI 原生办公套件，以及面向普通人和小商家的可执行方向。",
+    "en": "Morning brief (Asia/Shanghai): Anthropic publishes its lattice cryptography papers, and an initial assessment by 21 cryptographers calls the result theoretically important but “galactic” and impractical against current post-quantum standards; Anthropic pushes pretraining of its next model to January at the earliest as Amodei proposes five principles for legislation, and OpenAI suggests perplexity-based capability thresholds the same day; Google will let people unlock automatically locked accounts by SMS, while a new Google Authenticator release crashes on iOS 27; AI-accelerated attacks such as React2Keys and a hit on the UK pensions department; a critical WP Rocket flaw under mass exploitation and Microsoft’s Agent Framework still offline after malicious packages; Valve cancels February’s Steam Next Fest because of the flood of new games; nvdriver, an open-source Rust driver for Nvidia GPUs; Amazon’s AI-native office apps; and ideas ordinary people and small businesses can use.",
+    "zh-Hant": "上海時間早間例行簡報：Anthropic 公開格密碼論文，21 位密碼學家的初步評估認為它理論上很重要、但對現行後量子標準“星系級”不實用；Anthropic 把下一代模型預訓練推遲到至少 1 月，Amodei 提出五條立法原則，OpenAI 同日提議按困惑度設能力門檻；Google 將用簡訊解除自動鎖號，而 Google Authenticator 新版在 iOS 27 上閃退；React2Keys 等 AI 加速的攻擊和英國養老金部門遇襲；WP Rocket 嚴重漏洞被大規模利用、微軟 Agent Framework 因惡意包仍下線；Valve 因新遊戲太多取消 2 月 Steam 新品節；開源 Rust 版 Nvidia 驅動 nvdriver；亞馬遜推出 AI 原生辦公套件，以及面向普通人和小商家的可執行方向。"
+   },
+   "top": [
+    {
+     "title": {
+      "zh-Hans": "新进展：Anthropic 的格密码论文公开，21 位密码学家的初步评估：理论上很重要，对现行标准“星系级”不实用",
+      "en": "Update: Anthropic’s lattice cryptography papers are out, and 21 cryptographers’ initial assessment says the result is theoretically important but “galactic” and impractical against current standards",
+      "zh-Hant": "新進展：Anthropic 的格密碼論文公開，21 位密碼學家的初步評估：理論上很重要，對現行標準“星系級”不實用"
+     },
+     "summary": {
+      "zh-Hans": "昨天写到的传闻今天有了正式材料。Anthropic 在 GitHub 的 formal-math 仓库里放出 4 篇格密码论文和它们的 Lean 4 形式化证明，说明结果由内部研究用的 Claude 模型发现、形式化由 AI 完成。最受关注的第 1 篇给出一个量子准多项式时间算法，能解某些模块格问题，包括部分 Ring-LWE 和 Module-LWE；仓库自己写明这些算法是“星系级”（galactic）的，只在渐近意义上成立，对 ML-KEM 和 ML-DSA 的实际参数并不实用。密码事件审查组（CIRG）发布第一份声明：Anthropic 11 月 16 日向其中几位成员分享了结果；新攻击用在 NIST 的结构化格标准上，所需计算量远超此前已知的攻击，即使按对攻击者有利的假设，最小参数（ML-KEM-512、ML-DSA-44）的代价也远高于 2 的 1000 次方次量子运算；Anthropic 称没有改进任何主流格密码的经典攻击，也没有改进对非结构化格的量子攻击。CIRG 建议继续向后量子密码迁移、选用应用能承受的最高安全等级、采用不同数学基础的混合方案，并让系统能快速替换算法。Scott Aaronson 在新博文里认为，Ring-LWE 和 Module-LWE 不能再被视为量子难题，领域可能要退回到密钥更大的通用 LWE。The Verge 梳理了周末“RSA-2048 被攻破”的传闻，目前没有证据支持，这次结果与 RSA 无关。HN 上相关讨论约 495 分、690 条评论，CIRG 声明约 188 分。X 话题摘要（由 X 自动生成，未经独立核实）也在讨论。",
+      "en": "Yesterday’s rumours now have real material behind them. Anthropic has posted four papers on lattice cryptography and their Lean 4 formalization in its formal-math repository on GitHub, saying the results were found by an internal research Claude model and the formalization was written by AI. The most watched, paper 1, gives a quantum quasi-polynomial-time algorithm for certain module-lattice problems, including some versions of Ring-LWE and Module-LWE; the repository itself says the algorithms are “galactic”: the bounds hold only asymptotically and are not practical for the parameter sets of ML-KEM and ML-DSA. The Cryptography Incident Review Group (CIRG) published its first statement: Anthropic shared the results with several of its members on 16 November; applied to NIST’s structured-lattice standards, the new attack needs vastly more computation than the best previously known attacks, and even under assumptions favourable to the attacker, 2 to the power of 1,000 quantum operations would be far below its cost for the smallest parameter sets (ML-KEM-512 and ML-DSA-44); Anthropic says it found no improvement in classical attacks on any mainstream lattice cryptosystem, nor in quantum attacks on unstructured lattices. CIRG recommends continuing the move to post-quantum cryptography, choosing the highest security level each application can support, using hybrids built on different mathematical foundations, and designing systems that can swap algorithms quickly. In a new post, Scott Aaronson argues that Ring-LWE and Module-LWE can no longer be considered quantumly hard and that the field may have to fall back on generic LWE with larger keys. The Verge traced the weekend rumour that RSA-2048 had been broken; there is no evidence for it, and this result has nothing to do with RSA. The main HN thread has about 495 points and 690 comments, and the CIRG statement about 188 points. An X topic summary (generated automatically by X, not independently verified) is also covering it.",
+      "zh-Hant": "昨天寫到的傳聞今天有了正式材料。Anthropic 在 GitHub 的 formal-math 倉庫裡放出 4 篇格密碼論文和它們的 Lean 4 形式化證明，說明結果由內部研究用的 Claude 模型發現、形式化由 AI 完成。最受關注的第 1 篇給出一個量子準多項式時間演算法，能解某些模組格問題，包括部分 Ring-LWE 和 Module-LWE；倉庫自己寫明這些演算法是“星系級”（galactic）的，只在漸近意義上成立，對 ML-KEM 和 ML-DSA 的實際引數並不實用。密碼事件審查組（CIRG）釋出第一份宣告：Anthropic 11 月 16 日向其中幾位成員分享了結果；新攻擊用在 NIST 的結構化格標準上，所需計算量遠超此前已知的攻擊，即使按對攻擊者有利的假設，最小引數（ML-KEM-512、ML-DSA-44）的代價也遠高於 2 的 1000 次方次量子運算；Anthropic 稱沒有改進任何主流格密碼的經典攻擊，也沒有改進對非結構化格的量子攻擊。CIRG 建議繼續向後量子密碼遷移、選用應用能承受的最高安全等級、採用不同數學基礎的混合方案，並讓系統能快速替換演算法。Scott Aaronson 在新博文裡認為，Ring-LWE 和 Module-LWE 不能再被視為量子難題，領域可能要退回到金鑰更大的通用 LWE。The Verge 梳理了週末“RSA-2048 被攻破”的傳聞，目前沒有證據支援，這次結果與 RSA 無關。HN 上相關討論約 495 分、690 條評論，CIRG 宣告約 188 分。X 話題摘要（由 X 自動生成，未經獨立核實）也在討論。"
+     },
+     "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+     "extra": [
+      "https://cirg.org/statements/1/",
+      "https://scottaaronson.blog/?p=10405",
+      "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "https://news.ycombinator.com/item?id=50701252",
+      "https://news.ycombinator.com/item?id=50707834",
+      "https://x.com/i/trending/2127005599401394572"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "Anthropic 把下一代模型的预训练推迟到至少 1 月，Amodei 提出五条立法原则；OpenAI 同日发文提议按“困惑度”设能力门槛",
+      "en": "Anthropic delays pretraining of its next model to January at the earliest as Amodei proposes five principles for legislation; OpenAI suggests perplexity-based capability thresholds the same day",
+      "zh-Hant": "Anthropic 把下一代模型的預訓練推遲到至少 1 月，Amodei 提出五條立法原則；OpenAI 同日發文提議按“困惑度”設能力門檻"
+     },
+     "summary": {
+      "zh-Hans": "Dario Amodei 发表《We Must Pace the Frontier, Part 2》：为了提高模型权重安全和对齐质量，Anthropic 把下一代模型的预训练从 11 月推迟到 1 月，至少六周；已把几十名、并正在把 100 多名能力团队员工调去对齐、安全和监控项目；新的前沿模型训练完后 14 天内不用于提升未来模型能力的研究；内部系统已发现并修复 18,000 多个安全问题，并在尽量用自建软件替换第三方依赖。他建议立法包括五点：风险评估、强制测试和审计、拥有类似员工权限的驻场评估员、防止“完全递归自我改进”的速度限制，以及给前沿进展定节奏。同一天，OpenAI 以 Sam Altman 和 Greg Brockman 署名发文，提出超级智能相对人类的能力应有可调整的上限，超过各级能力门槛前须证明有足够保障，并说困惑度（perplexity）配合其他评测最适合作为共同标准；文中透露 OpenAI 9 月曾暂停最强模型的训练和评测。TechCrunch 评价 OpenAI 的文章“少了细节”。HN 上 Amodei 一文约 336 分、647 条评论，OpenAI 一文约 118 分。据 X 话题摘要（由 X 自动生成，未经独立核实），Amodei 提到用自建软件替换第三方依赖后，部分 SaaS 股票当天下跌。",
+      "en": "In “We Must Pace the Frontier, Part 2”, Dario Amodei writes that, to improve the security of model weights and the quality of alignment, Anthropic has pushed pretraining of its next model from November to January, a delay of at least six weeks; it has moved dozens of capability-team staff, and is now moving more than 100 more, to alignment, security and monitoring projects; for 14 days after training a new frontier model it will not use that model for research on improving future models’ capabilities; it has found and fixed more than 18,000 security issues in its internal systems and is replacing as many third-party dependencies as it can with software built in-house. He proposes that legislation cover five points: risk assessments, mandatory testing and auditing, embedded evaluators with employee-like access, a speed limit to prevent full recursive self-improvement, and pacing the frontier. The same day OpenAI published a post signed by Sam Altman and Greg Brockman proposing evolving limits on how capable superintelligence becomes relative to people, with progress past each capability threshold conditional on showing sufficient safeguards, and saying perplexity, alongside other evaluations, is the most promising basis for shared standards; the post reveals that OpenAI paused training and evaluation of its most capable models in September. TechCrunch says OpenAI’s post comes “minus the details”. On HN, Amodei’s essay has about 336 points and 647 comments, and OpenAI’s post about 118 points. According to an X topic summary (generated automatically by X, not independently verified), some SaaS stocks fell that day after Amodei mentioned replacing third-party dependencies with in-house software.",
+      "zh-Hant": "Dario Amodei 發表《We Must Pace the Frontier, Part 2》：為了提高模型權重安全和對齊質量，Anthropic 把下一代模型的預訓練從 11 月推遲到 1 月，至少六週；已把幾十名、並正在把 100 多名能力團隊員工調去對齊、安全和監控專案；新的前沿模型訓練完後 14 天內不用於提升未來模型能力的研究；內部系統已發現並修復 18,000 多個安全問題，並在儘量用自建軟體替換第三方依賴。他建議立法包括五點：風險評估、強制測試和審計、擁有類似員工許可權的駐場評估員、防止“完全遞迴自我改進”的速度限制，以及給前沿進展定節奏。同一天，OpenAI 以 Sam Altman 和 Greg Brockman 署名發文，提出超級智慧相對人類的能力應有可調整的上限，超過各級能力門檻前須證明有足夠保障，並說困惑度（perplexity）配合其他評測最適合作為共同標準；文中透露 OpenAI 9 月曾暫停最強模型的訓練和評測。TechCrunch 評價 OpenAI 的文章“少了細節”。HN 上 Amodei 一文約 336 分、647 條評論，OpenAI 一文約 118 分。據 X 話題摘要（由 X 自動生成，未經獨立核實），Amodei 提到用自建軟體替換第三方依賴後，部分 SaaS 股票當天下跌。"
+     },
+     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+     "extra": [
+      "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "https://news.ycombinator.com/item?id=50699609",
+      "https://news.ycombinator.com/item?id=50704063",
+      "https://x.com/i/trending/2127485246174351730"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "Google 账号的两个消息：自动锁号将可用短信解锁；Google Authenticator 新版在 iOS 27 上一打开就闪退",
+      "en": "Two Google account stories: automatic lockouts can soon be cleared by SMS, and a new Google Authenticator release crashes on launch on iOS 27",
+      "zh-Hant": "Google 賬號的兩個訊息：自動鎖號將可用簡訊解鎖；Google Authenticator 新版在 iOS 27 上一開啟就閃退"
+     },
+     "summary": {
+      "zh-Hans": "接着昨天的“被封号”讨论：TechCrunch 报道，Sundar Pichai 在 X 上确认那次锁号是自动账号安全信号触发的，与 Antigravity 无关，Google 将推出短信验证来认证或恢复账号；Google 员工还说，违反 Antigravity 条款只会停用 Antigravity，不会封整个账号。另一边，BleepingComputer 报道，Google Authenticator 5.2.2 在 iOS 27 上启动即崩溃，用户拿不到两步验证码；撰稿时一个 Google 支持帖已有 300 多人报告同样问题，有用户说约 50 个没有同步的验证码无法访问也无法导出。BleepingComputer 建议不要删除 App（会丢掉本地未同步的验证码），还没更新的先别更新，改用备用码或其他设备登录。同一天 Google 还宣布，搜索记录和“用于训练生成式 AI”将拆成两个开关，未来几个月在全球推出。",
+      "en": "Following yesterday’s “banned” discussion, TechCrunch reports that Sundar Pichai confirmed on X that the lockout was triggered by automated account security signals, not Antigravity use, and that Google will roll out SMS verification to authenticate or restore accounts; a Google employee added that breaking Antigravity’s terms only disables Antigravity, not the whole account. Separately, BleepingComputer reports that Google Authenticator 5.2.2 crashes on launch on iOS 27, leaving users without their two-factor codes; at the time of writing more than 300 people had reported the same problem in one Google support thread, and one user said about 50 unsynced codes could be neither opened nor exported. BleepingComputer advises not deleting the app (that would lose locally stored, unsynced codes), holding off on the update if you have not installed it, and signing in with backup codes or another device. The same day Google said search history and “use for training generative AI” will become two separate settings, rolling out globally over the coming months.",
+      "zh-Hant": "接著昨天的“被封號”討論：TechCrunch 報道，Sundar Pichai 在 X 上確認那次鎖號是自動賬號安全訊號觸發的，與 Antigravity 無關，Google 將推出簡訊驗證來認證或恢復賬號；Google 員工還說，違反 Antigravity 條款只會停用 Antigravity，不會封整個賬號。另一邊，BleepingComputer 報道，Google Authenticator 5.2.2 在 iOS 27 上啟動即崩潰，使用者拿不到兩步驗證碼；撰稿時一個 Google 支援帖已有 300 多人報告同樣問題，有使用者說約 50 個沒有同步的驗證碼無法訪問也無法匯出。BleepingComputer 建議不要刪除 App（會丟掉本地未同步的驗證碼），還沒更新的先別更新，改用備用碼或其他裝置登入。同一天 Google 還宣佈，搜尋記錄和“用於訓練生成式 AI”將拆成兩個開關，未來幾個月在全球推出。"
+     },
+     "url": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/",
+     "extra": [
+      "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "AI 加速的攻击落到实处：React2Keys 从 400 个组织偷走 5 万多条凭据，英国养老金部门遇袭被首相称为“AI 赋能”",
+      "en": "AI-accelerated attacks hit home: React2Keys stole more than 50,000 credentials from 400 organisations, and the UK prime minister calls the attack on the pensions department “AI-enabled”",
+      "zh-Hant": "AI 加速的攻擊落到實處：React2Keys 從 400 個組織偷走 5 萬多條憑據，英國養老金部門遇襲被首相稱為“AI 賦能”"
+     },
+     "summary": {
+      "zh-Hans": "BleepingComputer 报道，CloudSEK 拿到攻击者的基础设施后还原出一场 11 月 9 日到 19 日的行动：攻击者用 AI 工具自动化，利用 React 服务端组件的 React2Shell 漏洞（CVE-2025-55182）攻击未打补丁的 Node.js/Next.js 服务器，从 400 个组织的至少 19,000 台主机偷走 5 万多条凭据，包括 AWS、Azure、Google Cloud 的密钥，Anthropic、OpenAI、Gemini 的 API 密钥和 Claude Code 的 OAuth 令牌，并用偷来的令牌让受害者为 AI 请求买单；它每三分钟轮询公开的证书透明度日志，新证书几分钟内就可能成为扫描目标。TechCrunch 报道，英国首相 Andy Burnham 在议会说，针对工作与养老金部（DWP）的攻击“速度和性质表明由 AI 工具辅助”，目前没有个人数据被盗的证据，常规发放照常，但新申请仍受影响。另外，加拿大域名商 easyDNS 的 AWS 账号被入侵，约 10 万活跃用户收到通知，部分客户存放的 AWS 密钥被盗用，28,941 个邮箱的密码哈希没有加盐。",
+      "en": "BleepingComputer reports that CloudSEK, after gaining access to the attacker’s infrastructure, reconstructed a campaign that ran from 9 to 19 November: using AI tools for automation, the attacker exploited the React2Shell flaw in React Server Components (CVE-2025-55182) on unpatched Node.js/Next.js servers and stole more than 50,000 credentials from at least 19,000 hosts at 400 organisations, including AWS, Azure and Google Cloud keys, Anthropic, OpenAI and Gemini API keys and Claude Code OAuth tokens, and used stolen tokens to run AI requests billed to victims; it polls public Certificate Transparency logs every three minutes, so a new certificate can become a scan target within minutes. TechCrunch reports that UK Prime Minister Andy Burnham told Parliament that the speed and nature of the attack on the Department for Work and Pensions (DWP) “does indicate that this was an attack enabled by AI tools”; there is no evidence yet that personal data was stolen, and regular payments continue, but new claims are still disrupted. Separately, the AWS account of Canadian registrar easyDNS was breached: about 100,000 active users were notified, some AWS keys stored by customers were misused, and password hashes for 28,941 mailboxes were unsalted.",
+      "zh-Hant": "BleepingComputer 報道，CloudSEK 拿到攻擊者的基礎設施後還原出一場 11 月 9 日到 19 日的行動：攻擊者用 AI 工具自動化，利用 React 服務端元件的 React2Shell 漏洞（CVE-2025-55182）攻擊未打補丁的 Node.js/Next.js 伺服器，從 400 個組織的至少 19,000 臺主機偷走 5 萬多條憑據，包括 AWS、Azure、Google Cloud 的金鑰，Anthropic、OpenAI、Gemini 的 API 金鑰和 Claude Code 的 OAuth 令牌，並用偷來的令牌讓受害者為 AI 請求買單；它每三分鐘輪詢公開的證書透明度日誌，新證書幾分鐘內就可能成為掃描目標。TechCrunch 報道，英國首相 Andy Burnham 在議會說，針對工作與養老金部（DWP）的攻擊“速度和性質表明由 AI 工具輔助”，目前沒有個人資料被盜的證據，常規發放照常，但新申請仍受影響。另外，加拿大域名商 easyDNS 的 AWS 賬號被入侵，約 10 萬活躍使用者收到通知，部分客戶存放的 AWS 金鑰被盜用，28,941 個郵箱的密碼雜湊沒有加鹽。"
+     },
+     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+     "extra": [
+      "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+      "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "WordPress 缓存插件 WP Rocket 的严重漏洞被大规模利用；微软 Agent Framework 仓库因恶意 PyPI 包仍下线",
+      "en": "A critical flaw in the WordPress caching plugin WP Rocket is under mass exploitation; Microsoft’s Agent Framework repository stays offline after malicious PyPI packages",
+      "zh-Hant": "WordPress 快取外掛 WP Rocket 的嚴重漏洞被大規模利用；微軟 Agent Framework 倉庫因惡意 PyPI 包仍下線"
+     },
+     "summary": {
+      "zh-Hans": "BleepingComputer 报道，WP Rocket 的 CVE-2026-125812 允许未登录的攻击者在网站上写入并执行 PHP 代码，影响 3.24.2 之前的版本，前提是开启了“CSS 背景图懒加载”或“本地托管字体”之一（两者默认关闭）。开发商称插件用于 560 多万个网站、39.4 万个客户；补丁 11 月 19 日已发布。Patchstack 观察到 11 月 25 日出现首批手工利用，第二天变成全自动攻击，已拦截 2.5 万多次恶意请求。升级不会删除已被植入的文件，用过漏洞版本的站长要查日志。The Register 报道，微软 Agent Framework 的 Python 元包 1.26.1 和 1.26.2 被未经授权上传到 PyPI，含窃取凭据的代码，只要 Python 启动就会运行，即使程序没有导入它；微软说仓库会继续下线，直到确认安全，装过这两个版本的环境要当作已被入侵，轮换所有凭据并从干净镜像重建。",
+      "en": "BleepingComputer reports that WP Rocket’s CVE-2026-125812 lets unauthenticated attackers write and run PHP code on a site. It affects versions before 3.24.2 when either “LazyLoad for CSS background images” or “Host Fonts Locally” is enabled (both are off by default). The developer says the plugin runs on more than 5.6 million sites for 394,000 customers; the patch shipped on 19 November. Patchstack saw the first manual exploitation on 25 November and fully automated campaigns the next day, and has blocked more than 25,000 malicious requests. Updating does not remove files already planted, so site owners who ran a vulnerable version should check their logs. The Register reports that versions 1.26.1 and 1.26.2 of Microsoft’s Agent Framework Python meta-package were uploaded to PyPI without authorisation and contained credential-stealing code that runs whenever Python starts, even if the program never imports the package; Microsoft says the repository will stay offline until it is safe to restore, and any environment that installed either version should be treated as compromised, with every credential rotated and the system rebuilt from a clean image.",
+      "zh-Hant": "BleepingComputer 報道，WP Rocket 的 CVE-2026-125812 允許未登入的攻擊者在網站上寫入並執行 PHP 程式碼，影響 3.24.2 之前的版本，前提是開啟了“CSS 背景圖懶載入”或“本地託管字型”之一（兩者預設關閉）。開發商稱外掛用於 560 多萬個網站、39.4 萬個客戶；補丁 11 月 19 日已釋出。Patchstack 觀察到 11 月 25 日出現首批手工利用，第二天變成全自動攻擊，已攔截 2.5 萬多次惡意請求。升級不會刪除已被植入的檔案，用過漏洞版本的站長要查日誌。The Register 報道，微軟 Agent Framework 的 Python 元包 1.26.1 和 1.26.2 被未經授權上傳到 PyPI，含竊取憑據的程式碼，只要 Python 啟動就會執行，即使程式沒有匯入它；微軟說倉庫會繼續下線，直到確認安全，裝過這兩個版本的環境要當作已被入侵，輪換所有憑據並從乾淨映象重建。"
+     },
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+     "extra": [
+      "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "Valve 取消 2027 年 2 月的 Steam Next Fest：新游戏太多，审核排不过来",
+      "en": "Valve cancels the February 2027 Steam Next Fest: too many new games for its review queue",
+      "zh-Hant": "Valve 取消 2027 年 2 月的 Steam Next Fest：新遊戲太多，稽核排不過來"
+     },
+     "summary": {
+      "zh-Hans": "Ars Technica 报道，Valve 取消了原定 2027 年 2 月的 Steam 新品节，理由是 Steam 上的新游戏“近期大幅增加”，审核本应 3 到 5 个工作日，部分已拖到数周，新开发者入驻也要等更久；Valve 会改进提交流程、增加人手，6 月的新品节照常举行，并会在推荐中加入“适量的随机性”。Valve 的公告没提 AI，但 Ars 引用的数据显示：SteamDB 统计 2026 年 10 月上架 3,765 款，2025 年 10 月约 2,000 款；一位 Reddit 用户统计 2026 年上架游戏有略超 40% 自报使用了 AI 内容；10 月那届新品节有 7,240 个免费试玩，比 6 月多 65%。",
+      "en": "Ars Technica reports that Valve has cancelled the Steam Next Fest planned for February 2027, citing “the recent substantial increase in games” shipping on Steam: reviews that should take 3 to 5 business days are stretching to weeks in some cases, and developers new to Steam are waiting longer to complete onboarding. Valve will improve the submission process and hire more staff; June’s Next Fest goes ahead, with “a measured amount of randomness” added to recommendations. Valve’s announcement does not mention AI, but the figures Ars cites are telling: SteamDB counted 3,765 releases in October 2026 against about 2,000 in October 2025; one Reddit user found that just over 40% of games released in 2026 self-report AI content; and October’s Next Fest had 7,240 free demos, 65% more than June’s.",
+      "zh-Hant": "Ars Technica 報道，Valve 取消了原定 2027 年 2 月的 Steam 新品節，理由是 Steam 上的新遊戲“近期大幅增加”，稽核本應 3 到 5 個工作日，部分已拖到數週，新開發者入駐也要等更久；Valve 會改進提交流程、增加人手，6 月的新品節照常舉行，並會在推薦中加入“適量的隨機性”。Valve 的公告沒提 AI，但 Ars 引用的資料顯示：SteamDB 統計 2026 年 10 月上架 3,765 款，2025 年 10 月約 2,000 款；一位 Reddit 使用者統計 2026 年上架遊戲有略超 40% 自報使用了 AI 內容；10 月那屆新品節有 7,240 個免費試玩，比 6 月多 65%。"
+     },
+     "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+     "extra": [
+      "https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/feb_2027"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "nvdriver：一个号称可直接替换 Nvidia 闭源内核驱动的开源 Rust 驱动",
+      "en": "nvdriver: an open-source Rust driver that claims to be a drop-in replacement for Nvidia’s closed kernel driver",
+      "zh-Hant": "nvdriver：一個號稱可直接替換 Nvidia 閉源核心驅動的開源 Rust 驅動"
+     },
+     "summary": {
+      "zh-Hans": "QuixiAI 的 nvdriver 自称是“净室”开发、`no_std` 的 Rust Linux 内核驱动，能配合原版 CUDA、PyTorch、nvidia-smi 等用户态组件运行，并去掉闭源驱动里的一些软件限制（如消费级显卡的 PCIe P2P、NVENC 会话数），在 Tesla V100 上还把显存频率提到 V100S 的出厂规格，README 里列出的带宽提升约 26%。需要注意：README 写明只在 8 张 V100 实体卡上验证过，Maxwell、Pascal 和 Turing 到 Blackwell 等其他架构只是“离线验证、等待实体硬件测试”；超频和解锁可能带来稳定性和保修风险。仓库 11 月 27 日创建，抓取时约 1,640 星；HN 约 770 分、383 条评论。",
+      "en": "QuixiAI’s nvdriver describes itself as a clean-room, no_std Rust Linux kernel driver that works with unmodified CUDA, PyTorch, nvidia-smi and other user-space components and removes some software restrictions in the closed driver (such as PCIe P2P on consumer cards and NVENC session limits); on the Tesla V100 it also raises memory clocks to V100S factory spec, which the README says gives about 26% more bandwidth. Note: the README says it has been verified only on eight physical V100 cards; Maxwell, Pascal and Turing through Blackwell are “verified offline, awaiting physical silicon test”, and the overclocking and unlocks may bring stability and warranty risks. The repository was created on 27 November and had about 1,640 stars when checked; on HN it has about 770 points and 383 comments.",
+      "zh-Hant": "QuixiAI 的 nvdriver 自稱是“淨室”開發、`no_std` 的 Rust Linux 核心驅動，能配合原版 CUDA、PyTorch、nvidia-smi 等使用者態元件執行，並去掉閉源驅動裡的一些軟體限制（如消費級顯示卡的 PCIe P2P、NVENC 會話數），在 Tesla V100 上還把視訊記憶體頻率提到 V100S 的出廠規格，README 裡列出的頻寬提升約 26%。需要注意：README 寫明只在 8 張 V100 實體卡上驗證過，Maxwell、Pascal 和 Turing 到 Blackwell 等其他架構只是“離線驗證、等待實體硬體測試”；超頻和解鎖可能帶來穩定性和保修風險。倉庫 11 月 27 日建立，抓取時約 1,640 星；HN 約 770 分、383 條評論。"
+     },
+     "url": "https://github.com/QuixiAI/nvdriver",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50698903"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "亚马逊推出 AI 原生的文档、表格和幻灯片，AI 代理有自己的光标",
+      "en": "Amazon launches AI-native docs, spreadsheets and slides in which AI agents have their own cursor",
+      "zh-Hant": "亞馬遜推出 AI 原生的文件、表格和幻燈片，AI 代理有自己的游標"
+     },
+     "summary": {
+      "zh-Hans": "TechCrunch 报道，AWS 给代理式工作空间 AWS Quick 加入 Quick Docs、Quick Sheets 和 Quick Slides：AI 代理可以在文件里更新内容、留评论、回应反馈、做修订追踪，并有自己的光标让人看到它在改哪里；它还会根据同事评论、客户邮件或新闻建议修改草稿。Quick Docs 12 月进入预览，表格和幻灯片 2027 年 1 月跟进，AWS Quick 每用户每月 20 美元起。亚马逊此前的 WorkDocs 已停掉；OpenAI 和 Anthropic 近几个月也都推出了文档类产品。",
+      "en": "TechCrunch reports that AWS is adding Quick Docs, Quick Sheets and Quick Slides to its agentic workspace AWS Quick: AI agents can update content, leave comments, respond to feedback and make tracked changes inside files, with their own cursor so people can see where they are working; they can also suggest edits to a draft based on a colleague’s comment, a customer email or breaking news. Quick Docs enters preview in December, with Sheets and Slides following in January 2027; AWS Quick starts at $20 per user per month. Amazon earlier shut down WorkDocs, and OpenAI and Anthropic have both launched document products in recent months.",
+      "zh-Hant": "TechCrunch 報道，AWS 給代理式工作空間 AWS Quick 加入 Quick Docs、Quick Sheets 和 Quick Slides：AI 代理可以在檔案裡更新內容、留評論、回應反饋、做修訂追蹤，並有自己的游標讓人看到它在改哪裡；它還會根據同事評論、客戶郵件或新聞建議修改草稿。Quick Docs 12 月進入預覽，表格和幻燈片 2027 年 1 月跟進，AWS Quick 每使用者每月 20 美元起。亞馬遜此前的 WorkDocs 已停掉；OpenAI 和 Anthropic 近幾個月也都推出了文件類產品。"
+     },
+     "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+     "extra": [
+      "https://www.theregister.com/saas/2026/11/30/amazon-wants-you-to-forget-it-killed-its-last-office-suite-so-youll-try-its-new-office-suite/5313451"
+     ]
+    }
+   ],
+   "opportunities": {
+    "zh-Hans": [
+     "后量子 TLS 配置检查器 — CIRG 建议选最高安全等级、用混合方案、保持可替换：一周做一个在线检查工具，输入域名就报告它的 TLS 握手是否用了后量子或混合密钥交换、用的是哪个参数等级、证书和客户端兼容性如何，并给出按优先级排序的修改建议。面向中小 SaaS 和运维；不要借这次论文渲染恐慌。",
+     "Python 环境的“启动即执行”代码扫描 — Agent Framework 的恶意版本在 Python 启动时就运行：一周做一个 CI 检查和本地命令，列出 site-packages 里会在启动时执行代码的 .pth 文件和钩子，对比包的历史版本，发现新增可疑代码就阻止构建。",
+     "新站上线“第一小时”外部体检 — React2Keys 每三分钟扫一次证书透明度日志，新证书几分钟内就会被扫描：一周做一个服务，在你签发证书或部署时立刻从外部检查已知高危漏洞、暴露的 .env 和调试接口，比攻击者先到一步。按站点订阅收费。",
+     "AI 实验室安全承诺追踪表 — Anthropic 的六周推迟、14 天等待期，OpenAI 的困惑度公开，都是可以核对的承诺：一周做一个公开追踪页，逐条记录各家承诺、原文出处、时间和是否兑现，变化时推送。靠新闻通讯和机构订阅赚钱；只引用原文，不做打分噱头。",
+     "AI 代理改文档的审阅视图 — AWS Quick 让代理直接在文件里做修订：一周做一个插件或工具，把代理在 Google Docs、Word 等里的修改按来源、依据和影响分组，标出代理引用的邮件或数据，让人一键接受或拒绝。面向法务、销售等文档多的团队。"
+    ],
+    "en": [
+     "A post-quantum TLS configuration checker — CIRG recommends the highest security level, hybrids and the ability to swap algorithms. In a week, build an online checker: enter a domain and it reports whether the TLS handshake uses post-quantum or hybrid key exchange, which parameter level, and how certificates and client compatibility look, with prioritised fixes. Aim it at small SaaS teams and operations staff, and do not use the paper to stoke fear.",
+     "A scanner for code that runs when Python starts — The malicious Agent Framework versions ran as soon as Python started. In a week, build a CI check and local command that lists .pth files and hooks in site-packages that execute code at startup, compares them with earlier versions of each package, and blocks the build when suspicious new code appears.",
+     "A “first hour” outside check for new sites — React2Keys polled Certificate Transparency logs every three minutes, so new certificates were scanned within minutes. In a week, build a service that, the moment you issue a certificate or deploy, checks from outside for known critical flaws, exposed .env files and debug endpoints, getting there before attackers do. Charge a subscription per site.",
+     "A tracker of AI labs’ safety commitments — Anthropic’s six-week delay and 14-day waiting period, and OpenAI’s published perplexity measure, are commitments that can be checked. In a week, build a public tracker listing each lab’s commitments with the original source, date and whether they have been kept, with alerts when anything changes. Make money from a newsletter and institutional subscriptions; quote only the sources and avoid gimmicky scores.",
+     "A review view for AI agents’ edits to documents — AWS Quick lets agents make tracked changes directly in files. In a week, build a plug-in or tool that groups an agent’s edits in Google Docs, Word and similar apps by source, rationale and impact, shows the emails or data the agent relied on, and lets people accept or reject each with one click. Aim it at document-heavy teams such as legal and sales."
+    ],
+    "zh-Hant": [
+     "後量子 TLS 配置檢查器 — CIRG 建議選最高安全等級、用混合方案、保持可替換：一週做一個線上檢查工具，輸入域名就報告它的 TLS 握手是否用了後量子或混合金鑰交換、用的是哪個引數等級、證書和客戶端相容性如何，並給出按優先順序排序的修改建議。面向中小 SaaS 和運維；不要借這次論文渲染恐慌。",
+     "Python 環境的“啟動即執行”程式碼掃描 — Agent Framework 的惡意版本在 Python 啟動時就執行：一週做一個 CI 檢查和本地命令，列出 site-packages 裡會在啟動時執行程式碼的 .pth 檔案和鉤子，對比包的歷史版本，發現新增可疑程式碼就阻止構建。",
+     "新站上線“第一小時”外部體檢 — React2Keys 每三分鐘掃一次證書透明度日誌，新證書幾分鐘內就會被掃描：一週做一個服務，在你簽發證書或部署時立刻從外部檢查已知高危漏洞、暴露的 .env 和除錯介面，比攻擊者先到一步。按站點訂閱收費。",
+     "AI 實驗室安全承諾追蹤表 — Anthropic 的六週推遲、14 天等待期，OpenAI 的困惑度公開，都是可以核對的承諾：一週做一個公開追蹤頁，逐條記錄各家承諾、原文出處、時間和是否兌現，變化時推送。靠新聞通訊和機構訂閱賺錢；只引用原文，不做打分噱頭。",
+     "AI 代理改文件的審閱檢視 — AWS Quick 讓代理直接在檔案裡做修訂：一週做一個外掛或工具，把代理在 Google Docs、Word 等裡的修改按來源、依據和影響分組，標出代理引用的郵件或資料，讓人一鍵接受或拒絕。面向法務、銷售等文件多的團隊。"
+    ]
+   },
+   "opportunities_broad": {
+    "zh-Hans": [
+     "两步验证码“备份和换机”助手 — 一步步带用户检查自己的验证器 App 有没有云同步或导出、每个重要账号（银行、邮箱、政务、工作）有没有备用码和第二种验证方式，生成一张打印用的应急清单，并在换手机、App 大版本更新前提醒先备份。 几乎所有人都在用两步验证，但很少人备份。BleepingComputer 报道，Google Authenticator 5.2.2 在 iOS 27 上启动即崩溃，一个支持帖里已有 300 多人报告；有小企业主说进不了多个业务账号和服务器，有用户约 50 个未同步的验证码无法访问。Google 同日宣布将用短信验证帮助解除自动锁号，说明“进不去账号”是大众问题。",
+     "小网站“插件漏洞警报 + 一步缓解”服务 — 站长登记自己的 WordPress 网站（或装一个只读插件），一旦用到的插件出现正在被利用的漏洞，立刻收到用大白话写的提醒：受不受影响、怎么临时关掉风险功能、升级到哪个版本、要不要查日志，可选付费代办。 小店、诊所、餐馆和工作室大量用 WordPress，多数人不看安全公告。BleepingComputer 报道，WP Rocket 漏洞的插件用于 560 多万个网站、39.4 万个客户，补丁发布一周后出现全自动攻击，Patchstack 已拦截 2.5 万多次恶意请求；而升级不会删掉已植入的文件。",
+     "AI 和云账号的“密钥被盗刷”警报 — 帮小商家和自己做网站的人盘点用到的 AI 接口密钥、云账号和支付接口，设置用量和预算上限，接入账单异常提醒，一旦发现异常就一步步引导轮换密钥、查看是谁在用。 越来越多小商家和非程序员用 AI 建站和接入 AI 接口。BleepingComputer 报道，React2Keys 从 400 个组织的至少 19,000 台主机偷走 5 万多条凭据，目标包括 AWS 密钥和 Anthropic、OpenAI、Gemini 的 API 密钥，还用偷来的 Claude Code 令牌让受害者为 AI 请求付费；easyDNS 也有客户存放的 AWS 密钥被盗用。",
+     "Steam 玩家的“新游戏筛选器” — 一个网站或浏览器插件：按玩家口味筛选每周新上架和试玩的游戏，显示是否自报使用 AI 内容、评测数量和趋势、开发者过往作品，每周给出一份人工复核过的精选清单。 Steam 玩家数量庞大，新游戏多到 Valve 都取消了 2 月的新品节。Ars Technica 引用 SteamDB：2026 年 10 月上架 3,765 款，一年前约 2,000 款；10 月新品节有 7,240 个试玩；有统计称 2026 年上架游戏略超 40% 自报使用 AI 内容。玩家越来越难找到值得玩的游戏。",
+     "独立游戏开发者的“上架前自查”工具 — 开发者上传商店页文案、截图、内容问卷和构建说明，工具对照 Steam 公开的审核要求逐条检查常见被打回的问题，生成修改清单和提交时间建议，减少来回审核。 每月有数千款新游戏提交 Steam（2026 年 10 月上架 3,765 款），Valve 说审核本应 3 到 5 个工作日，部分已拖到数周，新开发者入驻更慢；每打回一次就再排一次队。",
+     "科技恐慌新闻的“人话核查卡” — 遇到“加密被 AI 攻破”“某某账号会被封”这类刷屏消息时，工具用一张卡片说清：哪些已被可靠来源证实、哪些只是传闻、对普通人有没有影响、现在要不要做什么，附原始出处，可一键分享到家庭群。 刷屏的科技传闻会传到每个人的家庭群。The Verge 报道，周末“RSA-2048 被攻破”的说法广泛传播，马斯克回复称“听几个人说过”，但事后公开的论文与 RSA 无关，CIRG 也说新攻击远不能威胁现行标准；NPR 引述研究者的话说这些猜测“制造了不必要的恐慌”。"
+    ],
+    "en": [
+     "A two-factor code “backup and new phone” helper — Walks people through checking whether their authenticator app syncs or exports, whether each important account (bank, email, government, work) has backup codes and a second sign-in method, produces a printable emergency sheet, and reminds them to back up before changing phones or installing a major app update. Almost everyone uses two-factor authentication, but few people back it up. BleepingComputer reports that Google Authenticator 5.2.2 crashes on launch on iOS 27, with more than 300 reports in one support thread; a small business owner said they could not reach several business accounts and servers, and one user could not open about 50 unsynced codes. The same day Google said it will use SMS verification to clear automatic lockouts, a sign that “I can’t get into my account” is a mass problem.",
+     "A plug-in vulnerability alert and one-step mitigation service for small sites — Site owners register their WordPress site (or install a read-only plug-in); as soon as a plug-in they use has a flaw under active exploitation, they get a plain-language alert: whether they are affected, how to switch off the risky feature for now, which version to upgrade to and whether to check their logs, with optional paid help. Shops, clinics, restaurants and studios run WordPress in large numbers, and most owners never read security advisories. BleepingComputer reports that WP Rocket, the plug-in with the flaw, runs on more than 5.6 million sites for 394,000 customers; fully automated attacks began a week after the patch, Patchstack has blocked more than 25,000 malicious requests, and updating does not remove files already planted.",
+     "A “stolen key” alarm for AI and cloud accounts — Helps small businesses and people who build their own sites list the AI API keys, cloud accounts and payment APIs they use, set usage and budget caps, connect billing anomaly alerts, and, when something looks wrong, guides them step by step to rotate keys and see who is using them. More and more small businesses and non-programmers build sites with AI and connect AI APIs. BleepingComputer reports that React2Keys stole more than 50,000 credentials from at least 19,000 hosts at 400 organisations, targeting AWS keys and Anthropic, OpenAI and Gemini API keys, and used stolen Claude Code tokens to make victims pay for AI requests; at easyDNS, too, AWS keys stored by customers were misused.",
+     "A new-game finder for Steam players — A website or browser extension that filters each week’s new releases and demos by a player’s taste, shows whether a game self-reports AI content, its review count and trend and the developer’s past work, and publishes a weekly hand-checked shortlist. Steam has a huge player base, and new games are now so numerous that Valve cancelled February’s Next Fest. Ars Technica cites SteamDB: 3,765 releases in October 2026, against about 2,000 a year earlier; October’s Next Fest had 7,240 demos; one count found that just over 40% of 2026 releases self-report AI content. Players find it ever harder to spot games worth playing.",
+     "A pre-submission check for indie game developers — Developers upload store page copy, screenshots, the content survey and build notes, and the tool checks them item by item against Steam’s public review requirements for common reasons games get sent back, producing a fix list and a suggested submission schedule to cut down on review round trips. Thousands of new games reach Steam every month (3,765 releases in October 2026). Valve says reviews should take 3 to 5 business days but some now take weeks, and onboarding for new developers is slower still; every rejection means queuing again.",
+     "A plain-language fact card for scary tech news — When viral claims such as “AI has broken encryption” or “your account will be banned” spread, the tool explains on one card what reliable sources have confirmed, what is only rumour, whether ordinary people are affected and whether to do anything now, with the original sources, ready to share to a family group chat. Viral tech rumours reach everyone’s family chats. The Verge reports that the weekend claim that RSA-2048 had been broken spread widely, with Elon Musk replying that he had “heard this from a few people”, yet the paper published afterwards has nothing to do with RSA, and CIRG says the new attack falls far short of threatening current standards; NPR quotes a researcher saying the speculation “created unnecessary alarm”."
+    ],
+    "zh-Hant": [
+     "兩步驗證碼“備份和換機”助手 — 一步步帶使用者檢查自己的驗證器 App 有沒有云同步或匯出、每個重要賬號（銀行、郵箱、政務、工作）有沒有備用碼和第二種驗證方式，生成一張列印用的應急清單，並在換手機、App 大版本更新前提醒先備份。 幾乎所有人都在用兩步驗證，但很少人備份。BleepingComputer 報道，Google Authenticator 5.2.2 在 iOS 27 上啟動即崩潰，一個支援帖裡已有 300 多人報告；有小企業主說進不了多個業務賬號和伺服器，有使用者約 50 個未同步的驗證碼無法訪問。Google 同日宣佈將用簡訊驗證幫助解除自動鎖號，說明“進不去賬號”是大眾問題。",
+     "小網站“外掛漏洞警報 + 一步緩解”服務 — 站長登記自己的 WordPress 網站（或裝一個只讀外掛），一旦用到的外掛出現正在被利用的漏洞，立刻收到用大白話寫的提醒：受不受影響、怎麼臨時關掉風險功能、升級到哪個版本、要不要查日誌，可選付費代辦。 小店、診所、餐館和工作室大量用 WordPress，多數人不看安全公告。BleepingComputer 報道，WP Rocket 漏洞的外掛用於 560 多萬個網站、39.4 萬個客戶，補丁釋出一週後出現全自動攻擊，Patchstack 已攔截 2.5 萬多次惡意請求；而升級不會刪掉已植入的檔案。",
+     "AI 和雲賬號的“金鑰被盜刷”警報 — 幫小商家和自己做網站的人盤點用到的 AI 介面金鑰、雲賬號和支付介面，設定用量和預算上限，接入賬單異常提醒，一旦發現異常就一步步引導輪換金鑰、檢視是誰在用。 越來越多小商家和非程式設計師用 AI 建站和接入 AI 介面。BleepingComputer 報道，React2Keys 從 400 個組織的至少 19,000 臺主機偷走 5 萬多條憑據，目標包括 AWS 金鑰和 Anthropic、OpenAI、Gemini 的 API 金鑰，還用偷來的 Claude Code 令牌讓受害者為 AI 請求付費；easyDNS 也有客戶存放的 AWS 金鑰被盜用。",
+     "Steam 玩家的“新遊戲篩選器” — 一個網站或瀏覽器外掛：按玩家口味篩選每週新上架和試玩的遊戲，顯示是否自報使用 AI 內容、評測數量和趨勢、開發者過往作品，每週給出一份人工複核過的精選清單。 Steam 玩家數量龐大，新遊戲多到 Valve 都取消了 2 月的新品節。Ars Technica 引用 SteamDB：2026 年 10 月上架 3,765 款，一年前約 2,000 款；10 月新品節有 7,240 個試玩；有統計稱 2026 年上架遊戲略超 40% 自報使用 AI 內容。玩家越來越難找到值得玩的遊戲。",
+     "獨立遊戲開發者的“上架前自查”工具 — 開發者上傳商店頁文案、截圖、內容問卷和構建說明，工具對照 Steam 公開的稽核要求逐條檢查常見被打回的問題，生成修改清單和提交時間建議，減少來回稽核。 每月有數千款新遊戲提交 Steam（2026 年 10 月上架 3,765 款），Valve 說稽核本應 3 到 5 個工作日，部分已拖到數週，新開發者入駐更慢；每打回一次就再排一次隊。",
+     "科技恐慌新聞的“人話核查卡” — 遇到“加密被 AI 攻破”“某某賬號會被封”這類刷屏訊息時，工具用一張卡片說清：哪些已被可靠來源證實、哪些只是傳聞、對普通人有沒有影響、現在要不要做什麼，附原始出處，可一鍵分享到家庭群。 刷屏的科技傳聞會傳到每個人的家庭群。The Verge 報道，週末“RSA-2048 被攻破”的說法廣泛傳播，馬斯克回覆稱“聽幾個人說過”，但事後公開的論文與 RSA 無關，CIRG 也說新攻擊遠不能威脅現行標準；NPR 引述研究者的話說這些猜測“製造了不必要的恐慌”。"
+    ]
+   },
+   "follow": [
+    {
+     "title": {
+      "zh-Hans": "anthropics/formal-math: lattices",
+      "en": "anthropics/formal-math: lattices",
+      "zh-Hant": "anthropics/formal-math: lattices"
+     },
+     "summary": {
+      "zh-Hans": "Anthropic 公开的 4 篇格密码论文和 Lean 4 形式化证明，README 写清了哪些已形式化、哪些与原文有出入、读者需要信任什么，以及怎样在本地复查（约一小时，12 核）。",
+      "en": "Anthropic’s four papers on lattice cryptography and their Lean 4 formalization; the README sets out what is formalized, where it departs from the papers, what a reader has to trust, and how to re-check it locally (a little over an hour on 12 cores).",
+      "zh-Hant": "Anthropic 公開的 4 篇格密碼論文和 Lean 4 形式化證明，README 寫清了哪些已形式化、哪些與原文有出入、讀者需要信任什麼，以及怎樣在本地複查（約一小時，12 核）。"
+     },
+     "url": "https://github.com/anthropics/formal-math/tree/main/lattices"
+    },
+    {
+     "title": {
+      "zh-Hans": "CIRG Statement 1: Initial Assessment of Anthropic’s Findings on Lattice Cryptography",
+      "en": "CIRG Statement 1: Initial Assessment of Anthropic’s Findings on Lattice Cryptography",
+      "zh-Hant": "CIRG Statement 1: Initial Assessment of Anthropic’s Findings on Lattice Cryptography"
+     },
+     "summary": {
+      "zh-Hans": "21 位密码学家的第一份正式评估，把“渐近意义上的突破”和“对现行标准的实际威胁”分得很清楚，并给出迁移建议。",
+      "en": "The first formal assessment by 21 cryptographers, drawing a clear line between an asymptotic breakthrough and a practical threat to current standards, with recommendations for the migration.",
+      "zh-Hant": "21 位密碼學家的第一份正式評估，把“漸近意義上的突破”和“對現行標準的實際威脅”分得很清楚，並給出遷移建議。"
+     },
+     "url": "https://cirg.org/statements/1/"
+    },
+    {
+     "title": {
+      "zh-Hans": "Scott Aaronson: Now It Can Be Told",
+      "en": "Scott Aaronson: Now It Can Be Told",
+      "zh-Hant": "Scott Aaronson: Now It Can Be Told"
+     },
+     "summary": {
+      "zh-Hans": "量子计算理论家的解读：为什么 Ring-LWE 和 Module-LWE 不能再视为量子难题，以及为什么这不是对现有加密的迫切威胁。",
+      "en": "A quantum computing theorist explains why Ring-LWE and Module-LWE can no longer be considered quantumly hard, and why this is not an urgent threat to today’s encryption.",
+      "zh-Hant": "量子計算理論家的解讀：為什麼 Ring-LWE 和 Module-LWE 不能再視為量子難題，以及為什麼這不是對現有加密的迫切威脅。"
+     },
+     "url": "https://scottaaronson.blog/?p=10405"
+    },
+    {
+     "title": {
+      "zh-Hans": "Dario Amodei: We Must Pace the Frontier, Part 2",
+      "en": "Dario Amodei: We Must Pace the Frontier, Part 2",
+      "zh-Hant": "Dario Amodei: We Must Pace the Frontier, Part 2"
+     },
+     "summary": {
+      "zh-Hans": "五条立法原则全文，以及 Anthropic 已经采取的具体措施（推迟预训练、14 天等待期、人员调动、安全修复数量）。",
+      "en": "The full five principles for legislation, plus the concrete steps Anthropic says it has taken (delayed pretraining, a 14-day waiting period, staff moves and the number of security fixes).",
+      "zh-Hant": "五條立法原則全文，以及 Anthropic 已經採取的具體措施（推遲預訓練、14 天等待期、人員調動、安全修復數量）。"
+     },
+     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    {
+     "title": {
+      "zh-Hans": "OpenAI: People must remain in control of the future",
+      "en": "OpenAI: People must remain in control of the future",
+      "zh-Hant": "OpenAI: People must remain in control of the future"
+     },
+     "summary": {
+      "zh-Hans": "OpenAI 对“能力门槛 + 共同安全标准”的提议，可以和 Amodei 的文章对照着读。",
+      "en": "OpenAI’s proposal for capability thresholds plus shared safety standards; worth reading side by side with Amodei’s essay.",
+      "zh-Hant": "OpenAI 對“能力門檻 + 共同安全標準”的提議，可以和 Amodei 的文章對照著讀。"
+     },
+     "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+    }
+   ]
+  },
   {
    "date": "2026-11-30",
    "path": "digest/2026-11-30/",
