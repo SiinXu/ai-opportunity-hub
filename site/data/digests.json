@@ -1,6 +1,262 @@
 {
- "latest": "2026-12-01",
+ "latest": "2026-12-02",
  "digests": [
+  {
+   "date": "2026-12-02",
+   "path": "digest/2026-12-02/",
+   "title": {
+    "zh-Hans": "早间技术热点 · 2026-12-02",
+    "en": "Morning tech digest · 2026-12-02",
+    "zh-Hant": "早間技術熱點 · 2026-12-02"
+   },
+   "lede": {
+    "zh-Hans": "上海时间早间例行简报：Amazon 发布首个开源权重模型 Ergo，AWS re:Invent 以“代理”为主线推出 Greenlight 和 Athena 内置 DuckDB；CISA 确认已处置多起攻击者使用代理式攻击框架的事件；Ars Technica 梳理 Anthropic 密码论文；Astral 发布 ty 1.0；研究者称 19 个山寨 Meta Ads Manager App 通过苹果审核；atproto Spaces 公测；Google 将允许不关搜索历史也退出 AI 训练。并给出 4 个开发者方向和 6 个面向普通人和中小商家的方向。",
+    "en": "Morning brief (Asia/Shanghai): Amazon releases its first open-weights model, Ergo, and AWS re:Invent centres on agents with Greenlight and DuckDB inside Athena; CISA confirms it has responded to several incidents in which attackers used agentic attack frameworks; Ars Technica explains Anthropic’s cryptography paper; Astral ships ty 1.0; a researcher says 19 fake Meta Ads Manager apps passed Apple’s review; atproto Spaces enters public beta; Google will let people opt out of AI training without turning off search history. Four developer ideas and six ideas for ordinary people and small businesses follow.",
+    "zh-Hant": "上海時間早間例行簡報：Amazon 釋出首個開源權重模型 Ergo，AWS re:Invent 以“代理”為主線推出 Greenlight 和 Athena 內建 DuckDB；CISA 確認已處置多起攻擊者使用代理式攻擊框架的事件；Ars Technica 梳理 Anthropic 密碼論文；Astral 釋出 ty 1.0；研究者稱 19 個山寨 Meta Ads Manager App 透過蘋果稽核；atproto Spaces 公測；Google 將允許不關搜尋歷史也退出 AI 訓練。並給出 4 個開發者方向和 6 個面向普通人和中小商家的方向。"
+   },
+   "top": [
+    {
+     "title": {
+      "zh-Hans": "Amazon 发布首个开源权重模型 Ergo：主打编程和代理任务，速度快、成本低",
+      "en": "Amazon releases Ergo, its first open-weights model, aimed at coding and agent work, with speed and low cost as the pitch",
+      "zh-Hant": "Amazon 釋出首個開源權重模型 Ergo：主打程式設計和代理任務，速度快、成本低"
+     },
+     "summary": {
+      "zh-Hans": "Amazon 在官方博客称 Ergo 是面向软件工程和企业代理工作的推理模型，以完全开源权重发布，许可免费，可运行、微调、修改和再分发，也可用于商业产品，但需遵守可接受使用政策；可在 Amazon Bedrock 使用，今天也进入 Kiro。官方称它在其报告的 7 项编程基准上是美国开源权重模型第一，DeepSWE 为 74.2%（该表里 Kimi K3.1 Pro 为 77.9%）；这些数字绝大多数是 Amazon 自己跑的，未经独立复现。HN 上约 838 分、361 条评论。",
+      "en": "On its blog Amazon calls Ergo a reasoning model for software engineering and enterprise agent work, released with fully open weights under a free licence that allows running, fine-tuning, modifying and redistributing it, including in commercial products, subject to an acceptable use policy. It is available on Amazon Bedrock and in Kiro today. Amazon says it ranks first among U.S. open-weights models on all seven coding benchmarks it reports, with 74.2% on DeepSWE (Kimi K3.1 Pro is at 77.9% in the same table). Most of these numbers were run by Amazon itself and have not been independently reproduced. About 838 points and 361 comments on HN.",
+      "zh-Hant": "Amazon 在官方部落格稱 Ergo 是面向軟體工程和企業代理工作的推理模型，以完全開源權重發布，許可免費，可執行、微調、修改和再分發，也可用於商業產品，但需遵守可接受使用政策；可在 Amazon Bedrock 使用，今天也進入 Kiro。官方稱它在其報告的 7 項程式設計基準上是美國開源權重模型第一，DeepSWE 為 74.2%（該表裡 Kimi K3.1 Pro 為 77.9%）；這些數字絕大多數是 Amazon 自己跑的，未經獨立復現。HN 上約 838 分、361 條評論。"
+     },
+     "url": "https://www.aboutamazon.com/amazon-ergo",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50718402"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "AWS re:Invent 把“代理”当主角：Greenlight 管住代理，Athena 内置 DuckDB",
+      "en": "AWS re:Invent makes agents the star: Greenlight to keep them in check, and DuckDB inside Athena",
+      "zh-Hant": "AWS re:Invent 把“代理”當主角：Greenlight 管住代理，Athena 內建 DuckDB"
+     },
+     "summary": {
+      "zh-Hans": "The Register 报道，AWS Greenlight（公开预览）用策略控制加“自动推理”，让代理在不用时刻盯着的情况下，不会把钱转错账户或泄露客户数据。另一篇报道说 AWS 把 DuckDB 集成进 Athena（预览），按 AWS 的说法，超过 100 GB 的查询成本降低 50%，速度是 Athena 引擎第 3 版的 2 倍；理由是代理会把问题拆成并行子查询，对数据的使用方式和人不同。这些性能数字是 AWS 自己的说法。",
+      "en": "The Register reports that AWS Greenlight (public preview) combines policy controls with “automated reasoning” so agents do not, for example, move money to the wrong account or expose customer data, without anyone watching every step. A second report says AWS is integrating DuckDB into Athena (preview); according to AWS, queries beyond 100 GB cost 50% less and run 2x faster than Athena engine version 3, because agents split questions into parallel sub-queries and use data differently from people. These performance figures are AWS’s own.",
+      "zh-Hant": "The Register 報道，AWS Greenlight（公開預覽）用策略控制加“自動推理”，讓代理在不用時刻盯著的情況下，不會把錢轉錯賬戶或洩露客戶資料。另一篇報道說 AWS 把 DuckDB 整合進 Athena（預覽），按 AWS 的說法，超過 100 GB 的查詢成本降低 50%，速度是 Athena 引擎第 3 版的 2 倍；理由是代理會把問題拆成並行子查詢，對資料的使用方式和人不同。這些效能數字是 AWS 自己的說法。"
+     },
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
+     "extra": [
+      "https://www.theregister.com/ai-and-ml/2026/12/01/faced-with-ai-agent-quack-up-aws-embraces-duck/5313745"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "新进展：CISA 确认已处置“多起”攻击者使用代理式攻击框架的事件，加拿大也承认遭 AI 赋能攻击",
+      "en": "Update: CISA says it has responded to “numerous” incidents in which attackers used agentic attack frameworks, and Canada admits to AI-enabled attacks too",
+      "zh-Hant": "新進展：CISA 確認已處置“多起”攻擊者使用代理式攻擊框架的事件，加拿大也承認遭 AI 賦能攻擊"
+     },
+     "summary": {
+      "zh-Hans": "接着昨天的 React2Keys 和英国养老金部门事件，The Register 报道：CISA 称截至 11 月，已观察并处置多起攻击者用代理式攻击框架（文中列举 ARTEX、Cairn、PentAGI、HexStrike、Cyber Strike AI）自动化攻击各阶段的事件，目标包括联邦民用机构、州和地方政府及关键基础设施；这些工具不改变攻击手法和漏洞，但提高速度和规模。CISA 建议立即减少暴露在互联网的资产、及时打补丁并优先处理最高风险漏洞、使用抗钓鱼的多因素认证、分段网络、最小权限。CISA 没有透露具体事件。",
+      "en": "Following yesterday’s React2Keys and UK pensions stories, The Register reports that CISA says that as of November it had observed and responded to numerous incidents in which attackers used agentic offensive frameworks (the article names ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI) to automate stages of attacks on federal civilian agencies, state, local, tribal and territorial governments and critical infrastructure. The tools do not change techniques or the flaws targeted, but add speed and scale. CISA urges organisations to cut internet-facing assets, patch promptly and prioritise the highest-risk flaws, use phishing-resistant MFA, segment networks and apply least privilege. CISA did not share details of the incidents.",
+      "zh-Hant": "接著昨天的 React2Keys 和英國養老金部門事件，The Register 報道：CISA 稱截至 11 月，已觀察並處置多起攻擊者用代理式攻擊框架（文中列舉 ARTEX、Cairn、PentAGI、HexStrike、Cyber Strike AI）自動化攻擊各階段的事件，目標包括聯邦民用機構、州和地方政府及關鍵基礎設施；這些工具不改變攻擊手法和漏洞，但提高速度和規模。CISA 建議立即減少暴露在網際網路的資產、及時打補丁並優先處理最高風險漏洞、使用抗釣魚的多因素認證、分段網路、最小許可權。CISA 沒有透露具體事件。"
+     },
+     "url": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+     "extra": [
+      "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "新进展：Ars Technica 梳理 Anthropic 密码论文——“重要，但不是别人说的那个原因”",
+      "en": "Update: Ars Technica on Anthropic’s cryptography paper: “important, but not for the reasons we were told”",
+      "zh-Hant": "新進展：Ars Technica 梳理 Anthropic 密碼論文——“重要，但不是別人說的那個原因”"
+     },
+     "summary": {
+      "zh-Hans": "昨天的格密码论文有了更多外部解读。Ars Technica 称，周末的恐慌来自夸张的标题，论文本身描述的是对 MLWE（ML-KEM 和 ML-DSA 的数学基础）的极度理论化攻击：用在最弱的 ML-KEM-512 上，中间问题的维度超过 2 的 10,400 次方；研究者小组估计所需的 2 的 1000 次方次量子运算远超最小参数集的代价。HN 上 argmin 的《Cryptopocalypse》约 446 分、250 条评论。",
+      "en": "Yesterday’s lattice cryptography papers now have more outside reading. Ars Technica says the weekend panic came from hyperbolic headlines, while the paper describes a wildly theoretical attack on MLWE, the basis of ML-KEM and ML-DSA: applied to the weakest ML-KEM-512, the intermediate problems have more than 2^10,400 dimensions, and a panel of researchers estimates the 2^1,000 quantum operations needed far exceed the cost for the smallest parameter sets. On HN, argmin’s “Cryptopocalypse” has about 446 points and 250 comments.",
+      "zh-Hant": "昨天的格密碼論文有了更多外部解讀。Ars Technica 稱，週末的恐慌來自誇張的標題，論文字身描述的是對 MLWE（ML-KEM 和 ML-DSA 的數學基礎）的極度理論化攻擊：用在最弱的 ML-KEM-512 上，中間問題的維度超過 2 的 10,400 次方；研究者小組估計所需的 2 的 1000 次方次量子運算遠超最小引數集的代價。HN 上 argmin 的《Cryptopocalypse》約 446 分、250 條評論。"
+     },
+     "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+     "extra": [
+      "https://www.argmin.net/p/cryptopocalypse",
+      "https://news.ycombinator.com/item?id=50716305"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "ty 1.0 发布：Astral 的 Rust 编写的 Python 类型检查器和语言服务器，称已是 OpenAI 的默认类型检查器",
+      "en": "ty 1.0 is out: Astral’s Rust-based Python type checker and language server, which it says is now OpenAI’s default type checker",
+      "zh-Hant": "ty 1.0 釋出：Astral 的 Rust 編寫的 Python 型別檢查器和語言伺服器，稱已是 OpenAI 的預設型別檢查器"
+     },
+     "summary": {
+      "zh-Hans": "Astral 称，ty 在 OpenAI 内部迁移后，类型检查中位数快 24 倍、峰值内存降低 73%；在其基准的 18 个项目中有 16 个最快；PyPI 下载量 2025 年 10 月到 2026 年 10 月增长 29 倍。11 月对下载量前 25,000 个 PyPI 包的审计显示，有类型检查器的仓库中 11.6% 用 ty，排在 mypy 和 Pyright 之后。这些都是 Astral 自己的数据。HN 约 393 分、96 条评论。",
+      "en": "Astral says that after migrating inside OpenAI, type checking is a median 24x faster with 73% lower peak memory; ty was fastest on 16 of 18 projects in its benchmarks; and its PyPI downloads grew 29x between October 2025 and October 2026. A November audit of the 25,000 most-downloaded PyPI packages found 11.6% of repositories with a type checker used ty, third behind mypy and Pyright. All of these are Astral’s own figures. About 393 points and 96 comments on HN.",
+      "zh-Hant": "Astral 稱，ty 在 OpenAI 內部遷移後，型別檢查中位數快 24 倍、峰值記憶體降低 73%；在其基準的 18 個專案中有 16 個最快；PyPI 下載量 2025 年 10 月到 2026 年 10 月增長 29 倍。11 月對下載量前 25,000 個 PyPI 包的審計顯示，有型別檢查器的倉庫中 11.6% 用 ty，排在 mypy 和 Pyright 之後。這些都是 Astral 自己的資料。HN 約 393 分、96 條評論。"
+     },
+     "url": "https://astral.sh/blog/ty-1.0",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50717444"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "安全研究者称 19 个山寨“Meta Ads Manager”App 在 12 天内通过苹果审核，其中两个买到了苹果的置顶搜索广告位",
+      "en": "A researcher says 19 fake “Meta Ads Manager” apps passed Apple’s review in 12 days, and two bought Apple’s top search ad slot",
+      "zh-Hant": "安全研究者稱 19 個山寨“Meta Ads Manager”App 在 12 天內透過蘋果稽核，其中兩個買到了蘋果的置頂搜尋廣告位"
+     },
+     "summary": {
+      "zh-Hans": "独立研究者 Hussein Saleh 称，这些 App 审核时是报价、账本之类的无害工具，上线后由攻击者一侧的开关变成 Meta 广告管理器，在 App 内打开 Facebook 真实登录页并读取登录会话 cookie，两步验证也挡不住。以上是该研究者一家之言，我没有找到苹果的回应；他称自己 2025 年 7 月就报告过同类手法。HN 约 400 分、170 条评论。",
+      "en": "Independent researcher Hussein Saleh says the apps looked like harmless quote or ledger tools in review, then a switch on the attacker’s side turned them into a Meta Ads Manager that opens Facebook’s real login inside the app and reads the session cookies, which two-factor authentication does not stop. This is one researcher’s account and I found no response from Apple; he says he reported the same technique in July 2025. About 400 points and 170 comments on HN.",
+      "zh-Hant": "獨立研究者 Hussein Saleh 稱，這些 App 稽核時是報價、賬本之類的無害工具，上線後由攻擊者一側的開關變成 Meta 廣告管理器，在 App 內開啟 Facebook 真實登入頁並讀取登入會話 cookie，兩步驗證也擋不住。以上是該研究者一家之言，我沒有找到蘋果的回應；他稱自己 2025 年 7 月就報告過同類手法。HN 約 400 分、170 條評論。"
+     },
+     "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50714812"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "AT Protocol 的 Spaces 公测上线：可以在小范围群体内共享数据，不再只有“全网公开”",
+      "en": "The AT Protocol’s Spaces enters public beta: sharing data with a chosen group instead of the whole public web",
+      "zh-Hant": "AT Protocol 的 Spaces 公測上線：可以在小範圍群體內共享資料，不再只有“全網公開”"
+     },
+     "summary": {
+      "zh-Hans": "atproto 官方博客称，spaces 是协议自诞生以来最大的扩展，让应用在指定的人群里共享私密数据（从个人日记到成千上万人的社区）；它说 Bluesky 等多个服务已启用支持，上线 24 小时内有 1,300 多个 PDS 主机已开启。这是全新协议，官方自己也说还会有毛边。HN 约 195 分、84 条评论。",
+      "en": "The atproto blog calls spaces its biggest expansion since inception: apps can share private data with defined groups, from a personal journal to communities of thousands. It says Bluesky and other services have enabled support, and over 1,300 PDS hosts turned it on within 24 hours of release. It is a brand-new protocol and the team itself says rough edges remain. About 195 points and 84 comments on HN.",
+      "zh-Hant": "atproto 官方部落格稱，spaces 是協議自誕生以來最大的擴充套件，讓應用在指定的人群裡共享私密資料（從個人日記到成千上萬人的社群）；它說 Bluesky 等多個服務已啟用支援，上線 24 小時內有 1,300 多個 PDS 主機已開啟。這是全新協議，官方自己也說還會有毛邊。HN 約 195 分、84 條評論。"
+     },
+     "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50719485"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "Google 将允许在不关闭搜索历史的情况下退出 AI 训练",
+      "en": "Google will let you opt out of AI training without turning off your search history",
+      "zh-Hant": "Google 將允許在不關閉搜尋歷史的情況下退出 AI 訓練"
+     },
+     "summary": {
+      "zh-Hans": "The Verge 报道，Google 将推出新设置：保留“搜索服务历史”的同时，可选择不让你今后在搜索、地图、购物等服务里的活动用于训练生成式 AI 模型；这是对今年早些时候“必须关闭搜索服务历史才能阻止 AI 训练”的反转，Google 称数月内陆续推出，在“搜索服务历史”页面设置。",
+      "en": "The Verge reports that Google is adding a setting that keeps “Search Services History” on while opting your future activity in Search, Maps and Shopping out of generative AI training. It reverses a change earlier this year that required turning that history off. Google says it will roll out over the coming months, and the setting will live on the Search Services History page.",
+      "zh-Hant": "The Verge 報道，Google 將推出新設定：保留“搜尋服務歷史”的同時，可選擇不讓你今後在搜尋、地圖、購物等服務裡的活動用於訓練生成式 AI 模型；這是對今年早些時候“必須關閉搜尋服務歷史才能阻止 AI 訓練”的反轉，Google 稱數月內陸續推出，在“搜尋服務歷史”頁面設定。"
+     },
+     "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+     "extra": []
+    }
+   ],
+   "opportunities": {
+    "zh-Hans": [
+     "代理权限“演练台” — Greenlight 说明“给代理的工具越多，风险越大”：一周做一个开源小工具，让团队用自然语言写下代理的允许和禁止行为（金额上限、可访问的数据、不能对外发的内容），自动生成测试用例去试探自己的代理，输出一份通过和失败的报告。面向刚把代理接进业务的小团队；不要宣称“证明安全”。",
+     "提示缓存成本体检 — 缓存 5 分钟过期，停顿后整段上下文按 1.25 倍写入价重付：一周做一个读取代理日志或账单导出的工具，找出因为空闲超过缓存时间而重付的轮次，估算浪费并建议保活或改用更长缓存。按节省比例或订阅收费；价格以各家官方页面为准。",
+     "品牌山寨 App 监测 — 山寨 App 靠“广告”和相似图标：一周做一个服务，定期用品牌关键词查询应用商店搜索结果，截图存证，发现开发者名称不符的应用、尤其是带广告标记的就告警，并附上举报材料。面向中小品牌和代理商；要写明监测范围，别替用户断言侵权。",
+     "mypy / Pyright → ty 迁移助手 — ty 1.0 已可用于生产：一周做一个命令行工具，读取现有类型检查配置，在 ty 里跑一遍，把新增和消失的告警按规则归类，生成迁移 PR 的说明。面向有大型 Python 代码库的团队；靠付费支持和咨询赚钱，不要承诺零差异。"
+    ],
+    "en": [
+     "An agent permissions “rehearsal bench” — Greenlight shows that more tools mean more risk: in a week, build a small open-source tool where a team writes in plain language what an agent may and may not do (spend limits, accessible data, what must never be sent outside), then generates test cases that probe its own agent and reports passes and failures. For small teams that have just connected an agent to the business; never claim it “proves safety”.",
+     "A prompt-cache cost check — Caches expire after 5 minutes, and after a pause the whole context is paid again at the 1.25x write price: in a week, build a tool that reads agent logs or billing exports, finds turns repaid because of idle time, estimates the waste and suggests keep-alives or longer caches. Charge by savings or by subscription; prices should follow each vendor’s official pages.",
+     "A brand-impersonation app monitor — Fake apps rely on ads and look-alike icons: in a week, build a service that regularly searches app stores for a brand’s keywords, saves screenshots, and alerts on apps with mismatched developer names, especially ones marked as ads, with report material attached. For small brands and agencies; state the monitoring scope and do not assert infringement for users.",
+     "A mypy / Pyright → ty migration helper — ty 1.0 is ready for production: in a week, build a command-line tool that reads the existing type-checker configuration, runs ty, sorts new and vanished diagnostics by rule and writes the description for a migration PR. For teams with large Python code bases; earn from paid support and consulting, and do not promise zero differences."
+    ],
+    "zh-Hant": [
+     "代理許可權“演練臺” — Greenlight 說明“給代理的工具越多，風險越大”：一週做一個開源小工具，讓團隊用自然語言寫下代理的允許和禁止行為（金額上限、可訪問的資料、不能對外發的內容），自動生成測試用例去試探自己的代理，輸出一份透過和失敗的報告。面向剛把代理接進業務的小團隊；不要宣稱“證明安全”。",
+     "提示快取成本體檢 — 快取 5 分鐘過期，停頓後整段上下文按 1.25 倍寫入價重付：一週做一個讀取代理日誌或賬單匯出的工具，找出因為空閒超過快取時間而重付的輪次，估算浪費並建議保活或改用更長快取。按節省比例或訂閱收費；價格以各家官方頁面為準。",
+     "品牌山寨 App 監測 — 山寨 App 靠“廣告”和相似圖示：一週做一個服務，定期用品牌關鍵詞查詢應用商店搜尋結果，截圖存證，發現開發者名稱不符的應用、尤其是帶廣告標記的就告警，並附上舉報材料。面向中小品牌和代理商；要寫明監測範圍，別替使用者斷言侵權。",
+     "mypy / Pyright → ty 遷移助手 — ty 1.0 已可用於生產：一週做一個命令列工具，讀取現有型別檢查配置，在 ty 裡跑一遍，把新增和消失的告警按規則歸類，生成遷移 PR 的說明。面向有大型 Python 程式碼庫的團隊；靠付費支援和諮詢賺錢，不要承諾零差異。"
+    ]
+   },
+   "opportunities_broad": {
+    "zh-Hans": [
+     "小商家“广告账号防盗”自查清单 — 一个问卷式网页，带投 Meta 等平台广告的小商家检查：广告账号有哪些管理员、谁有付款权限、是否只用官方 App、是否开了登录提醒，并生成一页可打印的“防盗和应急”清单，写明被盗后第一小时该做什么。 大量小商家、网店和自由投手靠社交平台广告获客，账号和广告预算就是钱。研究者称，山寨“Meta Ads Manager”App 能读取登录会话 cookie，被登录的账号可能在数小时内出现广告账号和业务资产消失等异常；这一说法是单一研究者的报告。",
+     "“我的 AI 训练退出”设置向导 — 帮普通人逐项检查常用服务（搜索、地图、购物、聊天助手等）里关于“活动被用于训练 AI”的设置在哪里、怎么关、关了会损失什么，并生成一张个人设置表。 几乎所有人都有 Google 账号。The Verge 报道，Google 将推出不用关闭搜索历史也能退出 AI 训练的新设置，数月内陆续推出，这说明设置本身在变，普通人很难跟上。",
+     "小企业“AI 加速攻击”体检清单 — 把 CISA 的建议翻译成给小企业主和兼职 IT 的大白话：哪些服务暴露在互联网、有没有及时更新、是否用抗钓鱼的多因素认证、员工权限是不是过大，输出按优先级排序的行动清单。 大量没有专职安全人员的小公司和店铺都在用云服务和 WordPress 之类的系统。CISA 称已处置多起攻击者用代理式框架提高速度和规模的事件，并建议立即采取这些措施；The Register 同时报道英国、加拿大也披露了 AI 赋能的攻击。",
+     "小店“AI 员工权限说明书”生成器 — 小店老板在把 AI 客服或下单代理接进邮件、支付、退款之前，先选出代理能做什么、金额上限、哪些事必须人工确认，工具生成一份权限说明、给代理的指令模板和一组上线前的测试问题。 越来越多小商家让 AI 代理回复客户、处理订单。AWS 称 Greenlight 要解决的就是“代理拿到的工具越多，出错风险越高”，HPE 也推出了给私有 AI 代理加约束和花费上限的功能，说明这是大公司已在付费解决的问题，小商家同样需要一个轻量版。",
+     "小团队“AI 账单为什么这么贵”诊断器 — 用户粘贴一个月的 AI 用量导出，工具指出哪些调用因为缓存过期、上下文过长或模型选得过贵而浪费钱，并给出可以立刻改的三件事。 很多小团队和个人开发者每月都在为 AI 接口付钱，却看不懂账单。Requesty 的文章称，Claude 的提示缓存默认 5 分钟过期，之后整段前缀要按 1.25 倍写入价重付，而 GPT 一侧的缓存窗口约 30 分钟；Amazon 同日发布免费许可的开源权重模型 Ergo，也让“换更便宜的模型”成为现实选项（其性能数字为 Amazon 自报）。",
+     "商家“官方入口”一页通 — 给小品牌和小商家生成一页“我们唯一的官方 App、网站、客服电话和社交账号”页面和二维码，放在店里、包装和邮件签名里，让客户核对。 任何有客户的商家都可能被山寨冒充，客户也分不清哪个是官方。这次的山寨 App 就是用品牌名和相似图标挤到搜索广告位的；研究者称 12 天内出现 19 个。"
+    ],
+    "en": [
+     "A “protect my ad account” checklist for small businesses — A questionnaire page that walks small businesses running ads on Meta and similar platforms through checking who admins the ad account, who can pay, whether they only use official apps and whether login alerts are on, then produces a printable one-page “protection and emergency” list saying what to do in the first hour after a takeover. Many small businesses, online shops and freelance ad buyers win customers through social-platform ads, so the account and ad budget are money. The researcher says fake “Meta Ads Manager” apps can read session cookies and that a logged-in account may show problems such as the ad account and business assets vanishing within hours; this is a single researcher’s report.",
+     "An “opt me out of AI training” settings wizard — Helps ordinary people check, service by service (search, maps, shopping, chat assistants and so on), where the “my activity is used to train AI” setting is, how to switch it off and what is lost by doing so, and produces a personal settings sheet. Almost everyone has a Google account. The Verge reports that Google will add a setting to opt out of AI training without turning off search history, rolling out over the coming months, which shows the settings themselves keep changing and ordinary people struggle to keep up.",
+     "A small-business “AI-accelerated attack” check-up list — Turns CISA’s advice into plain language for small-business owners and part-time IT staff: which services face the internet, whether updates are prompt, whether phishing-resistant multi-factor authentication is used and whether staff permissions are too broad, producing a prioritised action list. Large numbers of small companies and shops without a dedicated security person use cloud services and systems such as WordPress. CISA says it has responded to numerous incidents in which attackers used agentic frameworks for speed and scale, and urges these measures immediately; The Register also reports that the UK and Canada disclosed AI-enabled attacks.",
+     "An “AI staff permissions sheet” generator for small shops — Before a shop owner connects an AI customer-service or ordering agent to email, payments or refunds, they choose what the agent may do, the money limits and what needs human confirmation, and the tool generates a permissions sheet, an instruction template for the agent and a set of pre-launch test questions. More and more small businesses let AI agents answer customers and handle orders. AWS says Greenlight addresses the fact that the more tools an agent has, the greater the risk of mistakes, and HPE has added constraints and spending limits for private AI agents, which shows large companies already pay to solve this, and small businesses need a light version.",
+     "A “why is my AI bill so high” diagnoser for small teams — Users paste a month of AI usage export, and the tool shows which calls waste money through expired caches, overly long context or an expensive model choice, and gives three things to change right away. Many small teams and solo developers pay for AI APIs every month without understanding the bill. Requesty’s article says Claude’s prompt cache expires after 5 minutes by default, after which the whole prefix is paid again at 1.25x the write price, while GPT’s cache window is about 30 minutes; Amazon also released Ergo, with a free licence, the same day, which makes “switch to a cheaper model” a real option (its performance figures are Amazon’s own).",
+     "A one-page “our official channels” page for businesses — Generates for small brands and shops a page and QR code listing “our only official app, website, support number and social accounts”, to put in the shop, on packaging and in email signatures so customers can check. Any business with customers can be impersonated, and customers cannot tell which is official. These fake apps squeezed into the search ad slot with brand names and look-alike icons; the researcher says 19 appeared in 12 days."
+    ],
+    "zh-Hant": [
+     "小商家“廣告賬號防盜”自查清單 — 一個問卷式網頁，帶投 Meta 等平臺廣告的小商家檢查：廣告賬號有哪些管理員、誰有付款許可權、是否只用官方 App、是否開了登入提醒，並生成一頁可列印的“防盜和應急”清單，寫明被盜後第一小時該做什麼。 大量小商家、網店和自由投手靠社交平臺廣告獲客，賬號和廣告預算就是錢。研究者稱，山寨“Meta Ads Manager”App 能讀取登入會話 cookie，被登入的賬號可能在數小時內出現廣告賬號和業務資產消失等異常；這一說法是單一研究者的報告。",
+     "“我的 AI 訓練退出”設定嚮導 — 幫普通人逐項檢查常用服務（搜尋、地圖、購物、聊天助手等）裡關於“活動被用於訓練 AI”的設定在哪裡、怎麼關、關了會損失什麼，並生成一張個人設定表。 幾乎所有人都有 Google 賬號。The Verge 報道，Google 將推出不用關閉搜尋歷史也能退出 AI 訓練的新設定，數月內陸續推出，這說明設定本身在變，普通人很難跟上。",
+     "小企業“AI 加速攻擊”體檢清單 — 把 CISA 的建議翻譯成給小企業主和兼職 IT 的大白話：哪些服務暴露在網際網路、有沒有及時更新、是否用抗釣魚的多因素認證、員工許可權是不是過大，輸出按優先順序排序的行動清單。 大量沒有專職安全人員的小公司和店鋪都在用雲服務和 WordPress 之類的系統。CISA 稱已處置多起攻擊者用代理式框架提高速度和規模的事件，並建議立即採取這些措施；The Register 同時報道英國、加拿大也披露了 AI 賦能的攻擊。",
+     "小店“AI 員工許可權說明書”生成器 — 小店老闆在把 AI 客服或下單代理接進郵件、支付、退款之前，先選出代理能做什麼、金額上限、哪些事必須人工確認，工具生成一份許可權說明、給代理的指令模板和一組上線前的測試問題。 越來越多小商家讓 AI 代理回覆客戶、處理訂單。AWS 稱 Greenlight 要解決的就是“代理拿到的工具越多，出錯風險越高”，HPE 也推出了給私有 AI 代理加約束和花費上限的功能，說明這是大公司已在付費解決的問題，小商家同樣需要一個輕量版。",
+     "小團隊“AI 賬單為什麼這麼貴”診斷器 — 使用者貼上一個月的 AI 用量匯出，工具指出哪些呼叫因為快取過期、上下文過長或模型選得過貴而浪費錢，並給出可以立刻改的三件事。 很多小團隊和個人開發者每月都在為 AI 介面付錢，卻看不懂賬單。Requesty 的文章稱，Claude 的提示快取預設 5 分鐘過期，之後整段字首要按 1.25 倍寫入價重付，而 GPT 一側的快取視窗約 30 分鐘；Amazon 同日釋出免費許可的開源權重模型 Ergo，也讓“換更便宜的模型”成為現實選項（其效能數字為 Amazon 自報）。",
+     "商家“官方入口”一頁通 — 給小品牌和小商家生成一頁“我們唯一的官方 App、網站、客服電話和社交賬號”頁面和二維碼，放在店裡、包裝和郵件簽名裡，讓客戶核對。 任何有客戶的商家都可能被山寨冒充，客戶也分不清哪個是官方。這次的山寨 App 就是用品牌名和相似圖示擠到搜尋廣告位的；研究者稱 12 天內出現 19 個。"
+    ]
+   },
+   "follow": [
+    {
+     "title": {
+      "zh-Hans": "Introducing Amazon Ergo",
+      "en": "Introducing Amazon Ergo",
+      "zh-Hant": "Introducing Amazon Ergo"
+     },
+     "summary": {
+      "zh-Hans": "Amazon 的开源权重模型官方文章，含全部基准表和许可说明（注意分清哪些是自跑、哪些是独立榜单）。",
+      "en": "Amazon’s official open-weights model post, with all benchmark tables and the licence terms (keep separate which numbers were self-run and which come from independent leaderboards).",
+      "zh-Hant": "Amazon 的開源權重模型官方文章，含全部基準表和許可說明（注意分清哪些是自跑、哪些是獨立榜單）。"
+     },
+     "url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+     "title": {
+      "zh-Hans": "ty 1.0: Fast Python type checker and language server",
+      "en": "ty 1.0: Fast Python type checker and language server",
+      "zh-Hant": "ty 1.0: Fast Python type checker and language server"
+     },
+     "summary": {
+      "zh-Hans": "Astral 的发布文章，含基准方法、迁移说明和采用数据，可以拿来评估是否替换 mypy 或 Pyright。",
+      "en": "Astral’s release post, with benchmark methods, migration notes and adoption data, useful for deciding whether to replace mypy or Pyright.",
+      "zh-Hant": "Astral 的釋出文章，含基準方法、遷移說明和採用資料，可以拿來評估是否替換 mypy 或 Pyright。"
+     },
+     "url": "https://astral.sh/blog/ty-1.0"
+    },
+    {
+     "title": {
+      "zh-Hans": "The Spaces Public Beta is Now Live",
+      "en": "The Spaces Public Beta is Now Live",
+      "zh-Hant": "The Spaces Public Beta is Now Live"
+     },
+     "summary": {
+      "zh-Hans": "atproto spaces 公测公告，附指南、教程和 SDK 更新链接。",
+      "en": "The atproto spaces public beta announcement, with links to the guide, tutorials and SDK updates.",
+      "zh-Hant": "atproto spaces 公測公告，附指南、教程和 SDK 更新連結。"
+     },
+     "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live"
+    },
+    {
+     "title": {
+      "zh-Hans": "CISA warns of ‘numerous’ AI attacks on US government",
+      "en": "CISA warns of ‘numerous’ AI attacks on US government",
+      "zh-Hant": "CISA warns of ‘numerous’ AI attacks on US government"
+     },
+     "summary": {
+      "zh-Hans": "CISA 点名的代理式攻击框架和它建议立即采取的防护措施。",
+      "en": "The agentic attack frameworks CISA names and the protections it urges organisations to adopt right away.",
+      "zh-Hant": "CISA 點名的代理式攻擊框架和它建議立即採取的防護措施。"
+     },
+     "url": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752"
+    },
+    {
+     "title": {
+      "zh-Hans": "Claude 5-minute prompt cache vs GPT 30-minute cache",
+      "en": "Claude 5-minute prompt cache vs GPT 30-minute cache",
+      "zh-Hant": "Claude 5-minute prompt cache vs GPT 30-minute cache"
+     },
+     "summary": {
+      "zh-Hans": "用真实流量测提示缓存命中率的文章，适合做代理成本优化的起点。",
+      "en": "A piece measuring prompt-cache hit rates on real traffic, a good starting point for agent cost optimisation.",
+      "zh-Hant": "用真實流量測提示快取命中率的文章，適合做代理成本最佳化的起點。"
+     },
+     "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+    }
+   ]
+  },
   {
    "date": "2026-12-01",
    "path": "digest/2026-12-01/",
