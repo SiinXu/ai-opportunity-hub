@@ -1,6 +1,264 @@
 {
- "latest": "2026-12-02",
+ "latest": "2026-12-03",
  "digests": [
+  {
+   "date": "2026-12-03",
+   "path": "digest/2026-12-03/",
+   "title": {
+    "zh-Hans": "早间技术热点 · 2026-12-03",
+    "en": "Morning tech digest · 2026-12-03",
+    "zh-Hant": "早間技術熱點 · 2026-12-03"
+   },
+   "lede": {
+    "zh-Hans": "上海时间早间例行简报：NSA 要求立即加速转向后量子密码，起因是前沿 AI 公司披露的密码学新发现，WireGuard 开始规划 v2、OpenSSH 重申后量子默认；微软称攻击者借 AI 代理框架 13 分钟攻陷 ISP 服务器，支付平台遭代理式攻击泄露大量卡数据；Google 发布 Gemini 4 Live 和 Live Translate；DeepMind 发布 CellGemma；企业可在自有机房通过 AWS 运行 Claude；微软单独销售 Copilot Business；GitHub 默认拦截 pull_request_target。并给出 4 个开发者方向和 6 个面向普通人和中小商家的方向。",
+    "en": "Morning brief (Asia/Shanghai): the NSA urges an immediate, accelerated move to post-quantum cryptography, prompted by cryptographic discoveries disclosed by frontier AI companies, while WireGuard starts planning v2 and OpenSSH restates its post-quantum defaults; Microsoft says attackers using an AI agent framework compromised an ISP’s servers in 13 minutes, and an agentic attack on payment platforms exposed large amounts of card data; Google launches Gemini 4 Live and Live Translate; DeepMind releases CellGemma; enterprises can run Claude in their own data centres through AWS; Microsoft sells Copilot Business on its own; GitHub now blocks pull_request_target by default. Four developer ideas and six ideas for ordinary people and small businesses follow.",
+    "zh-Hant": "上海時間早間例行簡報：NSA 要求立即加速轉向後量子密碼，起因是前沿 AI 公司披露的密碼學新發現，WireGuard 開始規劃 v2、OpenSSH 重申後量子預設；微軟稱攻擊者借 AI 代理框架 13 分鐘攻陷 ISP 伺服器，支付平臺遭代理式攻擊洩露大量卡資料；Google 釋出 Gemini 4 Live 和 Live Translate；DeepMind 釋出 CellGemma；企業可在自有機房透過 AWS 執行 Claude；微軟單獨銷售 Copilot Business；GitHub 預設攔截 pull_request_target。並給出 4 個開發者方向和 6 個面向普通人和中小商家的方向。"
+   },
+   "top": [
+    {
+     "title": {
+      "zh-Hans": "NSA 要求“立即”加速转向后量子密码：原因是前沿 AI 公司披露的密码学新发现，而不只是量子计算机",
+      "en": "The NSA urges an “immediate” acceleration to post-quantum cryptography, citing discoveries disclosed by frontier AI companies, not just quantum computers",
+      "zh-Hant": "NSA 要求“立即”加速轉向後量子密碼：原因是前沿 AI 公司披露的密碼學新發現，而不只是量子計算機"
+     },
+     "summary": {
+      "zh-Hans": "NSA 新闻稿称，前沿 AI 公司已向美国政府负责任地披露“影响部分在用密码系统安全”的新发现，加上量子计算的既有担忧，构成重大威胁；它要求国家安全系统立即盘点密码依赖、优先改造固件签名和硬件信任根、采购时写明 CNSA 2.0 要求。The Register 指出，NSA、ONCD 和 CISA 的联合声明里完全没把量子计算机列为威胁。密码学家 Filippo Valsorda 解读认为：256 位椭圆曲线（P-256、X25519、Ed25519）可能已被攻破或明显弱于预期，RSA 和 P-384 只能过渡，ML-KEM 和 ML-DSA 没有新问题；这是他根据公告措辞的推断，NSA 没有公开细节，并称近期技术进展“不构成紧迫且广泛的威胁”。HN 约 1500 分、841 条评论，Filippo 的解读约 456 分。",
+      "en": "The NSA press release says frontier AI companies have responsibly disclosed to the US government “recent discoveries that impact the security of some cryptographic systems currently in use”, which together with existing quantum concerns pose a significant threat. It tells national security system owners to inventory cryptographic dependencies now, prioritise firmware signatures and hardware roots of trust, and write CNSA 2.0 requirements into procurement. The Register notes that the joint NSA, ONCD and CISA statement does not list quantum computers as a threat at all. Cryptographer Filippo Valsorda reads it as saying 256-bit elliptic curves (P-256, X25519, Ed25519) are likely broken or much weaker than thought, RSA and P-384 are only stopgaps, and ML-KEM and ML-DSA have no new problems; that is his inference from the wording, the NSA has published no details, and it says recent advances do not present an immediate and widespread threat. About 1500 points and 841 comments on HN; Filippo’s analysis has about 456.",
+      "zh-Hant": "NSA 新聞稿稱，前沿 AI 公司已向美國政府負責任地披露“影響部分在用密碼系統安全”的新發現，加上量子計算的既有擔憂，構成重大威脅；它要求國家安全系統立即盤點密碼依賴、優先改造韌體簽名和硬體信任根、採購時寫明 CNSA 2.0 要求。The Register 指出，NSA、ONCD 和 CISA 的聯合宣告裡完全沒把量子計算機列為威脅。密碼學家 Filippo Valsorda 解讀認為：256 位橢圓曲線（P-256、X25519、Ed25519）可能已被攻破或明顯弱於預期，RSA 和 P-384 只能過渡，ML-KEM 和 ML-DSA 沒有新問題；這是他根據公告措辭的推斷，NSA 沒有公開細節，並稱近期技術進展“不構成緊迫且廣泛的威脅”。HN 約 1500 分、841 條評論，Filippo 的解讀約 456 分。"
+     },
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+     "extra": [
+      "https://words.filippo.io/nsa-advisory/",
+      "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+      "https://news.ycombinator.com/item?id=50730738"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "WireGuard 开始规划 v2，OpenSSH 重申后量子密钥交换：基础软件当天跟进",
+      "en": "WireGuard starts planning v2 and OpenSSH restates its post-quantum key exchange: core software follows the same day",
+      "zh-Hant": "WireGuard 開始規劃 v2，OpenSSH 重申後量子金鑰交換：基礎軟體當天跟進"
+     },
+     "summary": {
+      "zh-Hans": "WireGuard 作者 Jason Donenfeld 在邮件列表说，项目已注意到 AI 带来的数学进展，正着手设计 WireGuard v2；在此之前，可用 256 位预共享密钥，或在隧道里跑后量子密钥交换再把结果放进预共享密钥槽。他也坦言，用现有后量子原语保持 WireGuard 的简洁“很有挑战”。OpenSSH 的后量子页面说明，mlkem768x25519-sha256 自 10.0 起是默认密钥交换，10.1 起连接未用后量子算法时会警告。HN 上 WireGuard 帖约 334 分，OpenSSH 页约 164 分。",
+      "en": "On the mailing list, WireGuard author Jason Donenfeld says the project is aware of the AI-driven mathematical advances and has begun work on a WireGuard v2; until then, users can set the 256-bit pre-shared key, or run a post-quantum key exchange inside the tunnel and put the result in the pre-shared key slot. He admits that keeping WireGuard elegant with today’s post-quantum primitives is “challenging”. OpenSSH’s post-quantum page explains that mlkem768x25519-sha256 has been the default key exchange since 10.0, and that 10.1 warns when a connection does not use a post-quantum algorithm. On HN the WireGuard post has about 334 points and the OpenSSH page about 164.",
+      "zh-Hant": "WireGuard 作者 Jason Donenfeld 在郵件列表說，專案已注意到 AI 帶來的數學進展，正著手設計 WireGuard v2；在此之前，可用 256 位預共享金鑰，或在隧道里跑後量子金鑰交換再把結果放進預共享金鑰槽。他也坦言，用現有後量子原語保持 WireGuard 的簡潔“很有挑戰”。OpenSSH 的後量子頁面說明，mlkem768x25519-sha256 自 10.0 起是預設金鑰交換，10.1 起連線未用後量子演算法時會警告。HN 上 WireGuard 帖約 334 分，OpenSSH 頁約 164 分。"
+     },
+     "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+     "extra": [
+      "https://www.openssh.org/pq.html",
+      "https://news.ycombinator.com/item?id=50736464"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "新进展：微软称攻击者借 AI 代理框架 13 分钟攻陷一家 ISP 的三台服务器；另有代理式攻击从支付平台偷走大量银行卡数据",
+      "en": "Update: Microsoft says attackers with an AI agent framework compromised three ISP servers in 13 minutes; an agentic attack on payment platforms also exposed large amounts of card data",
+      "zh-Hant": "新進展：微軟稱攻擊者借 AI 代理框架 13 分鐘攻陷一家 ISP 的三臺伺服器；另有代理式攻擊從支付平臺偷走大量銀行卡資料"
+     },
+     "summary": {
+      "zh-Hans": "接着昨天 CISA 的警告，微软安全博客披露：攻击者通过 ISP 一个自定义 PHP 应用拿到远程执行，约 7 分钟开始查询用户记录，13 分钟内在三台对等服务器上放置 PHP 后门，所用控制台是 CyberStrikeAI；微软另发现 7 起手法相似的入侵，但无法确认同一攻击者，也称证据不足以说明全程自主。The Register 另报道，安全公司 SOCRadar 在一台暴露的服务器上发现 737,793 个唯一卡号，其中 400,250 个未过期、184,965 个带 CVV，以西班牙和英国持卡人为主，攻击针对支付处理商和网关等平台；研究者只做了格式校验，没验证能否真正盗刷。",
+      "en": "Following yesterday’s CISA warning, Microsoft’s security blog says attackers gained code execution through an ISP’s custom PHP application, began querying subscriber records within about seven minutes and planted PHP shells on three peer servers within 13 minutes, using a CyberStrikeAI console. Microsoft found seven other intrusions with similar patterns but cannot tie them to the same actor, and says the evidence does not show full autonomy. Separately, The Register reports that security firm SOCRadar found 737,793 unique card numbers on an exposed server, 400,250 of them unexpired and 184,965 with CVVs, mostly belonging to cardholders in Spain and the UK; the attacks targeted payment processors, gateways and similar platforms. The researchers only checked formats and did not test whether the cards could actually be used.",
+      "zh-Hant": "接著昨天 CISA 的警告，微軟安全部落格披露：攻擊者透過 ISP 一個自定義 PHP 應用拿到遠端執行，約 7 分鐘開始查詢使用者記錄，13 分鐘內在三臺對等伺服器上放置 PHP 後門，所用控制檯是 CyberStrikeAI；微軟另發現 7 起手法相似的入侵，但無法確認同一攻擊者，也稱證據不足以說明全程自主。The Register 另報道，安全公司 SOCRadar 在一臺暴露的伺服器上發現 737,793 個唯一卡號，其中 400,250 個未過期、184,965 個帶 CVV，以西班牙和英國持卡人為主，攻擊針對支付處理商和閘道器等平臺；研究者只做了格式校驗，沒驗證能否真正盜刷。"
+     },
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+     "extra": [
+      "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
+      "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "Google 发布 Gemini 4 Live 和 Gemini 4 Live Translate：语音首响快 3 倍以上，实时翻译覆盖 70 多种语言",
+      "en": "Google launches Gemini 4 Live and Gemini 4 Live Translate: first audio more than 3x faster, live translation in over 70 languages",
+      "zh-Hant": "Google 釋出 Gemini 4 Live 和 Gemini 4 Live Translate：語音首響快 3 倍以上，實時翻譯覆蓋 70 多種語言"
+     },
+     "summary": {
+      "zh-Hans": "Google 官方博客称，Gemini 4 Live 比 Gemini 3.8 Live 的首段音频时间缩短 3 倍以上，可选更高的思考档位；开发者在 AI Studio 和 Live API 里可用 2,000 多个预设声音、自定义声音复刻和“主动视频”（分析实时画面，有变化时主动提醒）。Gemini 4 Live Translate 把实时翻译的起始等待时间缩短近一半，覆盖 70 多种语言，陆续进入 Gemini App、Google 翻译、Meet 和 12 月 10 日发布的智能眼镜。The Verge 提到视障服务 Aira 已在测试主动视频。速度数字为 Google 自报。HN 约 116 分。",
+      "en": "Google’s blog says Gemini 4 Live cuts time to first audio by more than 3x compared with Gemini 3.8 Live and offers an optional higher thinking level; developers in AI Studio and the Live API get over 2,000 preset voices, custom voice replication and “proactive video”, which watches a live feed and speaks up when something changes. Gemini 4 Live Translate nearly halves the wait before live translation starts, covers more than 70 languages and is rolling out to the Gemini app, Google Translate, Meet and smart glasses launching on December 10. The Verge notes that Aira, a service for blind and low-vision people, is already testing proactive video. The speed figures are Google’s own. About 116 points on HN.",
+      "zh-Hant": "Google 官方部落格稱，Gemini 4 Live 比 Gemini 3.8 Live 的首段音訊時間縮短 3 倍以上，可選更高的思考檔位；開發者在 AI Studio 和 Live API 裡可用 2,000 多個預設聲音、自定義聲音復刻和“主動影片”（分析實時畫面，有變化時主動提醒）。Gemini 4 Live Translate 把實時翻譯的起始等待時間縮短近一半，覆蓋 70 多種語言，陸續進入 Gemini App、Google 翻譯、Meet 和 12 月 10 日釋出的智慧眼鏡。The Verge 提到視障服務 Aira 已在測試主動影片。速度數字為 Google 自報。HN 約 116 分。"
+     },
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+     "extra": [
+      "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "https://news.ycombinator.com/item?id=50732125"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "Google DeepMind 发布 CellGemma：预测细胞对药物的反应，帮助加速发现癌症疗法",
+      "en": "Google DeepMind releases CellGemma, a model that predicts how cells react to drugs to help speed up the discovery of cancer therapies",
+      "zh-Hant": "Google DeepMind 釋出 CellGemma：預測細胞對藥物的反應，幫助加速發現癌症療法"
+     },
+     "summary": {
+      "zh-Hans": "DeepMind 介绍，CellGemma 基于 Gemma 4 E4B 架构，体量小到可以在一张现代工作站 GPU 上做大规模虚拟筛选；它为近 2 万个人类基因设了专用词元，把细胞表示成按活跃基因排序的“细胞句子”，并只预测相对平均反应上调或下调的基因。DeepMind 称它是其研究中唯一在全部 32 项基准评估上都超过群体平均的模型，这是自家评测。HN 约 560 分、112 条评论。",
+      "en": "DeepMind says CellGemma is built on the Gemma 4 E4B architecture and is small enough to run large virtual screens on a single modern workstation GPU. It gives nearly 20,000 human genes their own tokens, represents a cell as a “cell sentence” of its active genes in order, and predicts only the genes that move up or down relative to the average response. DeepMind says it was the only model in its study to beat the population average on all 32 benchmark evaluations; that is an in-house evaluation. About 560 points and 112 comments on HN.",
+      "zh-Hant": "DeepMind 介紹，CellGemma 基於 Gemma 4 E4B 架構，體量小到可以在一張現代工作站 GPU 上做大規模虛擬篩選；它為近 2 萬個人類基因設了專用詞元，把細胞表示成按活躍基因排序的“細胞句子”，並只預測相對平均反應上調或下調的基因。DeepMind 稱它是其研究中唯一在全部 32 項基準評估上都超過群體平均的模型，這是自家評測。HN 約 560 分、112 條評論。"
+     },
+     "url": "https://deepmind.google/models/gemma/cellgemma/",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50726701"
+     ]
+    },
+    {
+     "title": {
+      "zh-Hans": "AWS re:Invent 续：企业可以在自己机房里通过 AWS AI Factories 运行 Claude，输入输出不出本地",
+      "en": "More from AWS re:Invent: enterprises can run Claude in their own data centres through AWS AI Factories, with inputs and outputs staying on site",
+      "zh-Hant": "AWS re:Invent 續：企業可以在自己機房裡透過 AWS AI Factories 執行 Claude，輸入輸出不出本地"
+     },
+     "summary": {
+      "zh-Hans": "The Register 报道，Anthropic 和 AWS 宣布，Claude 模型家族可通过 AWS AI Factories 在客户自己的数据中心推理，Claude Managed Agents 也可通过 Amazon Bedrock 运行；Anthropic 称“输入和输出留在本地”。文章认为，这比“零数据保留”协议这种承诺更能打动企业，因为它是技术隔离而不是口头保证。",
+      "en": "The Register reports that Anthropic and AWS announced that the Claude model family can run inference in customers’ own data centres through AWS AI Factories, and that Claude Managed Agents can run through Amazon Bedrock; Anthropic says “inputs and outputs stay on premises”. The article argues this will appeal to enterprises more than a zero-data-retention agreement, because it is a technical barrier rather than a promise.",
+      "zh-Hant": "The Register 報道，Anthropic 和 AWS 宣佈，Claude 模型家族可透過 AWS AI Factories 在客戶自己的資料中心推理，Claude Managed Agents 也可透過 Amazon Bedrock 執行；Anthropic 稱“輸入和輸出留在本地”。文章認為，這比“零資料保留”協議這種承諾更能打動企業，因為它是技術隔離而不是口頭保證。"
+     },
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063",
+     "extra": []
+    },
+    {
+     "title": {
+      "zh-Hans": "微软开始单独卖商用 Copilot，不再要求先订 Microsoft 365，还带 Google Workspace 插件",
+      "en": "Microsoft now sells business Copilot without requiring Microsoft 365, and includes Google Workspace plugins",
+      "zh-Hant": "微軟開始單獨賣商用 Copilot，不再要求先訂 Microsoft 365，還帶 Google Workspace 外掛"
+     },
+     "summary": {
+      "zh-Hans": "The Register 报道，Microsoft 365 Copilot Business 促销价每用户每月 18 美元（年付，12 月 31 日前购买、首年有效），标价 21 美元；含 Word、Excel 等应用的 Business Standard with Copilot 为每月 23.5 美元。单独版带企业安全功能和 Google Drive、Sheets、日历等插件。微软引用的对比报告由它自己委托、出资并参与撰写。",
+      "en": "The Register reports that Microsoft 365 Copilot Business is on offer at $18 per user per month (billed annually, for purchases before December 31, first year only), with a list price of $21; Business Standard with Copilot, which includes apps such as Word and Excel, is $23.50 a month. The standalone plan includes enterprise security and plugins for Google Drive, Sheets, Calendar and more. The comparison report Microsoft cites was commissioned, funded and co-authored by Microsoft.",
+      "zh-Hant": "The Register 報道，Microsoft 365 Copilot Business 促銷價每使用者每月 18 美元（年付，12 月 31 日前購買、首年有效），標價 21 美元；含 Word、Excel 等應用的 Business Standard with Copilot 為每月 23.5 美元。單獨版帶企業安全功能和 Google Drive、Sheets、日曆等外掛。微軟引用的對比報告由它自己委託、出資並參與撰寫。"
+     },
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/02/microsoft-will-now-sell-you-copilot-without-the-365-baggage/5313973",
+     "extra": []
+    },
+    {
+     "title": {
+      "zh-Hans": "GitHub Actions 从 12 月 2 日起在受影响的公开仓库默认拦截 pull_request_target；AI 用量 API 加上按模型的 token 明细",
+      "en": "GitHub Actions blocks pull_request_target by default in affected public repositories from December 2; the AI usage API adds per-model token counts",
+      "zh-Hant": "GitHub Actions 從 12 月 2 日起在受影響的公開倉庫預設攔截 pull_request_target；AI 用量 API 加上按模型的 token 明細"
+     },
+     "summary": {
+      "zh-Hans": "GitHub Changelog 提醒，这类工作流在基础仓库上下文里运行、能读取密钥，执行来自 fork 的不可信代码可能泄露密钥；私有和内部仓库不受影响，确需使用的要建事件策略显式放行，可在 Policy insights 查看被拦的运行。同日，企业、组织和个人的 AI 用量接口开始返回每个模型的输入、输出、图像和缓存读写 token 数。",
+      "en": "The GitHub Changelog reminds maintainers that these workflows run in the base repository’s context with access to its secrets, so running untrusted fork code can leak them. Private and internal repositories are not affected; workflows that truly need the event must be explicitly allowed with an event policy, and blocked runs show up in Policy insights. The same day, the enterprise, organisation and user AI usage endpoints started returning input, output, image and cache read/write token counts for each model.",
+      "zh-Hant": "GitHub Changelog 提醒，這類工作流在基礎倉庫上下文裡執行、能讀取金鑰，執行來自 fork 的不可信程式碼可能洩露金鑰；私有和內部倉庫不受影響，確需使用的要建事件策略顯式放行，可在 Policy insights 檢視被攔的執行。同日，企業、組織和個人的 AI 用量介面開始返回每個模型的輸入、輸出、影象和快取讀寫 token 數。"
+     },
+     "url": "https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+     "extra": [
+      "https://github.blog/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/"
+     ]
+    }
+   ],
+   "opportunities": {
+    "zh-Hans": [
+     "后量子“密码依赖盘点”扫描器 — NSA 给的第一步就是盘点密码依赖：一周做一个命令行工具，扫描代码仓库、TLS 端点、SSH 配置和证书，列出用到的 P-256、X25519、Ed25519、RSA 等算法和位置，标出哪些已有 ML-KEM 混合方案可换，输出按优先级排序的迁移清单。面向中小团队和外包运维；不要宣称“扫完就安全”，只做清单。",
+     "pull_request_target 迁移助手 — GitHub 已开始默认拦截：一周做一个工具或 GitHub App，扫描组织里所有用到 pull_request_target 的工作流，判断能否改成 pull_request，不能改的生成最小范围的事件策略建议和说明 PR。面向维护大量开源仓库的团队；靠付费版和咨询收费，别自动合并。",
+     "按模型的 AI 账单看板 — GitHub 的 AI 用量 API 刚开始给出每个模型的 token 明细：一周做一个连接这些接口的小看板，按人、按模型、按缓存命中展示用量，找出贵模型的高频使用者和缓存写入异常。面向用 Copilot 的中小公司管理员；按席位订阅，价格以官方为准。",
+     "“代理速度”入侵告警规则包 — 微软描述的入侵从拿到执行到横向扩散只有十几分钟：一周整理一套开源检测规则，盯“应用进程直接起 shell、刚拿到的凭据被马上使用、短时间内多台主机出现相似命令”这类模式，附演练脚本。面向小型托管商和 ISP；只基于公开报告，不要夸大检出率。"
+    ],
+    "en": [
+     "A post-quantum “crypto dependency inventory” scanner — The NSA’s first step is to inventory cryptographic dependencies: in a week, build a command-line tool that scans code repositories, TLS endpoints, SSH configuration and certificates, lists where P-256, X25519, Ed25519, RSA and similar algorithms are used, marks which already have an ML-KEM hybrid replacement, and outputs a prioritised migration list. Aimed at small teams and outsourced ops; do not claim “scanned means safe”, it is only an inventory.",
+     "A pull_request_target migration helper — GitHub has started blocking it by default: in a week, build a tool or GitHub App that scans every workflow in an organisation using pull_request_target, decides whether it can move to pull_request, and for those that cannot, proposes a narrowly scoped event policy and an explanatory PR. Aimed at teams that maintain many open-source repositories; charge for a paid tier and consulting, and never auto-merge.",
+     "A per-model AI billing dashboard — GitHub’s AI usage API has just started returning token counts per model: in a week, build a small dashboard on top of these endpoints that shows usage by person, by model and by cache hits, and flags heavy users of expensive models and unusual cache writes. Aimed at admins of small companies using Copilot; per-seat subscription, with prices taken from official pages.",
+     "An “agent-speed” intrusion alert rule pack — The intrusion Microsoft describes went from code execution to lateral spread in just over ten minutes: in a week, compile an open-source set of detection rules for patterns such as application processes spawning shells directly, freshly recovered credentials being used at once, and similar commands appearing on several hosts in a short time, with drill scripts. Aimed at small hosting providers and ISPs; base it only on public reports and do not overstate detection rates."
+    ],
+    "zh-Hant": [
+     "後量子“密碼依賴盤點”掃描器 — NSA 給的第一步就是盤點密碼依賴：一週做一個命令列工具，掃描程式碼倉庫、TLS 端點、SSH 配置和證書，列出用到的 P-256、X25519、Ed25519、RSA 等演算法和位置，標出哪些已有 ML-KEM 混合方案可換，輸出按優先順序排序的遷移清單。面向中小團隊和外包運維；不要宣稱“掃完就安全”，只做清單。",
+     "pull_request_target 遷移助手 — GitHub 已開始預設攔截：一週做一個工具或 GitHub App，掃描組織裡所有用到 pull_request_target 的工作流，判斷能否改成 pull_request，不能改的生成最小範圍的事件策略建議和說明 PR。面向維護大量開源倉庫的團隊；靠付費版和諮詢收費，別自動合併。",
+     "按模型的 AI 賬單看板 — GitHub 的 AI 用量 API 剛開始給出每個模型的 token 明細：一週做一個連線這些介面的小看板，按人、按模型、按快取命中展示用量，找出貴模型的高頻使用者和快取寫入異常。面向用 Copilot 的中小公司管理員；按席位訂閱，價格以官方為準。",
+     "“代理速度”入侵告警規則包 — 微軟描述的入侵從拿到執行到橫向擴散只有十幾分鍾：一週整理一套開源檢測規則，盯“應用程序直接起 shell、剛拿到的憑據被馬上使用、短時間內多臺主機出現相似命令”這類模式，附演練指令碼。面向小型託管商和 ISP；只基於公開報告，不要誇大檢出率。"
+    ]
+   },
+   "opportunities_broad": {
+    "zh-Hans": [
+     "小网店“支付安全”自查和盗卡应急包 — 一个问卷式网页，帮用独立站、网店插件或第三方收款的小商家检查：用的是哪家支付网关、插件是否最新、后台是否开了多因素认证、是否保存了不该保存的卡数据，并生成“发现盗卡或拒付激增时第一天该做什么”的应急清单。 几乎所有网店都依赖支付网关和插件。The Register 报道，SOCRadar 在攻击者暴露的服务器上发现约 74 万个唯一卡号，攻击针对的正是支付处理商、门户和网关这类平台；微软也披露攻击者借 AI 代理框架在十几分钟内扩大入侵范围。",
+     "小商家“外语接待包” — 餐馆、民宿、小店和导游录入自己的菜单、价目和常见问题，工具生成多语言的点单卡、价目牌和“对着手机说就能翻译”的接待流程，外加一页店员培训说明。 接待外国客人的小店和个体从业者遍布各地。Google 刚发布的 Gemini 4 Live Translate 覆盖 70 多种语言、起始等待时间缩短近一半，并进入 Google 翻译和 Meet，说明实时语音翻译已经能直接用在柜台上，缺的是按行业整理好的接待流程。",
+     "家庭“设备还能不能收到安全更新”体检 — 用户列出家里的路由器、手机、电脑、NAS 和常用 VPN，工具查出每台设备是否还在厂商支持期、怎么更新、VPN 是否支持后量子选项，生成一张家庭设备更新表。 几乎每个家庭都有一台多年没更新的路由器。NSA 本周要求立即转向后量子密码，密码学家 Filippo Valsorda 给普通人的建议就是“确保你的东西能更新”；WireGuard 也在规划新版协议，意味着 VPN 和网络设备接下来都要跟着升级。",
+     "小企业 AI 办公订阅比价器 — 小公司填人数、现在用的办公套件（Microsoft 365 或 Google Workspace）和主要用途，工具对比 Copilot、Gemini、ChatGPT 等商用方案的年费和功能，并算出“全员买”和“只给部分人买”的差额。 大量小企业都在纠结给员工买哪种 AI 办公工具。微软刚开始单卖 Copilot Business，促销价每用户每月 18 美元、标价 21 美元，且不再强制捆绑 Microsoft 365；同一篇报道也指出微软引用的对比报告是它自己出资的，买家需要中立的比较。",
+     "小商家和讲师的“长视频一键切短视频”服务 — 把直播回放、课程、访谈和播客自动切成多条短视频，配好字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 和 YouTube Shorts。 做直播带货、知识付费和本地生意的人都需要持续产出短视频。开源项目 AutoClip 自称“开源的 OpusClip 替代品”，今天在 GitHub Trending 当日新增星标约 790 个，说明大家想要不按月付费的切片工具。",
+     "自由职业者“AI 时代服务重新打包”工具 — 帮做网站、设计、文案的自由职业者，把原来按小时卖的服务改成“AI 快速交付 + 人工把关和维护”的套餐，生成新的服务页、报价单和给老客户的沟通邮件。 自由职业者数量庞大，正被 AI 直接冲击。一位做了 17 年的自由网页开发者写道，他准备关掉业务，因为客户用很少的 token 就能拿到结果；这篇文章在 HN 上约 296 分、267 条评论。"
+    ],
+    "en": [
+     "A “payment security” self-check and card-theft response kit for small online shops — A questionnaire page that helps small merchants using their own sites, shop plugins or third-party checkout check which payment gateway they use, whether plugins are up to date, whether the admin panel has multi-factor authentication and whether they store card data they should not, then produces a “first day” checklist for when stolen cards or chargebacks spike. Almost every online shop depends on payment gateways and plugins. The Register reports that SOCRadar found about 740,000 unique card numbers on an attacker’s exposed server, and that the attacks targeted exactly these payment processors, portals and gateways; Microsoft also describes attackers using an AI agent framework to widen an intrusion within minutes.",
+     "A “foreign-language welcome kit” for small businesses — Restaurants, guesthouses, small shops and tour guides enter their menus, prices and common questions, and the tool produces multilingual order cards, price boards, a “speak into the phone to translate” service flow and a one-page staff guide. Small shops and self-employed people serving foreign visitors are everywhere. Google’s new Gemini 4 Live Translate covers more than 70 languages, nearly halves the wait before translation starts and is coming to Google Translate and Meet, so live voice translation can already be used at the counter; what is missing is a service flow organised by trade.",
+     "A household “can my devices still get security updates?” check — Users list their router, phones, computers, NAS and usual VPN; the tool checks whether each device is still supported by its maker, how to update it and whether the VPN offers post-quantum options, then produces a household update sheet. Almost every home has a router that has not been updated in years. This week the NSA called for an immediate move to post-quantum cryptography, and cryptographer Filippo Valsorda’s advice for everyone else is to make sure you can update things; WireGuard is also planning a new protocol version, so VPNs and network devices will need upgrades next.",
+     "An AI office-subscription price comparer for small businesses — A small company enters its headcount, current office suite (Microsoft 365 or Google Workspace) and main uses; the tool compares the annual cost and features of business plans such as Copilot, Gemini and ChatGPT, and works out the difference between buying for everyone and buying for only some staff. Large numbers of small businesses are weighing which AI office tool to buy for staff. Microsoft has just started selling Copilot Business on its own, at a promotional $18 per user per month against a $21 list price, without requiring Microsoft 365; the same report notes that the comparison Microsoft cites was funded by Microsoft, so buyers need a neutral comparison.",
+     "A “long video to short clips in one click” service for small sellers and teachers — Automatically turns livestream replays, courses, interviews and podcasts into several short videos with subtitles, covers and post copy, sized for Douyin, Xiaohongshu, TikTok, Reels and YouTube Shorts. Anyone selling through livestreams, selling courses or running a local business needs a steady stream of short videos. The open-source project AutoClip calls itself an open-source alternative to OpusClip and gained about 790 stars in a single day on today’s GitHub Trending, a sign that people want a clipping tool without a monthly fee.",
+     "A “repackage your services for the AI era” tool for freelancers — Helps freelancers who build websites, design or write copy turn hourly services into packages of “fast AI-assisted delivery plus human review and maintenance”, producing a new service page, quote and email to existing clients. There are huge numbers of freelancers, and AI is hitting them directly. A freelance web developer of 17 years writes that he is about to close his business because clients can get results with a few tokens; the post has about 296 points and 267 comments on HN."
+    ],
+    "zh-Hant": [
+     "小網店“支付安全”自查和盜卡應急包 — 一個問卷式網頁，幫用獨立站、網店外掛或第三方收款的小商家檢查：用的是哪家支付閘道器、外掛是否最新、後臺是否開了多因素認證、是否儲存了不該儲存的卡資料，並生成“發現盜卡或拒付激增時第一天該做什麼”的應急清單。 幾乎所有網店都依賴支付閘道器和外掛。The Register 報道，SOCRadar 在攻擊者暴露的伺服器上發現約 74 萬個唯一卡號，攻擊針對的正是支付處理商、門戶和閘道器這類平臺；微軟也披露攻擊者借 AI 代理框架在十幾分鍾內擴大入侵範圍。",
+     "小商家“外語接待包” — 餐館、民宿、小店和導遊錄入自己的選單、價目和常見問題，工具生成多語言的點單卡、價目牌和“對著手機說就能翻譯”的接待流程，外加一頁店員培訓說明。 接待外國客人的小店和個體從業者遍佈各地。Google 剛釋出的 Gemini 4 Live Translate 覆蓋 70 多種語言、起始等待時間縮短近一半，並進入 Google 翻譯和 Meet，說明實時語音翻譯已經能直接用在櫃檯上，缺的是按行業整理好的接待流程。",
+     "家庭“裝置還能不能收到安全更新”體檢 — 使用者列出家裡的路由器、手機、電腦、NAS 和常用 VPN，工具查出每臺裝置是否還在廠商支援期、怎麼更新、VPN 是否支援後量子選項，生成一張家庭裝置更新表。 幾乎每個家庭都有一臺多年沒更新的路由器。NSA 本週要求立即轉向後量子密碼，密碼學家 Filippo Valsorda 給普通人的建議就是“確保你的東西能更新”；WireGuard 也在規劃新版協議，意味著 VPN 和網路裝置接下來都要跟著升級。",
+     "小企業 AI 辦公訂閱比價器 — 小公司填人數、現在用的辦公套件（Microsoft 365 或 Google Workspace）和主要用途，工具對比 Copilot、Gemini、ChatGPT 等商用方案的年費和功能，並算出“全員買”和“只給部分人買”的差額。 大量小企業都在糾結給員工買哪種 AI 辦公工具。微軟剛開始單賣 Copilot Business，促銷價每使用者每月 18 美元、標價 21 美元，且不再強制捆綁 Microsoft 365；同一篇報道也指出微軟引用的對比報告是它自己出資的，買家需要中立的比較。",
+     "小商家和講師的“長影片一鍵切短影片”服務 — 把直播回放、課程、訪談和播客自動切成多條短影片，配好字幕、封面和釋出文案，適配抖音、小紅書、TikTok、Reels 和 YouTube Shorts。 做直播帶貨、知識付費和本地生意的人都需要持續產出短影片。開源專案 AutoClip 自稱“開源的 OpusClip 替代品”，今天在 GitHub Trending 當日新增星標約 790 個，說明大家想要不按月付費的切片工具。",
+     "自由職業者“AI 時代服務重新打包”工具 — 幫做網站、設計、文案的自由職業者，把原來按小時賣的服務改成“AI 快速交付 + 人工把關和維護”的套餐，生成新的服務頁、報價單和給老客戶的溝通郵件。 自由職業者數量龐大，正被 AI 直接衝擊。一位做了 17 年的自由網頁開發者寫道，他準備關掉業務，因為客戶用很少的 token 就能拿到結果；這篇文章在 HN 上約 296 分、267 條評論。"
+    ]
+   },
+   "follow": [
+    {
+     "title": {
+      "zh-Hans": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+      "en": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+      "zh-Hant": "NSA Advises Immediate Transition to Post-Quantum Cryptography"
+     },
+     "summary": {
+      "zh-Hans": "NSA 新闻稿原文，列出盘点、评估、分级实施三步，以及采购和固件方面的具体要求。",
+      "en": "The NSA press release itself, with its three steps (inventory, assess, triage and implement) and specific requirements for procurement and firmware.",
+      "zh-Hant": "NSA 新聞稿原文，列出盤點、評估、分級實施三步，以及採購和韌體方面的具體要求。"
+     },
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    },
+    {
+     "title": {
+      "zh-Hans": "What to Make of the NSA Advisory",
+      "en": "What to Make of the NSA Advisory",
+      "zh-Hant": "What to Make of the NSA Advisory"
+     },
+     "summary": {
+      "zh-Hans": "Filippo Valsorda 逐句解读公告，并给出 TLS、私有 PKI 和 SSH 的具体迁移建议（属于他的推断）。",
+      "en": "Filippo Valsorda’s line-by-line reading of the advisory, with concrete migration advice for TLS, private PKI and SSH (his own inference).",
+      "zh-Hant": "Filippo Valsorda 逐句解讀公告，並給出 TLS、私有 PKI 和 SSH 的具體遷移建議（屬於他的推斷）。"
+     },
+     "url": "https://words.filippo.io/nsa-advisory/"
+    },
+    {
+     "title": {
+      "zh-Hans": "OpenSSH Post-Quantum Cryptography",
+      "en": "OpenSSH Post-Quantum Cryptography",
+      "zh-Hant": "OpenSSH Post-Quantum Cryptography"
+     },
+     "summary": {
+      "zh-Hans": "OpenSSH 后量子密钥交换的官方说明，含默认算法、警告信息和配置方法。",
+      "en": "OpenSSH’s official page on post-quantum key exchange, covering default algorithms, the warning message and configuration.",
+      "zh-Hant": "OpenSSH 後量子金鑰交換的官方說明，含預設演算法、警告資訊和配置方法。"
+     },
+     "url": "https://www.openssh.org/pq.html"
+    },
+    {
+     "title": {
+      "zh-Hans": "Threat actors use AI-assisted framework to target Linux systems",
+      "en": "Threat actors use AI-assisted framework to target Linux systems",
+      "zh-Hant": "Threat actors use AI-assisted framework to target Linux systems"
+     },
+     "summary": {
+      "zh-Hans": "微软对 CyberStrikeAI 相关入侵的完整分析，含时间线和可用于检测的行为模式。",
+      "en": "Microsoft’s full analysis of the CyberStrikeAI-linked intrusions, with a timeline and behaviour patterns usable for detection.",
+      "zh-Hant": "微軟對 CyberStrikeAI 相關入侵的完整分析，含時間線和可用於檢測的行為模式。"
+     },
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
+    },
+    {
+     "title": {
+      "zh-Hans": "pull_request_target enforcement begins December 2",
+      "en": "pull_request_target enforcement begins December 2",
+      "zh-Hant": "pull_request_target enforcement begins December 2"
+     },
+     "summary": {
+      "zh-Hans": "GitHub 默认拦截的范围、例外和放行方法，维护开源仓库的人应今天检查。",
+      "en": "What GitHub’s default block covers, the exceptions and how to allow the event; anyone maintaining open-source repositories should check today.",
+      "zh-Hant": "GitHub 預設攔截的範圍、例外和放行方法，維護開源倉庫的人應今天檢查。"
+     },
+     "url": "https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/"
+    }
+   ]
+  },
   {
    "date": "2026-12-02",
    "path": "digest/2026-12-02/",
