@@ -1,6 +1,1212 @@
 {
- "latest": "2026-12-09",
+ "latest": "2026-12-10",
  "digests": [
+  {
+   "date": "2026-12-10",
+   "path": "digest/2026-12-10/",
+   "kind": "daily",
+   "auto": true,
+   "cutoff": "2026-12-09T23:30:00Z",
+   "generated": "2026-12-10T11:26:00Z",
+   "new_count": 75,
+   "title": {
+    "zh-Hans": "早间技术热点 · 2026-12-10",
+    "zh-Hant": "早間技術熱點 · 2026-12-10",
+    "en": "Morning tech digest · 2026-12-10",
+    "ja": "朝のテックダイジェスト · 2026-12-10",
+    "ko": "아침 테크 다이제스트 · 2026-12-10",
+    "ms": "Ringkasan teknologi pagi · 2026-12-10",
+    "vi": "Bản tin công nghệ buổi sáng · 2026-12-10",
+    "fr": "Digest tech du matin · 2026-12-10",
+    "es": "Resumen tecnológico matinal · 2026-12-10",
+    "de": "Morgendlicher Tech-Digest · 2026-12-10"
+   },
+   "lede": {
+    "zh-Hans": "上海时间 2026-12-10 07:30 自动生成：从上一期以来 OPC Radar 新收录的 75 条信号里，按热度挑出最值得看的内容。",
+    "zh-Hant": "上海時間 2026-12-10 07:30 自動生成：從上一期以來 OPC Radar 新收錄的 75 條信號裡，按熱度挑出最值得看的內容。",
+    "en": "Generated automatically at 07:30 Asia/Shanghai on 2026-12-10: the hottest of the 75 signals OPC Radar picked up since the previous issue.",
+    "ja": "2026-12-10 07:30（上海時間）に自動生成：前号以降に OPC Radar が新たに拾った 75 件のシグナルから、注目度の高いものを選びました。",
+    "ko": "2026-12-10 07:30(상하이 시간)에 자동 생성: 지난 호 이후 OPC Radar가 새로 수집한 신호 75개 중 가장 주목받는 것을 골랐습니다.",
+    "ms": "Dijana secara automatik pada 07:30 waktu Shanghai, 2026-12-10: isyarat paling hangat daripada 75 isyarat baharu yang dikutip OPC Radar sejak isu sebelumnya.",
+    "vi": "Tự động tạo lúc 07:30 giờ Thượng Hải ngày 2026-12-10: những tín hiệu nổi bật nhất trong 75 tín hiệu mới OPC Radar thu thập từ số trước.",
+    "fr": "Généré automatiquement à 07:30 heure de Shanghai le 2026-12-10 : les plus marquants des 75 signaux repérés par OPC Radar depuis le numéro précédent.",
+    "es": "Generado automáticamente a las 07:30 hora de Shanghái del 2026-12-10: lo más destacado de las 75 señales que OPC Radar recogió desde el número anterior.",
+    "de": "Automatisch erstellt um 07:30 Uhr Shanghai-Zeit am 2026-12-10: das Wichtigste aus 75 neuen Signalen, die OPC Radar seit der letzten Ausgabe gesammelt hat."
+   },
+   "label": {
+    "zh-Hans": "早间技术热点",
+    "zh-Hant": "早間技術熱點",
+    "en": "Morning tech digest",
+    "ja": "朝のテックダイジェスト",
+    "ko": "아침 테크 다이제스트",
+    "ms": "Ringkasan teknologi pagi",
+    "vi": "Bản tin công nghệ buổi sáng",
+    "fr": "Digest tech du matin",
+    "es": "Resumen tecnológico matinal",
+    "de": "Morgendlicher Tech-Digest"
+   },
+   "top": [
+    {
+     "id": "hn-50822944",
+     "title": {
+      "zh-Hans": "为什么我们要认真对待AI主管?",
+      "zh-Hant": "為什麼我們要認真對待AI主管?",
+      "en": "Why are we taking AI executives seriously?",
+      "ja": "なぜAIエグゼクティブを真剣に受け止めていますか?",
+      "ko": "왜 AI 임원을 심각하게 복용하고 있습니까?",
+      "ms": "Kenapa kita menganggap serius eksekutif?",
+      "vi": "Tại sao chúng ta lại nghiêm túc với các quản lý AI?",
+      "fr": "Pourquoi prenons-nous les dirigeants de l'IA au sérieux ?",
+      "es": "¿Por qué tomamos en serio a ejecutivos de AI?",
+      "de": "Warum nehmen wir KI-Führungskräfte ernst?"
+     },
+     "summary": {
+      "en": "Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly…",
+      "zh-Hans": "为什么说到AI 似乎每个人都在某种精神错乱? 不仅仅是关于当前LLMS是自觉的, 或者想出人类永远不可能...",
+      "ja": "なぜそれがAIに来るとき、それは文字通り誰もがいくつかの種の精神症の下にいるようです? そして、現在のLMが意識しているかどうかだけでなく、物事の人間を推測することは決してできないかもしれない...",
+      "ko": "왜 AI에 관해서는 말 그대로 모든 사람이 심리학의 일부 종류에 따라? 그리고 현재 LLMs가 의식인지 여부에 대해뿐만 아니라 인간은 결코 할 수 없었다 ...",
+      "ms": "Mengapa ketika datang ke AI tampaknya benar-benar semua orang berada di bawah semacam psikosis? Dan bukan hanya tentang apakah LLMs saat ini sadar, atau mencari tahu hal-hal yang manusia tidak mungkin...",
+      "vi": "Tại sao khi nói đến AI, dường như mọi người đều bị rối loạn tâm thần? Và không chỉ về việc liệu các lớp học hiện đại có ý thức hay không, hay tìm ra những thứ mà con người không bao giờ có thể...",
+      "fr": "Pourquoi en ce qui concerne l'IA, il semble littéralement que tout le monde est sous une sorte de psychose ? Et pas seulement pour savoir si les LLM actuels sont conscients, ou pour trouver des choses que les humains ne pourraient jamais...",
+      "es": "¿Por qué cuando se trata de AI parece literalmente que todos están bajo algún tipo de psicosis? Y no sólo sobre si los LLM actuales son conscientes, o averiguar cosas que los humanos nunca podrían...",
+      "de": "Warum, wenn es um KI geht, scheint es buchstäblich, dass jeder unter einer Art Psychose leidet? Und nicht nur darüber, ob aktuelle LLMs bewusst sind, oder Dinge herauszufinden, die Menschen niemals...",
+      "zh-Hant": "為什麼說到AI 似乎每個人都在某種精神錯亂? 不僅僅是關於當前LLMS是自覺的, 或者想出人類永遠不可能..."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 796 分 · 741 条评论",
+      "zh-Hant": "Hacker News 796 分 · 741 則留言",
+      "en": "796 points · 741 comments on Hacker News",
+      "ja": "Hacker News 796 ポイント · コメント 741 件",
+      "ko": "Hacker News 796점 · 댓글 741개",
+      "ms": "796 mata · 741 komen di Hacker News",
+      "vi": "796 điểm · 741 bình luận trên Hacker News",
+      "fr": "796 points · 741 commentaires sur Hacker News",
+      "es": "796 puntos · 741 comentarios en Hacker News",
+      "de": "796 Punkte · 741 Kommentare auf Hacker News"
+     },
+     "url": "https://news.ycombinator.com/item?id=50822944",
+     "src": "news.ycombinator.com",
+     "date": "2026-12-09",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50812260",
+     "title": {
+      "zh-Hans": "我对反AI的动机很好奇",
+      "zh-Hant": "我對反AI的動機很好奇",
+      "en": "I am curious about the anti-AI motivations",
+      "ja": "反AIのモチベーションが気になる",
+      "ko": "나는 항 AI 동기에 대해 호기심",
+      "ms": "Saya ingin tahu tentang motivasi anti-AI",
+      "vi": "Tôi tò mò về động cơ chống lại CIA",
+      "fr": "Je suis curieux des motivations anti-AI",
+      "es": "Tengo curiosidad por las motivaciones anti-AI",
+      "de": "Ich bin neugierig auf die Anti-KI-Motivationen"
+     },
+     "summary": {
+      "en": "I am also genuinely curious about the anti-AI motivations. People that feel economically threatened (rightly or wrongly) will engage in motivated reasoning that makes it difficult to have a rational…",
+      "zh-Hans": "我也对反AI的动机感到非常好奇。 觉得经济上受到威胁的人(对或错)会进行动机性推理,使得很难有理性......",
+      "ja": "反AIのモチベーションも本当に好奇心です。 経済的に脅迫された(右または誤って)感じている人々は、それが合理的を持っていることが困難になる動機付けに従事します...",
+      "ko": "나는 또한 anti-AI 동기에 대한 호기심입니다. 경제적으로 위협을 느끼는 사람들은 (rightly or wrongly)는 합리적 인 이유를 촉구하는 동기를 부여합니다.",
+      "ms": "Aku juga penasaran dengan motivasi anti-AI. Orang - orang yang merasa terancam secara ekonomi (benar atau salah) akan terlibat dalam penalaran yang termotivasi sehingga sulit memiliki rasional...",
+      "vi": "Tôi cũng thực sự tò mò về động cơ chống lại AI. Những người cảm thấy bị đe dọa về kinh tế (đúng hay sai) sẽ tham gia vào những lý luận có động cơ thúc đẩy khiến họ khó có lý trí...",
+      "fr": "Je suis aussi vraiment curieux des motivations anti-AI. Les gens qui se sentent économiquement menacés (à juste titre ou à tort) s'engageront dans un raisonnement motivé qui rend difficile d'avoir un...",
+      "es": "También tengo curiosidad por las motivaciones anti-AI. Las personas que se sienten económicamente amenazadas (derecha o incorrectamente) se comprometen en un razonamiento motivado que dificulta tener un...",
+      "de": "Ich bin auch wirklich neugierig auf die Anti-KI-Motivationen. Menschen, die sich wirtschaftlich bedroht fühlen (zu Recht oder zu Unrecht), werden motivierte Überlegungen anstellen, die es schwierig machen, eine rationale...",
+      "zh-Hant": "我也對反AI的動機感到非常好奇。 覺得經濟上受到威脅的人(對或錯)會進行動機性推理,使得很難有理性......"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 503 分 · 1290 条评论",
+      "zh-Hant": "Hacker News 503 分 · 1290 則留言",
+      "en": "503 points · 1290 comments on Hacker News",
+      "ja": "Hacker News 503 ポイント · コメント 1290 件",
+      "ko": "Hacker News 503점 · 댓글 1290개",
+      "ms": "503 mata · 1290 komen di Hacker News",
+      "vi": "503 điểm · 1290 bình luận trên Hacker News",
+      "fr": "503 points · 1290 commentaires sur Hacker News",
+      "es": "503 puntos · 1290 comentarios en Hacker News",
+      "de": "503 Punkte · 1290 Kommentare auf Hacker News"
+     },
+     "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+     "src": "twitter.com",
+     "date": "2026-12-08",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50812260"
+     ],
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50826435",
+     "title": {
+      "zh-Hans": "木乃伊 K3.1 Pro在Claude Mythos 5的新网络范围上 进行比较",
+      "zh-Hant": "木乃伊 K3.1 Pro在Claude Mythos 5的新網路範圍上 進行比較",
+      "en": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "ja": "キム・ク3.1 プロは、新しいサイバー範囲でClaude Mythos 5に匹敵する",
+      "ko": "김이 K3.1 Pro는 새로운 사이버 범위에서 Claude Mythos 5와 비교할 수 있습니다.",
+      "ms": "Kimi Kimi K3.1 Pro melakukan yang sesuai dengan Claude Mythos 5 pada jangkauan cyber baru kami",
+      "vi": "Kimi K3.1 Pro thực hiện so sánh với Claude Mytos 5 trong phạm vi mạng mới của chúng tôi",
+      "fr": "Kimi K3.1 Pro se produit de façon comparable avec Claude Mythos 5 sur nos nouvelles gammes cyber",
+      "es": "Kimi K3.1 Pro realiza comparadamente con Claude Mythos 5 en nuestras nuevas gamas cibernéticas",
+      "de": "Kimi K3.1 Pro funktioniert vergleichbar mit Claude Mythos 5 auf unseren neuen Cyber-Bereichen"
+     },
+     "summary": {
+      "en": "Kimi K3.1 Pro matches the performance of Claude Mythos 5 on our new cyber ranges – the first open weight model to reach this capability level.",
+      "zh-Hans": "木乃伊 K3.1 Pro匹配克劳德·神话5在我们新的网络范围上的性能——第一个达到这个能力水平的开放重量模型.",
+      "ja": "キム・ク3.1 Pro は、新しいサイバー範囲で Claude Mythos 5 のパフォーマンスにマッチします。この機能レベルに到達する最初のオープン重量モデルです。",
+      "ko": "김이 K3.1 Pro는 Claude Mythos 5의 성능과 새로운 사이버 범위와 일치합니다. 첫 번째 열린 무게 모델은이 기능 수준에 도달합니다.",
+      "ms": "Kimi Kimi K3.1 - Model berat terbuka pertama yang mencapai tingkat kemampuan ini.",
+      "vi": "Kimi K3.1 Pro phù hợp với hiệu suất của Claude Mythos 5 trong phạm vi mạng mới của chúng tôi - mô hình cân nặng mở đầu tiên đạt đến mức khả năng này.",
+      "fr": "Kimi K3.1 Pro correspond à la performance de Claude Mythos 5 sur nos nouvelles gammes cyber – le premier modèle à poids ouvert à atteindre ce niveau de capacité.",
+      "es": "Kimi K3.1 Pro coincide con el rendimiento de Claude Mythos 5 en nuestras nuevas gamas cibernéticas – el primer modelo de peso abierto para alcanzar este nivel de capacidad.",
+      "de": "Kimi K3.1 Pro passt zur Leistung von Claude Mythos 5 in unseren neuen Cyber-Ranges – dem ersten offenen Gewichtsmodell, das diese Fähigkeit erreicht hat.",
+      "zh-Hant": "木乃伊 K3.1 Pro匹配克勞德·神話5在我們新的網路範圍上的效能——第一個達到這個能力水平的開放重量模型."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 420 分 · 142 条评论",
+      "zh-Hant": "Hacker News 420 分 · 142 則留言",
+      "en": "420 points · 142 comments on Hacker News",
+      "ja": "Hacker News 420 ポイント · コメント 142 件",
+      "ko": "Hacker News 420점 · 댓글 142개",
+      "ms": "420 mata · 142 komen di Hacker News",
+      "vi": "420 điểm · 142 bình luận trên Hacker News",
+      "fr": "420 points · 142 commentaires sur Hacker News",
+      "es": "420 puntos · 142 comentarios en Hacker News",
+      "de": "420 Punkte · 142 Kommentare auf Hacker News"
+     },
+     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+     "src": "aisi.gov.uk",
+     "date": "2026-12-09",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50826435"
+     ],
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50827884",
+     "title": {
+      "zh-Hans": "随着欧洲对美国科技的警惕增加, LibreOffice 下载和捐赠激增",
+      "zh-Hant": "隨著歐洲對美國科技的警惕增加, LibreOffice 下載和捐贈激增",
+      "en": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "ja": "LibreOfficeは、欧州が米国の技術の警戒を成長させるにつれて、サージをダウンロードし、寄付",
+      "ko": "LibreOffice 다운로드 및 기부 유럽은 미국 기술의 전쟁 성장",
+      "ms": "UbreOffice download dan donasi lonjakan saat Eropa semakin waspada terhadap teknologi AS",
+      "vi": "Công nghệ Hoa Kỳ ngày càng thận trọng khi châu Âu phát triển.",
+      "fr": "LibreOffice téléchargements et dons bond à mesure que l'Europe se méfie de la technologie américaine",
+      "es": "LibreOffice descargas y donaciones surgen a medida que Europa crece con cautela de la tecnología estadounidense",
+      "de": "LibreOffice-Downloads und Spenden steigen, da Europa gegenüber US-Technologie vorsichtiger wird"
+     },
+     "summary": {
+      "en": "Maybe threats, tariffs, and capricious policies aren't great for business",
+      "zh-Hans": "也许威胁、关税和反复无常的政策 对企业来说并不重要",
+      "ja": "多分脅威、関税、および貴重な政策はビジネスのために素晴らしいではありません",
+      "ko": "어쩌면 위협, 관세, 그리고 capricious 정책은 사업을 위해 중대하지 않습니다",
+      "ms": "Mungkin ancaman, keterlambatan, dan kebijakan yang berubah-ubah tidak baik untuk bisnis",
+      "vi": "Có thể những mối đe dọa, thuế vụ, và những chính sách ngu ngốc không tốt cho kinh doanh.",
+      "fr": "Peut-être que les menaces, les tarifs et les politiques capricieux ne sont pas bonnes pour les entreprises",
+      "es": "Tal vez las amenazas, tarifas y políticas caprichosas no son grandes para los negocios",
+      "de": "Vielleicht sind Bedrohungen, Zölle und launische Richtlinien nicht gut für das Geschäft",
+      "zh-Hant": "也許威脅、關稅和反覆無常的政策 對企業來說並不重要"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 567 分 · 221 条评论",
+      "zh-Hant": "Hacker News 567 分 · 221 則留言",
+      "en": "567 points · 221 comments on Hacker News",
+      "ja": "Hacker News 567 ポイント · コメント 221 件",
+      "ko": "Hacker News 567점 · 댓글 221개",
+      "ms": "567 mata · 221 komen di Hacker News",
+      "vi": "567 điểm · 221 bình luận trên Hacker News",
+      "fr": "567 points · 221 commentaires sur Hacker News",
+      "es": "567 puntos · 221 comentarios en Hacker News",
+      "de": "567 Punkte · 221 Kommentare auf Hacker News"
+     },
+     "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+     "src": "theregister.com",
+     "date": "2026-12-09",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50827884"
+     ],
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50829167",
+     "title": {
+      "zh-Hans": "Olo – 根据 BeOS 的精神, Linux 一个完整的桌面",
+      "zh-Hant": "Olo – 根據 BeOS 的精神, Linux 一個完整的桌面",
+      "en": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "ja": "Olo – BeOSの精神でLinux用のデスクトップ全体",
+      "ko": "Olo – BeOS의 정신에서 Linux용 전체 데스크톱",
+      "ms": "Olo – Sebuah desktop keseluruhan untuk Linux, dalam semangat BeOS",
+      "vi": "Olo – Toàn bộ màn hình cho Linux, trong tinh thần BeOS",
+      "fr": "Olo – Un bureau entier pour Linux, dans l'esprit de BeOS",
+      "es": "Olo – Todo un escritorio para Linux, en el espíritu de BeOS",
+      "de": "Olo – Ein ganzer Desktop für Linux, im Geiste von BeOS"
+     },
+     "summary": {
+      "en": "A Linux desktop in the spirit of BeOS. A Wayland window server and 24 native apps in Rust, built for people and their AI agents.",
+      "zh-Hans": "BeOS精神下的Linux桌面. 一个Wayland窗口服务器和Rust的24个本土应用程序,为人们及其AI代理商建造.",
+      "ja": "BeOSの精神にあるLinuxデスクトップ。 ウェイランド・ウィンドウ・サーバーおよびRustの24のネイティブ・アプリは、人や自分のAIエージェントのために構築されています。",
+      "ko": "BeOS의 정신에 리눅스 데스크탑. Wayland 윈도우 서버 및 Rust의 24 네이티브 앱, 사람들 및 AI 에이전트에 내장.",
+      "ms": "Sebuah desktop Linux dengan semangat BeOS. Sebuah server jendela Wayland dan 24 aplikasi asli di Rust, dibangun untuk orang dan agen AI mereka.",
+      "vi": "Một máy tính Linux trong tinh thần BeOS. Một máy chủ cửa sổ Wayland và 24 ứng dụng bản địa ở Rust, xây dựng cho mọi người và các đặc vụ AI của họ.",
+      "fr": "Un bureau Linux dans l'esprit de BeOS. Un serveur de fenêtre Wayland et 24 applications natives à Rust, construits pour les personnes et leurs agents d'IA.",
+      "es": "Un escritorio Linux en el espíritu de BeOS. Un servidor de ventana Wayland y 24 aplicaciones nativas en Rust, construido para personas y sus agentes de inteligencia artificial.",
+      "de": "Ein Linux Desktop im Geiste von BeOS. Ein Wayland-Fensterserver und 24 native Apps in Rust, die für Menschen und ihre KI-Agenten entwickelt wurden.",
+      "zh-Hant": "BeOS精神下的Linux桌面. 一個Wayland視窗伺服器和Rust的24個本土應用程式,為人們及其AI代理商建造."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 426 分 · 206 条评论",
+      "zh-Hant": "Hacker News 426 分 · 206 則留言",
+      "en": "426 points · 206 comments on Hacker News",
+      "ja": "Hacker News 426 ポイント · コメント 206 件",
+      "ko": "Hacker News 426점 · 댓글 206개",
+      "ms": "426 mata · 206 komen di Hacker News",
+      "vi": "426 điểm · 206 bình luận trên Hacker News",
+      "fr": "426 points · 206 commentaires sur Hacker News",
+      "es": "426 puntos · 206 comentarios en Hacker News",
+      "de": "426 Punkte · 206 Kommentare auf Hacker News"
+     },
+     "url": "https://olo-desktop.com/",
+     "src": "olo-desktop.com",
+     "date": "2026-12-09",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50829167"
+     ],
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50823377",
+     "title": {
+      "zh-Hans": "希塔 - 说吧 - Theta 直接接受神经网络重量培训的基础模型",
+      "zh-Hant": "希塔 - 說吧 - Theta 直接接受神經網路重量培訓的基礎模型",
+      "en": "Theta – A foundation model trained on neural network weights directly",
+      "ja": "テタ – 神経ネットワークの重みに直接訓練された基礎モデル",
+      "ko": "더타 – neural 네트워크 무게에 훈련된 기초 모형 직접",
+      "ms": "♪ Theta – Sebuah model fondasi yang terlatih pada berat jaringan saraf secara langsung",
+      "vi": "Theta – Name",
+      "fr": "Theta – Un modèle de fondation formé directement sur les poids du réseau neuronal",
+      "es": "Theta – Un modelo de base entrenado en pesos de red neuronales directamente",
+      "de": "Theta — Ein Grundlagenmodell, das direkt auf neuronalen Netzwerkgewichten trainiert wird"
+     },
+     "summary": {
+      "en": "Theta: the first foundation model of neural networks, by Weight Space Labs.",
+      "zh-Hans": "西塔:神经网络的第一个基础模型,由Weight Space Labs制作.",
+      "ja": "テタ:ウェイトスペースラボによるニューラルネットワーク初のモデル。",
+      "ko": "Theta : 체중 우주 연구소의 신경 네트워크의 첫 번째 기초 모델.",
+      "ms": "Theta: model dasar pertama jaringan saraf, oleh Weight Space Labs.",
+      "vi": "Theta: mô hình đầu tiên của mạng lưới thần kinh, của Weight Space Labs.",
+      "fr": "Theta : le premier modèle de base des réseaux neuronaux, par Weight Space Labs.",
+      "es": "Theta: el primer modelo básico de redes neuronales, por laboratorios espaciales de peso.",
+      "de": "Theta: das erste Gründungsmodell neuronaler Netze von Weight Space Labs.",
+      "zh-Hant": "西塔:神經網路的第一個基礎模型,由Weight Space Labs製作."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 552 分 · 178 条评论",
+      "zh-Hant": "Hacker News 552 分 · 178 則留言",
+      "en": "552 points · 178 comments on Hacker News",
+      "ja": "Hacker News 552 ポイント · コメント 178 件",
+      "ko": "Hacker News 552점 · 댓글 178개",
+      "ms": "552 mata · 178 komen di Hacker News",
+      "vi": "552 điểm · 178 bình luận trên Hacker News",
+      "fr": "552 points · 178 commentaires sur Hacker News",
+      "es": "552 puntos · 178 comentarios en Hacker News",
+      "de": "552 Punkte · 178 Kommentare auf Hacker News"
+     },
+     "url": "https://weightspacelabs.ai/theta/",
+     "src": "weightspacelabs.ai",
+     "date": "2026-12-09",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50823377"
+     ],
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50818064",
+     "title": {
+      "zh-Hans": "Anneal – Lean 4中的 Rust方案的正式核查",
+      "zh-Hant": "Anneal – Lean 4中的 Rust方案的正式核查",
+      "en": "Anneal – Formal verification for Rust programs in Lean 4",
+      "ja": "アニール - リーン4でのRustプログラムの公式検証",
+      "ko": "Anneal – Lean 4의 Rust 프로그램에 대한 양식 검증",
+      "ms": "Anneal – Pengesahan Formal untuk program Rust di Lean 4",
+      "vi": "Anneal – Xác thực chính xác cho các chương trình Rust ở nghiêng 4",
+      "fr": "Anneal – Vérification formelle des programmes de rouille à Lean 4",
+      "es": "Anneal – Verificación formal para los programas de Rust en Lean 4",
+      "de": "Anneal – Formale Verifizierung für Rust-Programme in Lean 4"
+     },
+     "summary": {
+      "en": "Formal verification for Rust programs in Lean 4",
+      "zh-Hans": "Lean 4中的 Rust方案的正式核查",
+      "ja": "Lean 4のRustプログラムの公式検証",
+      "ko": "Lean 4의 Rust 프로그램에 대한 형식 검증",
+      "ms": "Pengesahan formal untuk program Rust di Lean 4",
+      "vi": "Xác thực hình thức cho các chương trình Rust ở nghiêng 4",
+      "fr": "Vérification formelle des programmes Rust en Lean 4",
+      "es": "Verificación formal para programas de Rust en Lean 4",
+      "de": "Formale Überprüfung für Rust-Programme in Lean 4",
+      "zh-Hant": "Lean 4中的 Rust方案的正式核查"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 761 分 · 212 条评论",
+      "zh-Hant": "Hacker News 761 分 · 212 則留言",
+      "en": "761 points · 212 comments on Hacker News",
+      "ja": "Hacker News 761 ポイント · コメント 212 件",
+      "ko": "Hacker News 761점 · 댓글 212개",
+      "ms": "761 mata · 212 komen di Hacker News",
+      "vi": "761 điểm · 212 bình luận trên Hacker News",
+      "fr": "761 points · 212 commentaires sur Hacker News",
+      "es": "761 puntos · 212 comentarios en Hacker News",
+      "de": "761 Punkte · 212 Kommentare auf Hacker News"
+     },
+     "url": "https://github.com/google/anneal",
+     "src": "github.com",
+     "date": "2026-12-09",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50818064"
+     ],
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50823054",
+     "title": {
+      "zh-Hans": "美国人对Nvidia的CEO黄 Huang酸, 对AI的怀疑,路透社/Ipsos民调发现",
+      "zh-Hant": "美國人對Nvidia的CEO黃 Huang酸, 對AI的懷疑,路透社/Ipsos民調發現",
+      "en": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+      "ja": "米国はNvidiaのCEOのHuang、AIの懐疑的、ロイター/Ipsosの投票で調達します",
+      "ko": "Nvidia CEO Huang의 미국 소우, AI의 골격, Reuters/Ipsos poll 발견",
+      "ms": "Amerika Amerika masam di Nvidia CEO Huang, skeptis AI, Reuters/Ipsos pencarian jajak pendapat",
+      "vi": "Người Mỹ cãi nhau với CEO của Nvidia Huang, hoài nghi về AI, cuộc thăm dò ý kiến của người Mỹ",
+      "fr": "Les Américains sur Nvidia PDG Huang, sceptique de l'IA, Reuters / Ipsos sondage trouve",
+      "es": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+      "de": "Amerikaner sauer auf Nvidia CEO Huang, skeptisch gegenüber AI, Reuters / Ipsos Umfrage findet"
+     },
+     "summary": {
+      "zh-Hans": "Hacker News 上的链接，原文来自 reuters.com。",
+      "zh-Hant": "Hacker News 上的連結，原文來自 reuters.com。",
+      "en": "Shared on Hacker News; original at reuters.com.",
+      "ja": "Hacker News で共有されたリンク。元記事は reuters.com にあります。",
+      "ko": "Hacker News에서 공유된 링크입니다. 원문은 reuters.com에 있습니다.",
+      "ms": "Dikongsi di Hacker News; artikel asal di reuters.com.",
+      "vi": "Được chia sẻ trên Hacker News; bài gốc tại reuters.com.",
+      "fr": "Partagé sur Hacker News ; original sur reuters.com.",
+      "es": "Compartido en Hacker News; original en reuters.com.",
+      "de": "Geteilt auf Hacker News; Original auf reuters.com."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 117 分 · 171 条评论",
+      "zh-Hant": "Hacker News 117 分 · 171 則留言",
+      "en": "117 points · 171 comments on Hacker News",
+      "ja": "Hacker News 117 ポイント · コメント 171 件",
+      "ko": "Hacker News 117점 · 댓글 171개",
+      "ms": "117 mata · 171 komen di Hacker News",
+      "vi": "117 điểm · 171 bình luận trên Hacker News",
+      "fr": "117 points · 171 commentaires sur Hacker News",
+      "es": "117 puntos · 171 comentarios en Hacker News",
+      "de": "117 Punkte · 171 Kommentare auf Hacker News"
+     },
+     "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+     "src": "reuters.com",
+     "date": "2026-12-09",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50823054"
+     ],
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    }
+   ],
+   "more": [
+    {
+     "id": "hn-50825254",
+     "title": {
+      "zh-Hans": "HashiCorp已查明未经许可进入HCP Terraform",
+      "zh-Hant": "HashiCorp已查明未經許可進入HCP Terraform",
+      "en": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "ja": "HashiCorpは、HCP Terraformへの不正なアクセスを特定しました",
+      "ko": "HashiCorp는 HCP Terraform에 대한 무단 접근을 식별했습니다.",
+      "ms": "HashiCorp telah mengidentifikasi akses tidak sah ke Terraform HCP",
+      "vi": "HashiCorp đã xác định truy cập trái phép vào HCP Terraform",
+      "fr": "HashiCorp a identifié un accès non autorisé à HCP Terraform",
+      "es": "HashiCorp ha identificado acceso no autorizado a HCP Terraform",
+      "de": "HashiCorp identifiziert unbefugten Zugriff auf HCP Terraform"
+     },
+     "summary": {
+      "en": "Bulletin ID: HCSEC-2026-64 Publication Date: December 7, 2026 Updated Date: December 9, 2026",
+      "zh-Hans": "公告编号:HCSEC-2026-64 公布日期:2026年12月7日 更新日期:2026年12月9日",
+      "ja": "Bulletin ID: HCSEC-2026-64 Publication Date: December 7, 2026 Updated Date: December 9, 2026",
+      "ko": "Bulletin ID: HCSEC-2026-64 간행 날짜: 12월 7, 2026 업데이트 날짜: 12월 9, 2026",
+      "ms": "Bulletin ID: HCSEC-2026-64 Tanggal Publikasi: 7 Desember 2026 Tanggal Diperbarui: 9 Desember 2026",
+      "vi": "ID tuần hoàn: HCSEC-26-64 Ngày xuất bản ngày 7 tháng 12 năm 2026",
+      "fr": "Numéro du bulletin: HCSEC-2026-64 Date de publication: 7 décembre 2026 Date de mise à jour: 9 décembre 2026",
+      "es": "Boletín ID: HCSEC-2026-64 Fecha de publicación: 7 de diciembre de 2026 Fecha de actualización: 9 de diciembre de 2026",
+      "de": "Bulletin ID: HCSEC-2026-64 Veröffentlichungsdatum: 7. Dezember 2026 Aktualisiert: 9. Dezember 2026",
+      "zh-Hant": "公告編號:HCSEC-2026-64 公佈日期:2026年12月7日 更新日期:2026年12月9日"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 465 分 · 159 条评论",
+      "zh-Hant": "Hacker News 465 分 · 159 則留言",
+      "en": "465 points · 159 comments on Hacker News",
+      "ja": "Hacker News 465 ポイント · コメント 159 件",
+      "ko": "Hacker News 465점 · 댓글 159개",
+      "ms": "465 mata · 159 komen di Hacker News",
+      "vi": "465 điểm · 159 bình luận trên Hacker News",
+      "fr": "465 points · 159 commentaires sur Hacker News",
+      "es": "465 puntos · 159 comentarios en Hacker News",
+      "de": "465 Punkte · 159 Kommentare auf Hacker News"
+     },
+     "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+     "src": "discuss.hashicorp.com",
+     "date": "2026-12-09",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50830140",
+     "title": {
+      "zh-Hans": "Google AI Ultra计划在符合条件的编码代理中",
+      "zh-Hant": "Google AI Ultra計劃在符合條件的編碼代理中",
+      "en": "Google AI Ultra plan in eligible coding agents",
+      "ja": "対象となるコーディングエージェントのGoogle AI Ultraプラン",
+      "ko": "Google AI Ultra 요금제",
+      "ms": "Rencana Google AI Ultra di agen kode yang memenuhi syarat",
+      "vi": "Name",
+      "fr": "Google AI Ultra plan dans les agents de codage admissibles",
+      "es": "Google AI Ultra plan en agentes de codificación elegibles",
+      "de": "Google AI Ultra-Plan in geeigneten Codierungsagenten"
+     },
+     "summary": {
+      "en": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "zh-Hans": "使用你的Google AI Ultra计划与双子座4在Amp,fx来自Vercel,Hermes Agent,omp,OpenClaw,OpenCode,和Pi.",
+      "ja": "Google AI Ultra プランを Amp で Gemini 4 で使用, Vercel から fx, Hermes Agent, omp, OpenClaw, OpenCode, Pi.",
+      "ko": "Google AI Ultra plan with Gemini 4 in Amp, Vercel, Hermes Agent, omp, OpenClaw, OpenCode 및 Pi를 사용하여 Google AI Ultra 플랜을 사용하십시오.",
+      "ms": "Anda menggunakan rencana Google AI Ultra Anda dengan Gemini 4 di Amp, fx dari Vercel, Hermes Agent, omp, OpenClaw, OpenCode, dan Pi.",
+      "vi": "Sử dụng kế hoạch Google AI super với Song Tử 4 trong Amp, fx từ Vercel, Hermes Agent, Omp, OpenClaw, OpenCode và Pi.",
+      "fr": "Utilisez votre plan Google AI Ultra avec Gemini 4 en Amp, fx de Vercel, Hermes Agent, omp, OpenClaw, OpenCode et Pi.",
+      "es": "Utilice su plan Google AI Ultra con Gemini 4 en Amp, fx de Vercel, Hermes Agent, omp, OpenClaw, OpenCode y Pi.",
+      "de": "Verwenden Sie Ihren Google AI Ultra-Plan mit Gemini 4 in Amp, fx von Vercel, Hermes Agent, omp, OpenClaw, OpenCode und Pi.",
+      "zh-Hant": "使用你的Google AI Ultra計劃與雙子座4在Amp,fx來自Vercel,Hermes Agent,omp,OpenClaw,OpenCode,和Pi."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 86 分 · 94 条评论",
+      "zh-Hant": "Hacker News 86 分 · 94 則留言",
+      "en": "86 points · 94 comments on Hacker News",
+      "ja": "Hacker News 86 ポイント · コメント 94 件",
+      "ko": "Hacker News 86점 · 댓글 94개",
+      "ms": "86 mata · 94 komen di Hacker News",
+      "vi": "86 điểm · 94 bình luận trên Hacker News",
+      "fr": "86 points · 94 commentaires sur Hacker News",
+      "es": "86 puntos · 94 comentarios en Hacker News",
+      "de": "86 Punkte · 94 Kommentare auf Hacker News"
+     },
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+     "src": "blog.google",
+     "date": "2026-12-09",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50828804",
+     "title": {
+      "zh-Hans": ". NET 框架缺陷允许未经认证的攻击者运行代码",
+      "zh-Hant": ". NET 框架缺陷允許未經認證的攻擊者執行程式碼",
+      "en": ".NET Framework flaw lets unauthenticated attackers run code",
+      "ja": ".NET Framework は、認証されていない攻撃者がコードを実行できるようにします。",
+      "ko": ".NET Framework flaw는 unauthenticated attackers 코드를 실행합니다.",
+      "ms": "Kekurangan Framework .NET memungkinkan penyerang yang tidak dikonfirmasi menjalankan kode",
+      "vi": "@ info/ rich",
+      "fr": "Le défaut .NET Framework permet aux attaquants non authentifiés d'exécuter le code",
+      "es": ".NET Marco defecto permite a los atacantes no autenticados ejecutar código",
+      "de": ".NET Framework-Fehler ermöglicht es nicht authentifizierten Angreifern, Code auszuführen"
+     },
+     "summary": {
+      "zh-Hans": "Hacker News 上的链接，原文来自 radar.cloudflare.com。",
+      "zh-Hant": "Hacker News 上的連結，原文來自 radar.cloudflare.com。",
+      "en": "Shared on Hacker News; original at radar.cloudflare.com.",
+      "ja": "Hacker News で共有されたリンク。元記事は radar.cloudflare.com にあります。",
+      "ko": "Hacker News에서 공유된 링크입니다. 원문은 radar.cloudflare.com에 있습니다.",
+      "ms": "Dikongsi di Hacker News; artikel asal di radar.cloudflare.com.",
+      "vi": "Được chia sẻ trên Hacker News; bài gốc tại radar.cloudflare.com.",
+      "fr": "Partagé sur Hacker News ; original sur radar.cloudflare.com.",
+      "es": "Compartido en Hacker News; original en radar.cloudflare.com.",
+      "de": "Geteilt auf Hacker News; Original auf radar.cloudflare.com."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 241 分 · 97 条评论",
+      "zh-Hant": "Hacker News 241 分 · 97 則留言",
+      "en": "241 points · 97 comments on Hacker News",
+      "ja": "Hacker News 241 ポイント · コメント 97 件",
+      "ko": "Hacker News 241점 · 댓글 97개",
+      "ms": "241 mata · 97 komen di Hacker News",
+      "vi": "241 điểm · 97 bình luận trên Hacker News",
+      "fr": "241 points · 97 commentaires sur Hacker News",
+      "es": "241 puntos · 97 comentarios en Hacker News",
+      "de": "241 Punkte · 97 Kommentare auf Hacker News"
+     },
+     "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+     "src": "radar.cloudflare.com",
+     "date": "2026-12-09",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50828982",
+     "title": {
+      "zh-Hans": "在奥克兰安装了教室空气净化器后,孩子们错过了更少的学校.",
+      "zh-Hant": "在奧克蘭安裝了教室空氣清淨機後,孩子們錯過了更少的學校.",
+      "en": "After Oakland installed classroom air purifiers, kids missed less school",
+      "ja": "オークランドが教室の空気清浄器を取付けた後、子供はより少ない学校を逃しました",
+      "ko": "Oakland가 교실 공기 청정기를 설치 한 후, 아이들은 학교를 놓쳤다.",
+      "ms": "Setelah Oakland memasang pembersih udara kelas kelas, anak-anak melewatkan sekolah",
+      "vi": "Sau khi Oakland lắp đặt máy lọc khí trong lớp học, trẻ em ít học hơn",
+      "fr": "Après qu'Oakland a installé des purificateurs d'air en classe, les enfants ont manqué moins d'école",
+      "es": "Después de que Oakland instaló purificadores de aire de aula, los niños perdieron menos la escuela",
+      "de": "Nach Oakland installiert Klassenzimmer Luftreiniger, Kinder verpassten weniger Schule"
+     },
+     "summary": {
+      "en": "The results led the district to place purifiers at every preschool, special education classroom, nurse’s office and main office.",
+      "zh-Hans": "其结果导致该区在每个学前班、特殊教育班、护士办公室和主要办公室设置清洁工。",
+      "ja": "結果は、各プリスクール、特別教育教室、看護師のオフィス、メインオフィスで清浄器を配置する地区を導きました。",
+      "ko": "결과는 모든 유치원, 특수 교육 교실, 간호사의 사무실 및 주요 사무실에서 정화기를 배치하는 지구를 지도했습니다.",
+      "ms": "Hasil tersebut membuat distrik tersebut menempatkan para pemurni di setiap prasekolah, ruang kelas pendidikan khusus, kantor perawat dan kantor utama.",
+      "vi": "Kết quả đã khiến quận này phân loại mọi trường mầm non, lớp giáo dục đặc biệt, văn phòng y tá và văn phòng chính.",
+      "fr": "Les résultats ont conduit le district à placer des purificateurs dans toutes les écoles maternelles, les classes d'enseignement spécial, le bureau des infirmières et le bureau principal.",
+      "es": "Los resultados llevaron al distrito a colocar purificadores en cada escuela preescolar, aula de educación especial, oficina de enfermeras y oficina principal.",
+      "de": "Die Ergebnisse führten dazu, dass der Distrikt Reiniger in jeder Vorschule, in jedem Sonderschulklassenzimmer, im Büro der Krankenschwester und im Hauptbüro platzierte.",
+      "zh-Hant": "其結果導致該區在每個學前班、特殊教育班、護士辦公室和主要辦公室設定清潔工。"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 594 分 · 284 条评论",
+      "zh-Hant": "Hacker News 594 分 · 284 則留言",
+      "en": "594 points · 284 comments on Hacker News",
+      "ja": "Hacker News 594 ポイント · コメント 284 件",
+      "ko": "Hacker News 594점 · 댓글 284개",
+      "ms": "594 mata · 284 komen di Hacker News",
+      "vi": "594 điểm · 284 bình luận trên Hacker News",
+      "fr": "594 points · 284 commentaires sur Hacker News",
+      "es": "594 puntos · 284 comentarios en Hacker News",
+      "de": "594 Punkte · 284 Kommentare auf Hacker News"
+     },
+     "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+     "src": "oaklandside.org",
+     "date": "2026-12-09",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50807583",
+     "title": {
+      "zh-Hans": "Nvidia法律负责人本人因走私行为远离客户审查",
+      "zh-Hant": "Nvidia法律負責人本人因走私行為遠離客戶審查",
+      "en": "Nvidia legal chief distances himself from customer vetting over smuggling",
+      "ja": "Nvidiaの法的なチーフは、顧客からのスムグリングを乗り越える",
+      "ko": "Nvidia 법적인 최고 거리는 고객으로부터 smuggling을 vetting",
+      "ms": "Capres hukum Nividia menjauhkan dirinya dari pelanggan memeriksa penyelundupan",
+      "vi": "Nvidia, trưởng bộ phận pháp lý, cách khách hàng kiểm tra việc buôn lậu.",
+      "fr": "Nvidia le chef légal s'éloigne lui-même de la vérification du client sur la contrebande",
+      "es": "El jefe legal de Nvidia se distancia de la investigación del cliente sobre el contrabando",
+      "de": "Nvidia Legal Chief distanziert sich vom Kunden, der den Schmuggel überprüft"
+     },
+     "summary": {
+      "zh-Hans": "Hacker News 上的链接，原文来自 ft.com。",
+      "zh-Hant": "Hacker News 上的連結，原文來自 ft.com。",
+      "en": "Shared on Hacker News; original at ft.com.",
+      "ja": "Hacker News で共有されたリンク。元記事は ft.com にあります。",
+      "ko": "Hacker News에서 공유된 링크입니다. 원문은 ft.com에 있습니다.",
+      "ms": "Dikongsi di Hacker News; artikel asal di ft.com.",
+      "vi": "Được chia sẻ trên Hacker News; bài gốc tại ft.com.",
+      "fr": "Partagé sur Hacker News ; original sur ft.com.",
+      "es": "Compartido en Hacker News; original en ft.com.",
+      "de": "Geteilt auf Hacker News; Original auf ft.com."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 96 分 · 104 条评论",
+      "zh-Hant": "Hacker News 96 分 · 104 則留言",
+      "en": "96 points · 104 comments on Hacker News",
+      "ja": "Hacker News 96 ポイント · コメント 104 件",
+      "ko": "Hacker News 96점 · 댓글 104개",
+      "ms": "96 mata · 104 komen di Hacker News",
+      "vi": "96 điểm · 104 bình luận trên Hacker News",
+      "fr": "96 points · 104 commentaires sur Hacker News",
+      "es": "96 puntos · 104 comentarios en Hacker News",
+      "de": "96 Punkte · 104 Kommentare auf Hacker News"
+     },
+     "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af",
+     "src": "ft.com",
+     "date": "2026-12-08",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50818230",
+     "title": {
+      "zh-Hans": "建立网络交换机ASIC芯片",
+      "zh-Hant": "建立網路交換機ASIC晶片",
+      "en": "Building a networking switch ASIC chip",
+      "ja": "ネットワークスイッチASICチップの構築",
+      "ko": "네트워킹 스위치 ASIC 칩 건물",
+      "ms": "Bangunan jaringan switch switch ASIC chip",
+      "vi": "Xây dựng một công tắc mạng ASAC chip",
+      "fr": "Construire un commutateur de réseau puce ASIC",
+      "es": "Creación de un interruptor de red ASIC chip",
+      "de": "Aufbau eines Netzwerks Switch ASIC Chip"
+     },
+     "summary": {
+      "en": "I am currently on a quest to build some open source networking equipment with the final boss being a full router.",
+      "zh-Hans": "我目前正在寻找一些开源网络设备 最终的老板是一个完整的路由器。",
+      "ja": "私は現在、完全なルータである最終的な上司といくつかのオープンソースのネットワーク機器を構築するための探求に取り組んでいます。",
+      "ko": "나는 현재 퀘스트에서 마지막 보스가 전체 라우터 인 일부 오픈 소스 네트워킹 장비를 구축합니다.",
+      "ms": "Aku sedang dalam perjalanan untuk membangun beberapa peralatan jaringan sumber terbuka dengan bos terakhir menjadi router penuh.",
+      "vi": "Tôi hiện đang trong nhiệm vụ xây dựng một số thiết bị mạng lưới mã nguồn mở với người sếp cuối cùng là một người đi bộ đầy đủ.",
+      "fr": "Je suis actuellement sur une quête pour construire un équipement de réseautage open source avec le patron final étant un routeur complet.",
+      "es": "Estoy actualmente en una búsqueda para construir un equipo de redes de código abierto con el jefe final siendo un router completo.",
+      "de": "Ich bin derzeit auf der suche nach open-source-netzwerkgeräten, wobei der endgültige chef ein voller router ist.",
+      "zh-Hant": "我目前正在尋找一些開源網路裝置 最終的老闆是一個完整的路由器。"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 243 分 · 31 条评论",
+      "zh-Hant": "Hacker News 243 分 · 31 則留言",
+      "en": "243 points · 31 comments on Hacker News",
+      "ja": "Hacker News 243 ポイント · コメント 31 件",
+      "ko": "Hacker News 243점 · 댓글 31개",
+      "ms": "243 mata · 31 komen di Hacker News",
+      "vi": "243 điểm · 31 bình luận trên Hacker News",
+      "fr": "243 points · 31 commentaires sur Hacker News",
+      "es": "243 puntos · 31 comentarios en Hacker News",
+      "de": "243 Punkte · 31 Kommentare auf Hacker News"
+     },
+     "url": "https://essenceia.github.io/projects/expresso/",
+     "src": "essenceia.github.io",
+     "date": "2026-12-09",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50829555",
+     "title": {
+      "zh-Hans": "靠近奥特 你的手机在笔记本电脑旁边是第二个因素",
+      "zh-Hant": "靠近奧特 你的手機在膝上型電腦旁邊是第二個因素",
+      "en": "NearAuth – Your phone being next to your laptop is the second factor",
+      "ja": "ニアAuth – ノートパソコンの横にある携帯電話は2番目の要因です",
+      "ko": "주변 – 노트북 옆에있는 휴대 전화는 두 번째 요소입니다.",
+      "ms": "Au NearAuth – Ponselmu sebelah laptopmu adalah faktor kedua",
+      "vi": "Gần Aith – Điện thoại bên cạnh laptop của bạn là yếu tố thứ hai",
+      "fr": "Près d'Auth – Votre téléphone étant à côté de votre ordinateur portable est le deuxième facteur",
+      "es": "Cerca de Auth – Tu teléfono está al lado de tu portátil es el segundo factor",
+      "de": "NearAuth – Ihr Telefon neben Ihrem Laptop ist der zweite Faktor"
+     },
+     "summary": {
+      "en": "Sign-in checks once. NearAuth.ai keeps checking all day that each employee's own phone is next to their own computer, with nothing to type or approve.",
+      "zh-Hans": "签过一次 NearAuth.ai整天检查每个员工自己的手机是否在自己的电脑旁边,没有东西可以打字或批准.",
+      "ja": "サインインチェックを一度チェックします。 NearAuth.ai は、各従業員の電話が自分のコンピューターの横にあることを確認し続けます。",
+      "ko": "한 번 로그인 체크. NearAuth.ai는 각 직원의 자신의 전화가 자신의 컴퓨터 옆에있는 모든 일을 확인하고, 유형 또는 찬성하는 것은 아무것도.",
+      "ms": "Daftar masuk cek sekali. NearAuth.ai terus memeriksa sepanjang hari bahwa ponsel masing-masing karyawan berada di sebelah komputer mereka sendiri, dengan tidak ada untuk mengetik atau menyetujui.",
+      "vi": "Ký tên một lần. Gần Ahuth.ai cứ kiểm tra cả ngày rằng điện thoại của mỗi nhân viên nằm kế bên máy tính của họ, không có gì để đánh máy hay phê duyệt.",
+      "fr": "Sign-in vérifie une fois. NearAuth.ai continue de vérifier toute la journée que le téléphone de chaque employé est à côté de son propre ordinateur, sans rien à taper ou à approuver.",
+      "es": "Inscríbase una vez. NearAuth.ai sigue comprobando todo el día que el propio teléfono de cada empleado está al lado de su propio ordenador, sin nada para escribir o aprobar.",
+      "de": "Einmalige Anmeldekontrollen. NearAuth.ai überprüft den ganzen Tag, dass sich das eigene Telefon jedes Mitarbeiters neben seinem eigenen Computer befindet, ohne etwas zu tippen oder zu genehmigen.",
+      "zh-Hant": "簽過一次 NearAuth.ai整天檢查每個員工自己的手機是否在自己的電腦旁邊,沒有東西可以打字或批准."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 36 分 · 44 条评论",
+      "zh-Hant": "Hacker News 36 分 · 44 則留言",
+      "en": "36 points · 44 comments on Hacker News",
+      "ja": "Hacker News 36 ポイント · コメント 44 件",
+      "ko": "Hacker News 36점 · 댓글 44개",
+      "ms": "36 mata · 44 komen di Hacker News",
+      "vi": "36 điểm · 44 bình luận trên Hacker News",
+      "fr": "36 points · 44 commentaires sur Hacker News",
+      "es": "36 puntos · 44 comentarios en Hacker News",
+      "de": "36 Punkte · 44 Kommentare auf Hacker News"
+     },
+     "url": "https://nearauth.ai/continuous-authentication",
+     "src": "nearauth.ai",
+     "date": "2026-12-09",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50826306",
+     "title": {
+      "zh-Hans": "互联网需要新的锁。 别让国安局选他们",
+      "zh-Hant": "網際網路需要新的鎖。 別讓國安局選他們",
+      "en": "The internet needs new locks. Don't let NSA pick them",
+      "ja": "インターネットは新しいロックを必要とします。 NSA をピックアップさせないでください",
+      "ko": "인터넷은 새로운 자물쇠를 필요로 합니다. NSA가 그들을 선택하지 마십시오",
+      "ms": "Internet butuh kunci baru. Jangan biarkan NSA memilih mereka",
+      "vi": "Internet cần những ổ khóa mới. Đừng để NSA chọn họ.",
+      "fr": "Internet a besoin de nouvelles serrures. Ne laissez pas la NSA les choisir",
+      "es": "Internet necesita nuevos bloqueos. No dejes que la NSA los escoja.",
+      "de": "Das Internet braucht neue Schlösser. Lassen Sie die NSA sie nicht auswählen"
+     },
+     "summary": {
+      "en": "AI is exposing cracks in the encryption that protects the internet. The replacements should be the strongest, openly vetted options available, not simply whatever NSA approves.",
+      "zh-Hans": "AI正在揭露保护互联网的加密漏洞. 替换者应该是最强的、经过公开审查的备选方案,而不仅仅是消极安全保证批准的任何方案。",
+      "ja": "AIはインターネットを保護する暗号化で亀裂を公開しています。 交換は、NSAが承認するのではなく、最も強く、オープンに利用可能なオプションでなければなりません。",
+      "ko": "AI는 인터넷을 보호하는 암호화에서 균열을 폭발합니다. 교체는 가장 강하고 개방적으로 NSA가 승인되지 않은 옵션이어야합니다.",
+      "ms": "AI adalah mengungkap retak dalam enkripsi yang melindungi internet. Para pengganti harus yang terkuat, terbuka diverifikasi pilihan tersedia, tidak hanya apapun NSA menyetujui.",
+      "vi": "AI đang phơi bày các vết nứt trong mã hóa bảo vệ internet. Những người thay thế nên là những lựa chọn mạnh mẽ nhất, công khai kiểm tra các lựa chọn có sẵn, không đơn giản là bất cứ điều gì NSA chấp nhận.",
+      "fr": "L'IA expose des fissures dans le chiffrement qui protège Internet. Les remplacements devraient être les options les plus solides et les plus ouvertement vérifiées disponibles, et non pas simplement ce que la NSA approuve.",
+      "es": "AI está exponiendo grietas en el cifrado que protege el Internet. Los reemplazos deben ser las opciones más fuertes y abiertamente analizadas disponibles, no simplemente lo que la NSA apruebe.",
+      "de": "KI zeigt Risse in der Verschlüsselung, die das Internet schützt. Die ersatzteile sollten die stärksten, offen geprüften optionen sein, nicht nur was die nsa genehmigt.",
+      "zh-Hant": "AI正在揭露保護網際網路的加密漏洞. 替換者應該是最強的、經過公開審查的備選方案,而不僅僅是消極安全保證批准的任何方案。"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 1072 分 · 420 条评论",
+      "zh-Hant": "Hacker News 1072 分 · 420 則留言",
+      "en": "1072 points · 420 comments on Hacker News",
+      "ja": "Hacker News 1072 ポイント · コメント 420 件",
+      "ko": "Hacker News 1072점 · 댓글 420개",
+      "ms": "1072 mata · 420 komen di Hacker News",
+      "vi": "1072 điểm · 420 bình luận trên Hacker News",
+      "fr": "1072 points · 420 commentaires sur Hacker News",
+      "es": "1072 puntos · 420 comentarios en Hacker News",
+      "de": "1072 Punkte · 420 Kommentare auf Hacker News"
+     },
+     "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+     "src": "soghoian.net",
+     "date": "2026-12-09",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50826766",
+     "title": {
+      "zh-Hans": "Dario Amodei 批准从 LibGen 下载5M本书,",
+      "zh-Hant": "Dario Amodei 批准從 LibGen 下載5M本書,",
+      "en": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "ja": "Dario AmodeiはLibGenからトレント5Mの本を承認しました。",
+      "ko": "Dario Amodei는 LibGen의 5M 서적을 승인, 소송 서류는 말한다",
+      "ms": "Dari buku 5M dari LibGen, gugatan tertulis",
+      "vi": "Dario Amodei đã phê chuẩn chảy 5M cuốn sách từ Libgen, hồ sơ kiện cáo nói",
+      "fr": "Dario Amodei approuvé torrent 5M livres de LibGen, les dossiers de poursuite disent",
+      "es": "Dario Amodei aprobó torrenting 5M libros de LibGen, los expedientes de demandas dicen",
+      "de": "Dario Amodei genehmigt Torrenting 5M Bücher von LibGen, Klage eingereichten sagen"
+     },
+     "summary": {
+      "en": "Music publishers Universal, Concord, and ABKCO updated their lawsuit against Anthropic, citing Amodei's written admissions and those of co-founder Benjamin Mann about approving the torrenting plan.",
+      "zh-Hans": "音乐出版社Universal,Concord,和ABKCO更新了对Anthropic的诉讼,引用了阿莫代的书面招生和共同创始人Benjamin Mann关于批准种子计划的诉讼.",
+      "ja": "ミュージックパブリッシャーズユニバーサル、コンコード、およびABKCOは、Amodeiの書面による入学と共同設立者であるベンジャミン・マン(Benjamin Mann)が、トレント計画を承認したという訴訟を提起しました。",
+      "ko": "Music publishers Universal, Concord 및 ABKCO는 Anthropic에 대한 소송을 업데이트했으며 Amodei의 서면 입학 및 공동 창업자 Benjamin Mann의 토렌트 계획을 승인했습니다.",
+      "ms": "Penerbit musik, Universal, Concord, dan ABKCO memperbarui gugatan mereka terhadap Anthropic, mengutip surat pengakuan Amodei dan para pendiri Benjamin Mann tentang menyetujui rencana torrenting.",
+      "vi": "Nhà xuất bản nhạc Universal, Concord, và ABKCO đã cập nhật các vụ kiện chống lại Antropic, trích dẫn những lời thú nhận của Amodei và những người đồng sáng lập Benjamin Mann về việc chấp thuận kế hoạch đổ máu.",
+      "fr": "Les éditeurs de musique Universal, Concord et ABKCO ont mis à jour leur plainte contre Anthropic, citant les admissions écrites d'Amodei et celles du co-fondateur Benjamin Mann sur l'approbation du plan de torrent.",
+      "es": "Los editores de música Universal, Concord y ABKCO actualizaron su demanda contra Anthropic, citando las admisiones escritas de Amodei y las del cofundador Benjamin Mann sobre la aprobación del plan de torrenting.",
+      "de": "Die Musikverlage Universal, Concord und ABKCO aktualisierten ihre Klage gegen Anthropic und zitierten Amodeis schriftliche Eingeständnisse und die des Mitbegründers Benjamin Mann über die Genehmigung des Torrenting-Plans.",
+      "zh-Hant": "音樂出版社Universal,Concord,和ABKCO更新了對Anthropic的訴訟,引用了阿莫代的書面招生和共同創始人Benjamin Mann關於批准種子計劃的訴訟."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 962 分 · 527 条评论",
+      "zh-Hant": "Hacker News 962 分 · 527 則留言",
+      "en": "962 points · 527 comments on Hacker News",
+      "ja": "Hacker News 962 ポイント · コメント 527 件",
+      "ko": "Hacker News 962점 · 댓글 527개",
+      "ms": "962 mata · 527 komen di Hacker News",
+      "vi": "962 điểm · 527 bình luận trên Hacker News",
+      "fr": "962 points · 527 commentaires sur Hacker News",
+      "es": "962 puntos · 527 comentarios en Hacker News",
+      "de": "962 Punkte · 527 Kommentare auf Hacker News"
+     },
+     "url": "https://twitter.com/i/trending/2130681329087906197",
+     "src": "twitter.com",
+     "date": "2026-12-09",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50826155",
+     "title": {
+      "zh-Hans": "问HN:是否有任何开源的Hacker News替代方案?",
+      "zh-Hant": "問HN:是否有任何開源的Hacker News替代方案?",
+      "en": "Ask HN: Is there is any open source Hacker News alternative?",
+      "ja": "HNを尋ねる: オープンソースハッカーニュースの代替はありますか?",
+      "ko": "질문 HN: 오픈 소스 해커 뉴스 대안이 있습니까?",
+      "ms": "Apa ada alternatif sumber terbuka Hacker News?",
+      "vi": "Có phương pháp nào khác để thay thế tin tặc không?",
+      "fr": "Demandez à HN: Y a-t-il une alternative de Hacker News open source?",
+      "es": "Pregunta HN: ¿Hay alguna alternativa de código abierto Hacker News?",
+      "de": "Fragen Sie HN: Gibt es eine Open Source Hacker News Alternative?"
+     },
+     "summary": {
+      "en": "I like Hacker News, but I hate the fact that it's not opensource and I started hating using any single propriety service. Is there is any opensource alternative?",
+      "zh-Hans": "我喜欢《黑客新闻》 但我讨厌它不是开源的 我开始讨厌使用任何单一的专有服务 是否有任何开源替代方案?",
+      "ja": "私はハッカーニュースが好きですが、私はオープンソースではないという事実を嫌い、私は任意の単一のプロパティサービスを使用してハッキングを開始しました。 オープンソースの代替手段はありますか?",
+      "ko": "나는 해커 뉴스를 좋아하지만, 나는 그것이 오픈 소스가 아니라 나는 단일 propriety 서비스를 사용하여 모자를 씌우기 시작했습니다. 어떤 오픈 소스 대안이 있습니까?",
+      "ms": "Aku suka Hacker News, tapi aku benci fakta bahwa itu bukan opensource dan aku mulai membenci menggunakan layanan pemilik tunggal. Apakah ada alternatif opensource?",
+      "vi": "Tôi thích tin tặc, nhưng tôi ghét sự thật là nó không phải là mã nguồn mở và tôi bắt đầu ghét việc sử dụng bất kỳ dịch vụ phù hợp nào. Có nguồn mở nào khác không?",
+      "fr": "J'aime Hacker News, mais je déteste le fait que ce n'est pas opensource et j'ai commencé à détester en utilisant un seul service de propriété. Existe-t-il une solution de rechange ouverte?",
+      "es": "Me gusta Hacker News, pero odio el hecho de que no es opensource y comencé a odiar usando cualquier servicio de propiedad. ¿Hay alguna alternativa de código abierto?",
+      "de": "Ich mag hacker news, aber ich hasse die tatsache, dass es nicht opensource ist und ich begann zu hassen, indem ich einen einzigen propriety-dienst benutzte. Gibt es eine Open Source Alternative?",
+      "zh-Hant": "我喜歡《駭客新聞》 但我討厭它不是開源的 我開始討厭使用任何單一的專有服務 是否有任何開源替代方案?"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 33 分 · 49 条评论",
+      "zh-Hant": "Hacker News 33 分 · 49 則留言",
+      "en": "33 points · 49 comments on Hacker News",
+      "ja": "Hacker News 33 ポイント · コメント 49 件",
+      "ko": "Hacker News 33점 · 댓글 49개",
+      "ms": "33 mata · 49 komen di Hacker News",
+      "vi": "33 điểm · 49 bình luận trên Hacker News",
+      "fr": "33 points · 49 commentaires sur Hacker News",
+      "es": "33 puntos · 49 comentarios en Hacker News",
+      "de": "33 Punkte · 49 Kommentare auf Hacker News"
+     },
+     "url": "https://news.ycombinator.com/item?id=50826155",
+     "src": "news.ycombinator.com",
+     "date": "2026-12-09",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    }
+   ],
+   "follow": [
+    {
+     "id": "gh-1489890511",
+     "title": {
+      "zh-Hans": "tiann/iDroid",
+      "zh-Hant": "tiann/iDroid",
+      "en": "tiann/iDroid",
+      "ja": "tiann/iDroid",
+      "ko": "tiann/iDroid",
+      "ms": "tiann/iDroid",
+      "vi": "tiann/iDroid",
+      "fr": "tiann/iDroid",
+      "es": "tiann/iDroid",
+      "de": "tiann/iDroid"
+     },
+     "summary": {
+      "en": "Open an app. You're in iOS.",
+      "zh-Hans": "打开一个应用程序。 你进入了iOS.",
+      "ja": "アプリを開きます。 あなたはiOSでいます。",
+      "ko": "앱을 엽니다. iOS에 있습니다.",
+      "ms": "Buka aplikasi. Kau di iOS.",
+      "vi": "Mở một ứng dụng. Anh đang ở iOS.",
+      "fr": "Ouvrez une application. Vous êtes dans iOS.",
+      "es": "Abre una aplicación. Estás en iOS.",
+      "de": "Öffnen Sie eine App. Du bist in iOS.",
+      "zh-Hant": "開啟一個應用程式。 你進入了iOS."
+     },
+     "fact": {
+      "zh-Hans": "GitHub 3,003 星",
+      "zh-Hant": "GitHub 3,003 星",
+      "en": "3,003 stars on GitHub",
+      "ja": "GitHub スター 3,003",
+      "ko": "GitHub 스타 3,003개",
+      "ms": "3,003 bintang di GitHub",
+      "vi": "3,003 sao trên GitHub",
+      "fr": "3,003 étoiles sur GitHub",
+      "es": "3,003 estrellas en GitHub",
+      "de": "3,003 Sterne auf GitHub"
+     },
+     "url": "https://github.com/tiann/iDroid",
+     "src": "github.com",
+     "date": "2026-12-09",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "gh-1490501084",
+     "title": {
+      "zh-Hans": "51bodila/quant-trading-math",
+      "zh-Hant": "51bodila/quant-trading-math",
+      "en": "51bodila/quant-trading-math",
+      "ja": "51bodila/quant-trading-math",
+      "ko": "51bodila/quant-trading-math",
+      "ms": "51bodila/quant-trading-math",
+      "vi": "51bodila/quant-trading-math",
+      "fr": "51bodila/quant-trading-math",
+      "es": "51bodila/quant-trading-math",
+      "de": "51bodila/quant-trading-math"
+     },
+     "summary": {
+      "en": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "zh-Hans": "量子交易bots背后的数学:10级,50公式,148测试的Python函数用于任何交易系统. 包括访谈问题。",
+      "ja": "量子取引ボットの背後にある数学: 10 レベル, 50 式, 148 任意の取引システムのためのテストされた Python 関数. インタビューの質問は含まれています。",
+      "ko": "봇 뒤에 수학 : 10 레벨, 50 공식, 148 테스트 파이썬 기능 어떤 거래 시스템. 인터뷰 질문 포함.",
+      "ms": "Matematika di belakang robot perdagangan quant: 10 tingkat, 50 rumus, 148 menguji fungsi Python untuk sistem perdagangan apapun. Pertanyaan wawancara yang disertakan.",
+      "vi": "Toán học đằng sau robot giao dịch định lượng: 10 cấp độ, 50 công thức, 148 chức năng Python kiểm tra cho bất kỳ hệ thống giao dịch nào. Bao gồm những câu hỏi phỏng vấn.",
+      "fr": "Les mathématiques derrière les bots de trading quant : 10 niveaux, 50 formules, 148 fonctions de Python testées pour tout système de trading. Les questions d'entrevue ont été incluses.",
+      "es": "Las matemáticas detrás de cuantitativas de comercio bots: 10 niveles, 50 fórmulas, 148 probadas funciones de Python para cualquier sistema de comercio. Cuestiones de entrevista incluidas.",
+      "de": "Die Mathematik hinter Quant Trading Bots: 10 Levels, 50 Formeln, 148 getestete Python-Funktionen für jedes Handelssystem. Interviewfragen inklusive.",
+      "zh-Hant": "量子交易bots背後的數學:10級,50公式,148測試的Python函式用於任何交易系統. 包括訪談問題。"
+     },
+     "fact": {
+      "zh-Hans": "GitHub 1,507 星",
+      "zh-Hant": "GitHub 1,507 星",
+      "en": "1,507 stars on GitHub",
+      "ja": "GitHub スター 1,507",
+      "ko": "GitHub 스타 1,507개",
+      "ms": "1,507 bintang di GitHub",
+      "vi": "1,507 sao trên GitHub",
+      "fr": "1,507 étoiles sur GitHub",
+      "es": "1,507 estrellas en GitHub",
+      "de": "1,507 Sterne auf GitHub"
+     },
+     "url": "https://github.com/51bodila/quant-trading-math",
+     "src": "github.com",
+     "date": "2026-12-09",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "gh-1489850156",
+     "title": {
+      "zh-Hans": "Misakago/langcore-live2d-studio",
+      "zh-Hant": "Misakago/langcore-live2d-studio",
+      "en": "Misakago/langcore-live2d-studio",
+      "ja": "Misakago/langcore-live2d-studio",
+      "ko": "Misakago/langcore-live2d-studio",
+      "ms": "Misakago/langcore-live2d-studio",
+      "vi": "Misakago/langcore-live2d-studio",
+      "fr": "Misakago/langcore-live2d-studio",
+      "es": "Misakago/langcore-live2d-studio",
+      "de": "Misakago/langcore-live2d-studio"
+     },
+     "summary": {
+      "en": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "zh-Hans": "Zero-SDK WebGL2 Live2D Studio for LangCore (47 part Nano Banana 3 钻机,物理3,本地ARKit 52 隐私面孔跟踪, 5 语言桌面 & 移动 UI + Agent Skill)",
+      "ja": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, ローカル ARKit 52 プライバシー 顔のトラッキング、5言語デスクトップ & モバイル UI + エージェント スキル)",
+      "ko": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, Local ARKit 52 개인 정보 보호 얼굴 추적, 5-language 데스크탑 및 모바일 UI + 에이전트 기술)",
+      "ms": "Studio Zero-SDK WebGL2 Live2D Studio untuk LangCore (47-bagian Nano Banana 3 rig, Fisika3, lokal ARKit 52 pelacakan wajah privasi, 5-bahasa desktop & mobile UI + Agent Skill)",
+      "vi": "Web Zero-SDK Live2D Studio cho LangCore (47-part Nano Banana 3 giàn khoan, Vật lý 3, theo dõi khuôn mặt riêng tư ARKit 52, 5 chiều và kỹ năng di động UI + đặc vụ)",
+      "fr": "Zero-SDK WebGL2 Live2D Studio pour LangCore (47 parties Nano Banana 3 rig, Physics3, local ARKit 52 suivi de la face de la vie privée, 5 langues de bureau et mobile UI + Agent Skill)",
+      "es": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Física3, local ARKit 52 Privacy face tracking, 5-language desktop &amp; mobile UI + Agent Skill)",
+      "de": "Zero-SDK WebGL2 Live2D Studio für LangCore (47-teiliges Nano Banana 3-Rig, Physics3, lokales ARKit 52 Privacy Face Tracking, 5-sprachige Desktop & mobile UI + Agent Skill)",
+      "zh-Hant": "Zero-SDK WebGL2 Live2D Studio for LangCore (47 part Nano Banana 3 鑽機,物理3,本地ARKit 52 隱私面孔跟蹤, 5 語言桌面 & 移動 UI + Agent Skill)"
+     },
+     "fact": {
+      "zh-Hans": "GitHub 965 星",
+      "zh-Hant": "GitHub 965 星",
+      "en": "965 stars on GitHub",
+      "ja": "GitHub スター 965",
+      "ko": "GitHub 스타 965개",
+      "ms": "965 bintang di GitHub",
+      "vi": "965 sao trên GitHub",
+      "fr": "965 étoiles sur GitHub",
+      "es": "965 estrellas en GitHub",
+      "de": "965 Sterne auf GitHub"
+     },
+     "url": "https://github.com/Misakago/langcore-live2d-studio",
+     "src": "github.com",
+     "date": "2026-12-09",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-09",
    "path": "digest/2026-12-09/",
