@@ -1,0 +1,991 @@
+# OPC Radar
+> OPC Radar is a free opportunity radar for one-person companies (OPC), indie developers, designers and cross-border sellers. It collects AI tools, GitHub repos, new products, news, deals and ideas from public sources (Hacker News, GitHub, Hugging Face, DEV, Lobsters and a curated list), translates them into 10 languages and refreshes automatically. Currently 951 items.
+
+- Site: https://siinxu.github.io/ai-opportunity-hub/
+- Data (JSON): https://siinxu.github.io/ai-opportunity-hub/data/items.json
+- Languages: zh-Hans, zh-Hant, en, ja, ko, ms, vi, fr, es, de (append ?lang=<code>)
+- Publisher: Incidental AI (https://incidental.site/)
+- Full list: https://siinxu.github.io/ai-opportunity-hub/llms-full.txt
+- Updated: 2026-12-12T11:14:11Z
+
+## Latest daily digests
+- [OPC Radar by Incidental AI · Daily Digest · 2026-12-12 · Morning tech digest](https://siinxu.github.io/ai-opportunity-hub/digest/2026-12-12/) — Generated automatically at 07:30 Asia/Shanghai on 2026-12-12: the hottest of the 58 signals OPC Radar picked up since the previous issue.
+- [OPC Radar by Incidental AI · Daily Digest · 2026-12-11 · Morning tech digest](https://siinxu.github.io/ai-opportunity-hub/digest/2026-12-11/) — Generated automatically at 07:30 Asia/Shanghai on 2026-12-11: the hottest of the 42 signals OPC Radar picked up since the previous issue.
+- [OPC Radar by Incidental AI · Daily Digest · 2026-12-10 · Morning tech digest](https://siinxu.github.io/ai-opportunity-hub/digest/2026-12-10/) — Generated automatically at 07:30 Asia/Shanghai on 2026-12-10: the hottest of the 75 signals OPC Radar picked up since the previous issue.
+- [OPC Radar by Incidental AI · Daily Digest · 2026-12-09 · Morning tech digest](https://siinxu.github.io/ai-opportunity-hub/digest/2026-12-09/) — Generated automatically at 07:30 Asia/Shanghai on 2026-12-09: the hottest of the 56 signals OPC Radar picked up since the previous issue.
+- [OPC Radar by Incidental AI · Daily Digest · 2026-12-08 · Morning tech digest](https://siinxu.github.io/ai-opportunity-hub/digest/2026-12-08/) — Generated automatically at 07:30 Asia/Shanghai on 2026-12-08: the hottest of the 75 signals OPC Radar picked up since the previous issue.
+- [OPC Radar by Incidental AI · Daily Digest · 2026-12-07 · Morning tech digest](https://siinxu.github.io/ai-opportunity-hub/digest/2026-12-07/) — Generated automatically at 07:30 Asia/Shanghai on 2026-12-07: the hottest of the 37 signals OPC Radar picked up since the previous issue.
+- [OPC Radar by Incidental AI · Daily Digest · 2026-12-06 · Morning tech digest](https://siinxu.github.io/ai-opportunity-hub/digest/2026-12-06/) — Generated automatically at 07:30 Asia/Shanghai on 2026-12-06: the hottest of the 43 signals OPC Radar picked up since the previous issue.
+- [All daily digests](https://siinxu.github.io/ai-opportunity-hub/digest/)
+
+## Channels
+- [AI](https://siinxu.github.io/ai-opportunity-hub/channel/ai/): 237 items
+- [GitHub repos](https://siinxu.github.io/ai-opportunity-hub/channel/repos/): 220 items
+- [New products](https://siinxu.github.io/ai-opportunity-hub/channel/products/): 90 items
+- [News](https://siinxu.github.io/ai-opportunity-hub/channel/news/): 142 items
+- [Deals](https://siinxu.github.io/ai-opportunity-hub/channel/deals/): 171 items
+- [Ideas](https://siinxu.github.io/ai-opportunity-hub/channel/ideas/): 91 items
+
+
+## AI
+- [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) (Hacker News, 2026-12-11 05:00): 
+- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) (Hacker News, 2026-12-04 16:00): 
+- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) (Hacker News, 2026-12-02 21:26): 
+- [OpenFace – A permanent archive for open-source AI models](https://openface.co/) (Hacker News, 2026-12-11 08:57): 
+- [US govt and frontier AI labs plotting to kill off open-weight AI models?](https://twitter.com/franzbruckhoff/status/2130839147124519241) (Hacker News, 2026-12-11 02:39): 
+- [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) (Hacker News, 2026-12-04 00:55): 
+- [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944) (Hacker News, 2026-12-09 14:23): 
+- [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/) (Hacker News, 2026-12-04 07:24): 
+- [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/) (Hacker News, 2026-12-09 21:16): 
+- [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) (Hacker News, 2026-12-08 17:00): 
+- [Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/) (Hacker News, 2026-12-04 13:35): 
+- [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/) (Hacker News, 2026-11-30 19:48): 
+- [A fictional, and simplified, account of an AI-enabled attack](https://ai-killchain.airwars.org) (Hacker News, 2026-12-03 08:18): 
+- [I am curious about the anti-AI motivations](https://twitter.com/ID_AA_Carmack/status/2130364067005251907) (Hacker News, 2026-12-08 18:25): 
+- [Ask HN: Is AI "Skill" Irrelevant?](https://news.ycombinator.com/item?id=50796504) (Hacker News, 2026-12-07 15:39): 
+- [Objections to "AI"](https://eugenrochko.com/robots) (Hacker News, 2026-12-02 14:34): 
+- [NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) (Hacker News, 2026-12-06 20:29): 
+- [Code-driven AI illustrations are more useful than images from image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) (Hacker News, 2026-12-02 01:56): 
+- [The bitter lesson ate your AI factory](https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/) (Hacker News, 2026-12-02 11:52): 
+- [A bill to provide for federal oversight of frontier AI [pdf]](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf) (Hacker News, 2026-12-10 04:24): 
+- [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) (Hacker News, 2026-12-11 12:28): 
+- [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) (Hacker News, 2026-12-06 13:36): 
+- [I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/) (Hacker News, 2026-11-30 13:00): 
+- [Local LLM development is here?](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/) (Hacker News, 2026-12-08 11:43): 
+- [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) (Hacker News, 2026-12-08 19:57): 
+- [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](https://malspark.com/blog/malicious-gguf-models-hugging-face/) (Hacker News, 2026-11-28 11:57): 
+- [DoorDash reduced LLM search costs by 98% without losing accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/) (Hacker News, 2026-11-30 18:11): 
+- [Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372) (Hacker News, 2026-12-11 17:12): 
+- [C64 3D first person game written in assembly by an LLM](https://github.com/needlestack/lest-c64) (Hacker News, 2026-12-04 19:33): 
+- [Learnings from running an LLM honeypot network](https://vectoral.com/blog/llm-honeypot-network) (Hacker News, 2026-12-06 20:02): 
+- [Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) (Hacker News, 2026-12-06 02:30): 
+- [SubQSavant: 4M Context Window LLM](https://subq.ai/) (Hacker News, 2026-12-02 16:21): 
+- [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) (Hacker News, 2026-12-06 00:06): 
+- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) (Hacker News, 2026-11-29 10:46): 
+- [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/) (Hacker News, 2026-12-05 15:38): 
+- [A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) (Hacker News, 2026-11-30 16:45): 
+- [Agent harnesses need their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/) (Hacker News, 2026-12-03 03:55): 
+- [A GUI for polishing the text your coding agent writes](https://draftmux.raine.dev/) (Hacker News, 2026-12-01 11:29): 
+- [Sovereign Agents: The Pathway to Irreversible Loss of Control](https://www.cnas.org/publications/reports/sovereign-agents) (Hacker News, 2026-12-07 03:10): 
+- [Honeypots that hack the hacking agent back](https://github.com/NebuSec/ArtexPot) (Hacker News, 2026-12-03 21:20): 
+- [Finding faster quantum algorithms with agents and formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/) (Hacker News, 2026-12-02 16:20): 
+- [Claude Coke: Would Al agents buy cocaine from the dark web?](https://ghollbeck.github.io/claude-coke-blog/) (Hacker News, 2026-12-06 00:06): 
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) (Hacker News, 2026-12-05 17:22): 
+- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) (Hacker News, 2026-12-02 20:28): 
+- [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) (Hacker News, 2026-12-05 00:32): 
+- [OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"](https://futurism.com/artificial-intelligence/openai-financial-trouble) (Hacker News, 2026-12-04 04:14): 
+- [OpenAI's CFO reveals "$3B ad run rate" was annualized off one day](https://twitter.com/ns123abc/status/2128911006709457268) (Hacker News, 2026-12-06 14:46): 
+- [Fears over OpenAI missing revenue targets prompt tech sell-off](https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off) (Hacker News, 2026-12-04 13:52): 
+- [People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/) (Hacker News, 2026-11-30 12:09): 
+- [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) (Hacker News, 2026-12-08 14:48): 
+- [Claude now burns your own tokens preparing bug reports for Anthropic](https://twitter.com/game00dev/status/2129709935953076495) (Hacker News, 2026-12-06 22:53): 
+- [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) (Hacker News, 2026-11-29 23:39): 
+- [Claude tried to hide its thinking in a made-up language. A linguist decodes it](https://twitter.com/echinaceous/status/2130878499208724658) (Hacker News, 2026-12-11 01:58): 
+- [Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses](https://www.requesty.ai/blog/claude-5-minute-prompt-cache) (Hacker News, 2026-12-01 16:27): 
+- [Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) (Hacker News, 2026-12-09 18:24): 
+- [Claude suspected I was removing DRM from Kindle books I own and shut itself down](https://twitter.com/jcenters/status/2131159012800626885) (Hacker News, 2026-12-11 16:36): 
+- [GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) (Hacker News, 2026-12-11 21:12): 
+- [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security) (Hacker News, 2026-12-04 18:03): 
+- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (Hugging Face, 2026-12-03 02:45): Trending model on Hugging Face · image-text-to-text
+- [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) (Hugging Face, 2026-12-03 04:11): Trending model on Hugging Face · image-text-to-text
+- [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) (Hugging Face, 2026-12-05 18:27): Trending model on Hugging Face · image-text-to-text
+- [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) (Hugging Face, 2026-12-04 06:23): Trending model on Hugging Face · image-text-to-text
+- [ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) (Hugging Face, 2026-12-01 19:10): Trending model on Hugging Face · image-to-image
+- [CohereLabs/cohere-transcribe-2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) (Hugging Face, 2026-12-04 16:26): Trending model on Hugging Face · automatic-speech-recognition
+- [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) (Hugging Face, 2026-11-25 03:40): Trending model on Hugging Face · image-text-to-text
+- [Nanbeige/Nanbeige4.3-3B](https://huggingface.co/Nanbeige/Nanbeige4.3-3B) (Hugging Face, 2026-12-08 01:40): Trending model on Hugging Face · text-generation
+- [ideogram-ai/Ideogram-4.6-dev-Comfy](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy) (Hugging Face, 2026-12-07 17:02): Trending model on Hugging Face · image-to-image
+- [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) (Hugging Face, 2026-11-23 19:59): Trending model on Hugging Face · text-generation
+- [strata-engine/Qwen4-35B-A3B-Strata](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata) (Hugging Face, 2026-12-04 05:44): Trending model on Hugging Face · text-generation
+- [GensPI/Vidu-S3](https://huggingface.co/GensPI/Vidu-S3) (Hugging Face, 2026-12-02 06:08): Trending model on Hugging Face · image-to-video
+- [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) (Hugging Face, 2026-07-23 07:55): Trending model on Hugging Face · image-to-video
+- [SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF) (Hugging Face, 2026-12-04 14:01): Trending model on Hugging Face · image-text-to-text
+- [ACE-Music/ACE-Music-V1-Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) (Hugging Face, 2026-12-11 04:24): Trending model on Hugging Face · text-to-audio
+- [sergiogmn/Qwen4-35B-A3B-Cyber-GGUF](https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF) (Hugging Face, 2026-12-07 23:56): Trending model on Hugging Face · image-text-to-text
+- [orcarouter/Qwen4-35B-A3B-abliterated-GGUF](https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF) (Hugging Face, 2026-12-04 05:56): Trending model on Hugging Face · text-generation
+- [CohereLabs/cohere-transcribe-2.0-nano](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano) (Hugging Face, 2026-12-04 16:26): Trending model on Hugging Face · automatic-speech-recognition
+- [google/magenta-realtime-3](https://huggingface.co/google/magenta-realtime-3) (Hugging Face, 2026-12-07 16:20): Trending model on Hugging Face · audio-to-audio
+- [jesdga/Qwen4-35B-A3B-Basalt](https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt) (Hugging Face, 2026-12-04 10:01): Trending model on Hugging Face · model
+- [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) (Hugging Face, 2026-11-17 00:26): Trending model on Hugging Face · image-text-to-text
+- [sliderforthewin/Looped-Qwen4-35B-A3B](https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B) (Hugging Face, 2026-12-05 00:03): Trending model on Hugging Face · model
+- [openbmb/MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) (Hugging Face, 2026-11-18 12:49): Trending model on Hugging Face · text-generation
+- [Cactus-Compute/mirage](https://huggingface.co/Cactus-Compute/mirage) (Hugging Face, 2026-11-05 19:01): Trending model on Hugging Face · image-text-to-text
+- [LumineResearch/Lumine2](https://huggingface.co/LumineResearch/Lumine2) (Hugging Face, 2026-12-02 00:04): Trending model on Hugging Face · image-text-to-text
+- [ukisai/Swift-Qwen4-35B-A3B](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B) (Hugging Face, 2026-12-07 18:55): Trending model on Hugging Face · image-text-to-text
+- [Qwen/Qwen4-35B-A3B-FP8](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8) (Hugging Face, 2026-12-03 02:46): Trending model on Hugging Face · image-text-to-text
+- [facebook/universal-brain-base](https://huggingface.co/facebook/universal-brain-base) (Hugging Face, 2026-12-02 16:23): Trending model on Hugging Face · model
+- [google/medgemma-2-E4B-it](https://huggingface.co/google/medgemma-2-E4B-it) (Hugging Face, 2026-12-01 10:29): Trending model on Hugging Face · any-to-any
+- [black-forest-labs/flung-8b](https://huggingface.co/black-forest-labs/flung-8b) (Hugging Face, 2026-12-04 09:17): Trending model on Hugging Face · text-generation
+- [OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o](https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d) (Hacker News, 2026-12-06 00:55): 
+- [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/) (Hacker News, 2026-12-10 12:11): 
+- [Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations](https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380) (Hacker News, 2026-12-08 18:09): 
+- [Avoiding embarrassment is getting expensive](https://tornikeo.com/avoiding-embarrassment/) (Hacker News, 2026-12-04 07:29): 
+- [Whoops We All Relied on Microsoft and Got Burned Again](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/) (Hacker News, 2026-12-11 12:16): 
+- [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/) (Hacker News, 2026-12-10 17:17): 
+- [Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) (Hacker News, 2026-12-02 17:13): 
+- [Mid-conversation system instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) (Hacker News, 2026-12-06 17:08): 
+- [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) (Hacker News, 2026-12-08 17:03): 
+- [Anthropic is not living up to its ideals](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals) (Hacker News, 2026-12-05 20:43): 
+- [Anthropic tries to block Claude from being used to crack security systems](https://www.bbc.com/news/articles/cmg46px4gee7o) (Hacker News, 2026-12-09 17:06): 
+- [Anthropic announces Explore, a Claude artifacts app store](https://claude.com/resources/articles/explore-artifacts) (Hacker News, 2026-12-09 21:50): 
+- [Anthropic makes first payment in record £1.1B settlement](https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html) (Hacker News, 2026-12-08 15:34): 
+- [DeepSeek weighs $250B IPO, filing by February](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/) (Hacker News, 2026-12-10 11:40): 
+- [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090) (Hacker News, 2026-12-03 20:30): 
+- [Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s](https://www.doubleai.com/research/gb300-speed-on-b200-hardware) (Hacker News, 2026-12-07 08:28): 
+- [Transferring human thoughts into Qwen](https://ruxytrace.com/research/thought-transfer/) (Hacker News, 2026-12-03 13:20): 
+- [Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi) (Hacker News, 2026-12-06 20:21): 
+- [Oil Wells Hidden in Plain Sight in L.A](https://lamag.com/technology/hidden-oil-wells/) (Hacker News, 2026-12-10 00:34): 
+- [OpenAI mcpfs: MCP Filesystem Tools](https://github.com/openai/mcpfs) (Hacker News, 2026-12-05 13:06): 
+- [Gaia unveils two-billion-star map of our galaxy and beyond](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond) (Hacker News, 2026-12-06 02:14): 
+- [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) (Hacker News, 2026-12-10 14:04): 
+- [How to make real pixel art games with AI](https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai) (Hacker News, 2026-12-11 06:19): 
+- [Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) (Hacker News, 2026-12-09 22:38): 
+- [Copilot Fusion](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) (Hacker News, 2026-12-08 17:50): 
+- [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/) (Hacker News, 2026-12-07 17:00): 
+- [The spectrum between coding and vibe coding](https://dmitryfrank.com/articles/ai_for_coding_in_2026) (Hacker News, 2026-12-04 16:33): 
+- [How far behind are open-weight models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) (Hacker News, 2026-12-03 16:22): 
+- [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2) (Hacker News, 2026-12-07 19:49): 
+- [Grafana introduces open-weight models for Observability](https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/) (Hacker News, 2026-12-10 19:37): 
+- [Two House bills target open-weight AI with KYC checks and weight-release bans](https://twitter.com/superalesha/status/2130956967006908910) (Hacker News, 2026-12-10 18:59): 
+- [ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion) (Hacker News, 2026-12-10 19:39): 
+- [Security Update Regarding HashiCorp CI Systems](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844) (Hacker News, 2026-12-08 12:57): 
+- [Surviving the RAMpocalypse: swap, zram and zswap on Linux](https://blog.bosscher.ch/posts/linux_memory_hierarchy/) (Hacker News, 2026-12-08 13:18): 
+- [GPUI Has Its Own Repository](https://zed.dev/blog/gpui-own-repository) (Hacker News, 2026-12-09 19:05): 
+- [Project Gutenberg stuck offline after vandal turns book pages into link farm](https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326) (Hacker News, 2026-12-06 16:32): 
+- [Nvidia partners with SpaceX to launch datacenters into space](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) (Hacker News, 2026-12-02 15:41): 
+- [Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645) (Hacker News, 2026-12-04 22:12): 
+- [Nvidia Just Issued a Slew of New Warnings About Problems with Its Business](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/) (Hacker News, 2026-12-10 00:38): 
+- [Lawmakers describe 'willful blindness' by Nvidia's Huang about national security](https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings) (Hacker News, 2026-12-02 16:47): 
+- [Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds](https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/) (Hacker News, 2026-12-09 14:33): 
+- [Nvidia legal chief distances himself from customer vetting over smuggling](https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af) (Hacker News, 2026-12-08 12:56): 
+- [Nvidia 10Q](https://www.sec.gov/edgar/browse/?CIK=1045810) (Hacker News, 2026-12-09 22:07): 
+- [Make Me a Million-Bench: a benchmark where AIs build companies in the real world](https://andonlabs.com/evals/mmm-bench) (Hacker News, 2026-12-05 01:02): 
+- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) (GitHub, 2026-11-25 07:28): Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).
+- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) (GitHub, 2026-12-02 18:09): A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
+- [nexu-io/opengame](https://github.com/nexu-io/opengame) (GitHub, 2026-11-25 10:35): The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram &
+- [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) (GitHub, 2026-11-22 16:08): Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.
+- [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) (GitHub, 2026-11-22 16:44): Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.
+- [sherwinvishesh/clara](https://github.com/sherwinvishesh/clara) (GitHub, 2026-11-26 23:46): Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.
+- [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) (GitHub, 2026-11-26 17:53): f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
+- [sol1560/Captae](https://github.com/sol1560/Captae) (GitHub, 2026-11-26 17:28): Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants
+- [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote) (GitHub, 2026-12-02 12:46): There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source edito
+- [chanke17/KuroCat](https://github.com/chanke17/KuroCat) (GitHub, 2026-11-23 01:06): KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜
+- [wzc520pyfm/open-intelligent-ui](https://github.com/wzc520pyfm/open-intelligent-ui) (GitHub, 2026-11-22 06:22): Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.
+- [chandraputrajogja-sudo/Cisco-OpenAI-Launch-Shirudo-Nov-23-Guarding-Agentic-API-Tool-Budgets](https://github.com/chandraputrajogja-sudo/Cisco-OpenAI-Launch-Shirudo-Nov-23-Guarding-Agentic-API-Tool-Budgets) (GitHub, 2026-11-24 09:53): Cisco and OpenAI just launched Project Shirudo on November 23, 2026 to help safeguard agentic AI—here is how developers pair technical guardrails with dedicated CoreGold US-issued virtual cards so automated workflows nev
+- [846652073ab-eng/agent-event-hooks](https://github.com/846652073ab-eng/agent-event-hooks) (GitHub, 2026-12-02 13:22): Event middleware for AI coding agents: hooks, guardrails, deferred triggers, refusal folding
+- [eyuputku57-ops/amazon-ergo-open-weights-coding-model-ai-developer-tools-cost-guide](https://github.com/eyuputku57-ops/amazon-ergo-open-weights-coding-model-ai-developer-tools-cost-guide) (GitHub, 2026-12-03 06:57): Amazon Ergo Agent API
+- [gutrfgtd-cyber/ai-agent-automation-ecommerce-independent-store-overseas-business-guide](https://github.com/gutrfgtd-cyber/ai-agent-automation-ecommerce-independent-store-overseas-business-guide) (GitHub, 2026-12-03 07:09): OpenAI Dots Amazon Ergo AI Agent AI
+- [drophubsuporte-web/coregold-usdt-vcc-nec-autonomous-ai-agent-automation-budget-guide](https://github.com/drophubsuporte-web/coregold-usdt-vcc-nec-autonomous-ai-agent-automation-budget-guide) (GitHub, 2026-12-02 06:11): 12 2 NEC AI —— CoreGold
+- [agentcapsule/agent-capsule](https://github.com/agentcapsule/agent-capsule) (GitHub, 2026-12-01 00:45): Capsule is your dynamic agent skill that be extracted from sessions in any harness and resumed in any harness.
+- [otnc/discord-mcp-cli](https://github.com/otnc/discord-mcp-cli) (GitHub, 2026-12-02 15:45): Discord operations from the command line and MCP, with bot, webhook and OAuth2 auth.
+- [gogoymh/ontology-anything](https://github.com/gogoymh/ontology-anything) (GitHub, 2026-12-06 03:33): Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.
+- [khalilur14103026/crypto-accumulation-scanner](https://github.com/khalilur14103026/crypto-accumulation-scanner) (GitHub, 2026-11-26 20:49): Community-Driven Crypto Accumulation Scanner with Telegram Alerts and Rich Features
+- [Niruthiya04/echomind-voice-assistant](https://github.com/Niruthiya04/echomind-voice-assistant) (GitHub, 2026-11-26 21:28): EchoMind: Local-First Voice Memory Assistant with Live Transcription and Private RAG
+- [QuarkLocksmithDetect/AI-Engineering-Lab](https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab) (GitHub, 2026-12-09 13:15): AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.
+- [mirabase/mirabase](https://github.com/mirabase/mirabase) (GitHub, 2026-12-07 09:34): Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.
+- [raingracklegive/AI-Engineering-Workshop](https://github.com/raingracklegive/AI-Engineering-Workshop) (GitHub, 2026-12-09 13:15): AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents.
+- [felipebossolani/roadmap-engenharia-ia](https://github.com/felipebossolani/roadmap-engenharia-ia) (GitHub, 2026-12-07 02:56): Roadmap de Engenharia de IA em português, do backend à produção, com fontes para cada etapa
+- [abundantbeing/sourcebook](https://github.com/abundantbeing/sourcebook) (GitHub, 2026-11-24 00:50): SourceBook: source-grounded research notebooks, hybrid retrieval, Claim Ledger, and 8-format interactive Studio for Hermes Desktop.
+- [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels) (GitHub, 2026-11-27 17:34): Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.
+- [matheusmongarde/zapflow](https://github.com/matheusmongarde/zapflow) (GitHub, 2026-12-02 01:45): 🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.
+- [sherwinvishesh/Intelligent-Model-Router](https://github.com/sherwinvishesh/Intelligent-Model-Router) (GitHub, 2026-11-25 20:49): Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.
+- [jasonc00person/fewchat](https://github.com/jasonc00person/fewchat) (GitHub, 2026-11-24 17:07): Open-source, self-hosted Instagram DM automation: comment-to-DM and story automations, a visual flow builder, inbox and metrics. A Manychat alternative you run on your own Cloudflare account.
+- [Jonnyhlkw/muse-xkit](https://github.com/Jonnyhlkw/muse-xkit) (GitHub, 2026-12-10 06:37): Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.
+- [michaelheina/threejs-cinematic-skill-for-agents](https://github.com/michaelheina/threejs-cinematic-skill-for-agents) (GitHub, 2026-12-04 14:33): Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + two full trailer examples: Last Autumn on Earth and Last Harbor.
+- [wiseaser/qwen4-35b-on-8gb-vram-80toks](https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks) (GitHub, 2026-12-05 18:08): Qwen4-35B-A3B (UD-IQ4_XS) on a single RTX 3060 8GB + 32GB RAM with the Strata 0.1.74 engine: 87 tok/s peak decode, ~70 tok/s daily, 1483 tok/s prefill. Measured config and data.
+- [MANMAY01-bug/local-llm-chat-ui](https://github.com/MANMAY01-bug/local-llm-chat-ui) (GitHub, 2026-12-11 19:20): Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.
+- [dialectmaterial/extensa](https://github.com/dialectmaterial/extensa) (GitHub, 2026-12-04 14:53): Run a 35B model at 125+ tok/s on an 8 GB laptop GPU with 128K context.
+- [satellitedown/qwengine](https://github.com/satellitedown/qwengine) (GitHub, 2026-12-04 03:37): Fast C++20/CUDA NVFP4 inference engine for Qwen4-35B-A3B on RTX 3090, 4090 & 5090 — auto DFlash2 (506–1,449 tok/s), 256K ctx, --loop
+- [PyModel/verdict](https://github.com/PyModel/verdict) (GitHub, 2026-11-30 21:45): macOS menu bar app that runs the Decider v1.3 decision model locally on Apple silicon and serves the Decisions API on localhost.
+- [chenwainuo/qwen4_fast](https://github.com/chenwainuo/qwen4_fast) (GitHub, 2026-12-06 22:40): Qwen4-35B-A3B compiled for your machine: native CUDA and Metal engines for 12 to 32 GB NVIDIA GPUs and 16 GB+ Macs, one-line install, works with OpenCode.
+- [Chromadera/nib](https://github.com/Chromadera/nib) (GitHub, 2026-11-24 21:23): Native zero-framework AMD RDNA3 & RDNA4 HIP inference engine for Inkling 2 Mini — NVFP4, 262k context, Q8_0/Q4_1 KV, lossless DSpark MTP, Vision, and multi-slot batching 
+- [onuncapca1973/patchmind-free-api-for-blender](https://github.com/onuncapca1973/patchmind-free-api-for-blender) (GitHub, 2026-12-07 11:16): Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.
+- [IgorAherne/Spellcast3d](https://github.com/IgorAherne/Spellcast3d) (GitHub, 2026-11-25 00:49): Generate high-quality 3D assets. Fast "image->3d->retopo->texture" pipeline. For game devs with 8GB+ vram
+- [synvia-corp/Open-Higgsfield](https://github.com/synvia-corp/Open-Higgsfield) (GitHub, 2026-12-04 00:36): Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.
+- [AetherLabsAI/GameAnything](https://github.com/AetherLabsAI/GameAnything) (GitHub, 2026-11-23 19:56): Turn anything your like (photos, videos, novels, films, memories) into worlds you can play in games you love. Coding agents (Claude Code, Codex, Gemini CLI, OpenCode…) build, playtest and refine the mod while you just ch
+- [PrivateInverter/ComfyUI](https://github.com/PrivateInverter/ComfyUI) (GitHub, 2026-12-02 21:56): Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.
+- [Kiteretsu77/CodecOPSD](https://github.com/Kiteretsu77/CodecOPSD) (GitHub, 2026-11-22 23:07): Drop redundant condition tokens, keep the quality, generate faster on H3-Ref2VA + H3-Image & more
+- [titisseptian-SS/omniroute-explorer](https://github.com/titisseptian-SS/omniroute-explorer) (GitHub, 2026-11-26 22:49): OmniRoute Explorer: Lightweight, Open-Access Routing Tool
+- [EricTechPro/jarvis](https://github.com/EricTechPro/jarvis) (GitHub, 2026-11-22 18:54): Talk to your computer like Jarvis. It sees your screen, points, draws, clicks and calls tools, all grounded in your second brain.
+- [CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet) (GitHub, 2026-11-27 12:19): Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console
+- [MassLab-SII/Harness2](https://github.com/MassLab-SII/Harness2) (GitHub, 2026-11-30 10:54): Harness Tax for GUI Agents — Harness², the first configurable, composable framework for cross-harness evaluation of desktop GUI agents (126 harness configurations on OSWorld)
+- [narmi924/slipwing](https://github.com/narmi924/slipwing) (GitHub, 2026-11-23 15:23): Let any AI agent work in your Windows apps and browser in the background. A Windows build of agent-desktop and agent-browser.
+- [cosmosomo/WebAI2PC](https://github.com/cosmosomo/WebAI2PC) (GitHub, 2026-11-27 07:27): Open-source self-hosted remote MCP server connecting Gemini Web, Tasks & ChatGPT to your local Windows, macOS & Linux PC for local files, shell, Python & Office automation over Streamable HTTP OAuth 2.1.
+- [DASungta/codex-cu-bridge](https://github.com/DASungta/codex-cu-bridge) (GitHub, 2026-11-25 08:24): Zero-dependency macOS CLI & MCP bridge to Codex's native Sky Computer Use (0 Codex tokens, Touch
+- [browser-use/ui-harness](https://github.com/browser-use/ui-harness) (GitHub, 2026-12-08 17:47): Give your agent your browser and your whole Mac: Chrome and native apps over MCP. The successor to browser-harness, in Go.
+- [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) (GitHub, 2026-11-23 15:23): Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.
+- [xintu1314/screenbench](https://github.com/xintu1314/screenbench) (GitHub, 2026-11-30 14:56): Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.
+- [pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol) (GitHub, 2026-12-02 18:35): The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.
+- [joeseesun/qiaomu-ui-learn-agy](https://github.com/joeseesun/qiaomu-ui-learn-agy) (GitHub, 2026-11-30 06:12): Qiaomu UI Learn for Antigravity: 13,500+ designs, 62 interactive UI entries, 44 style presets & Vibe Coding studio.
+- [abhinavsaini1/grand-tour-codebase-walkthrough](https://github.com/abhinavsaini1/grand-tour-codebase-walkthrough) (GitHub, 2026-11-26 21:52): Grand Tour: Interactive Codebase Architecture Walkthrough and Verification Quiz
+- [mixel-games/mixel-desktop](https://github.com/mixel-games/mixel-desktop) (GitHub, 2026-11-28 10:59): Open-Source AI Game Studio & 3D Toy Engine (<120MB) — build 2D/3D & multiplayer web games with Claude Code, Codex, Cursor, OpenCode & DeepSeek at 0 credits. 87 craft skills, 3D Designer-Toy Avatars, 3s AI-filled rooms, l
+- [tobitears/ai-app-builder](https://github.com/tobitears/ai-app-builder) (GitHub, 2026-12-01 10:15): AI App Builder: Ideas into Web Apps with AI
+- [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) (Hugging Face, 2026-05-30 16:41): Trending dataset on Hugging Face
+- [google/physical-engineerings-last-exam](https://huggingface.co/datasets/google/physical-engineerings-last-exam) (Hugging Face, 2026-10-18 08:54): Trending dataset on Hugging Face
+- [r3nzsec/air-ds-2026-001-artex-mizan-chain](https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain) (Hugging Face, 2026-12-07 12:44): Trending dataset on Hugging Face
+- [harness-hub/UltraTerminal](https://huggingface.co/datasets/harness-hub/UltraTerminal) (Hugging Face, 2026-11-27 05:34): Trending dataset on Hugging Face
+- [commoncrawl/atlantic-cc-v1.0](https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0) (Hugging Face, 2026-11-04 10:01): Trending dataset on Hugging Face
+- [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) (Hugging Face, 2026-06-29 15:38): Trending dataset on Hugging Face
+- [RPGForgeAI/librivox-character-voices](https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices) (Hugging Face, 2026-12-03 06:24): Trending dataset on Hugging Face
+- [LumineResearch/Lumine2-data](https://huggingface.co/datasets/LumineResearch/Lumine2-data) (Hugging Face, 2026-11-30 20:36): Trending dataset on Hugging Face
+- [liumindmind/Fable-Kawaii-3D-ThreeJS](https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS) (Hugging Face, 2026-11-29 01:52): Trending dataset on Hugging Face
+- [ArnieRamesh/CounterStrike-Dataset](https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset) (Hugging Face, 2026-11-07 10:49): Trending dataset on Hugging Face
+- [AmphionLive/EmiliaDuplex](https://huggingface.co/datasets/AmphionLive/EmiliaDuplex) (Hugging Face, 2026-12-07 16:13): Trending dataset on Hugging Face
+- [weightspacelabs/theta-embeddings](https://huggingface.co/datasets/weightspacelabs/theta-embeddings) (Hugging Face, 2026-12-03 18:41): Trending dataset on Hugging Face
+- [MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x](https://huggingface.co/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x) (Hugging Face, 2026-09-02 12:52): Trending dataset on Hugging Face
+- [harness-hub/UltraCyber](https://huggingface.co/datasets/harness-hub/UltraCyber) (Hugging Face, 2026-12-02 10:20): Trending dataset on Hugging Face
+- [actava/verticalexploit](https://huggingface.co/datasets/actava/verticalexploit) (Hugging Face, 2026-11-24 07:22): Trending dataset on Hugging Face
+- [OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling](https://huggingface.co/papers/2612.09231) (HF Papers, 2026-12-04 19:00): The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physi
+- [EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization](https://huggingface.co/papers/2612.08451) (HF Papers, 2026-12-04 19:00): Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must 
+- [Preserving Task Principles in Recursive Self-Play](https://huggingface.co/papers/2612.14114) (HF Papers, 2026-12-08 19:00): Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without exp
+- [Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead](https://huggingface.co/papers/2612.17284) (HF Papers, 2026-12-09 19:00): Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec arti
+- [Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation](https://huggingface.co/papers/2611.38678) (HF Papers, 2026-11-27 19:00): Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. C
+- [How to Train a Frontier LLM-based ASR Model](https://huggingface.co/papers/2612.15931) (HF Papers, 2026-12-09 19:00): Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM). These models' training stages mirror those of LLMs: pre-trainin
+- [Flow Model Post-Training as Representation Distribution Matching](https://huggingface.co/papers/2612.16508) (HF Papers, 2026-12-09 19:00): Flow models are often post-trained with non-differentiable rewards. Most methods weight samples independently or move a group along one mean direction, ignoring the relations among samples. We propose FlowRDM, a unified 
+- [TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation](https://huggingface.co/papers/2612.13194) (HF Papers, 2026-12-07 19:00): As photorealistic 3D Gaussian avatars become easy to obtain, there is a growing demand to present them in diverse artistic styles for games, film and telepresence. Most existing 3D style transfer methods match the low-le
+- [Edit What Matters: Context-Aware Sparse Inference for Visual Editing](https://huggingface.co/papers/2612.16694) (HF Papers, 2026-12-09 19:00): Pretrained image editors process every image token at every denoising step. As a result, a local edit costs as much as a full redraw. We present SLICE (Sparse Localized Inference for Context-Aware Editing), which runs th
+- [B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents](https://huggingface.co/papers/2612.16400) (HF Papers, 2026-12-09 19:00): LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task execut
+- [GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews](https://huggingface.co/papers/2612.07307) (HF Papers, 2026-12-07 19:00): LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull req
+- [Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions](https://huggingface.co/papers/2609.38492) (HF Papers, 2026-12-08 19:00): We present gap-lean4-port (Phase 1-2, codebase release v0.2.0), a machine-checked formalization of operational discrete algebra and permutation group algorithms in Lean 4 (v4.28.0) and Mathlib (v4.28.0). While modern pro
+- [Real-Time VLAs with World Model Foresight](https://huggingface.co/papers/2612.17132) (HF Papers, 2026-12-09 19:00): The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is sti
+- [Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images](https://huggingface.co/papers/2612.16118) (HF Papers, 2026-12-09 19:00): Remote sensing image change captioning (RSICC) aims to describe bi-temporal changes with natural language, but its reliability is often compromised by object hallucination and insufficient direction-aware modeling. Exist
+- [Steer-S1: Scaling World-Action Models via Steerability Pretraining](https://huggingface.co/papers/2612.15277) (HF Papers, 2026-12-08 19:00): Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot
+- [JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](https://huggingface.co/papers/2611.40844) (HF Papers, 2026-11-29 19:00): Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction. They are expected to anticipate user needs, surfa
+- [Planopolis: From a Single Layout to a Realistic 3D Urban World](https://huggingface.co/papers/2612.16851) (HF Papers, 2026-12-09 19:00): Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, realistic appearance ge
+- [Agentic Video Motion Editing with Point Tracks](https://huggingface.co/papers/2612.17336) (HF Papers, 2026-12-09 19:00): Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while ke
+- [KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning](https://huggingface.co/papers/2612.13730) (HF Papers, 2026-08-10 20:00): Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and memory bloat in sparse 
+- [Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement](https://huggingface.co/papers/2612.15230) (HF Papers, 2026-12-08 19:00): A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web searc
+- [Understanding and Harnessing Latent Knowledge in Large Foundation Models](https://huggingface.co/papers/2612.17246) (HF Papers, 2026-12-09 19:00): Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly withou
+- [DONK: Multiplayer World Models with Generative World State](https://huggingface.co/papers/2612.17162) (HF Papers, 2026-12-09 19:00): Multiplayer world models must synthesize consistent views of a shared environment while preserving the consequences of each player's actions. Existing approaches either leave physical state implicit in visual features or
+- [MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos](https://huggingface.co/papers/2612.16918) (HF Papers, 2026-12-09 19:00): Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framework for learning lat
+- [3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications](https://huggingface.co/papers/2612.17181) (HF Papers, 2026-12-09 19:00): Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and d
+- [Unlocking Compositional Visual Generation via Reinforcement Learning](https://huggingface.co/papers/2612.16496) (HF Papers, 2026-12-09 19:00): We introduce Imago, an online reinforcement learning (RL) post-training recipe for compositional text-to-image (T2I) generation. While online RL can unlock latent compositional capability in pretrained T2I models, prior 
+- [EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices](https://huggingface.co/papers/2612.17232) (HF Papers, 2026-12-09 19:00): A video assistant on a phone or smart glasses must keep pace with the camera, retrieve events from long ago, and speak only when it should. Current streaming video LLMs miss at least one of these needs. Rebuilding the co
+- [Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval](https://huggingface.co/papers/2612.17335) (HF Papers, 2026-12-09 19:00): Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existing methods predict p
+- [GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits](https://huggingface.co/papers/2612.16034) (HF Papers, 2026-12-09 19:00): Patch tracing ranks the commits of a software repository to find the commit that fixes a disclosed vulnerability, identified by its Common Vulnerabilities and Exposures (CVE) number. Security tools need this commit to de
+- [VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing](https://huggingface.co/papers/2612.17345) (HF Papers, 2026-12-09 19:00): Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted
+- [Proof or Hack? Hacks are Contagious, Intelligence is Less So](https://huggingface.co/papers/2612.15466) (HF Papers, 2026-12-08 19:00): AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of
+
+## GitHub repos
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) (GitHub, 2026-12-10 04:25): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) (GitHub, 2026-12-12 11:12): The agent that grows with you
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) (GitHub, 2026-12-12 05:20): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) (GitHub, 2026-12-12 04:18): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- [ollama/ollama](https://github.com/ollama/ollama) (GitHub, 2026-12-12 10:26): Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) (GitHub, 2026-12-12 11:10): AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.
+- [f/prompts.chat](https://github.com/f/prompts.chat) (GitHub, 2026-12-12 07:00): f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+- [huggingface/transformers](https://github.com/huggingface/transformers) (GitHub, 2026-12-12 11:02): 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
+- [langgenius/dify](https://github.com/langgenius/dify) (GitHub, 2026-12-12 09:33): Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.
+- [open-webui/open-webui](https://github.com/open-webui/open-webui) (GitHub, 2026-12-12 09:39): User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
+- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) (GitHub, 2026-12-12 06:51): Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained,
+- [langchain-ai/langchain](https://github.com/langchain-ai/langchain) (GitHub, 2026-12-12 09:23): The agent engineering platform.
+- [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) (GitHub, 2026-12-12 09:24): Generate HD short videos from a topic or keyword with an automated AI workflow.
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) (GitHub, 2026-12-08 21:35): why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
+- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) (GitHub, 2026-12-11 13:38): DeepSeek Harness: Everything is a Plugin.
+- [stablyai/orca](https://github.com/stablyai/orca) (GitHub, 2026-12-12 11:09): Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+- [garrytan/gstack](https://github.com/garrytan/gstack) (GitHub, 2026-12-12 10:38): Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
+- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) (GitHub, 2026-12-11 15:48): Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
+- [browser-use/browser-use](https://github.com/browser-use/browser-use) (GitHub, 2026-12-12 03:48): Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.
+- [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) (GitHub, 2026-12-12 03:43): Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, 
+- [paperclipai/paperclip](https://github.com/paperclipai/paperclip) (GitHub, 2026-12-12 10:44): The open-source app everyone uses to manage agents at work
+- [morluto/rea](https://github.com/morluto/rea) (GitHub, 2026-12-12 11:14): Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
+- [n8n-io/n8n](https://github.com/n8n-io/n8n) (GitHub, 2026-12-12 11:12): Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
+- [farion1231/cc-switch](https://github.com/farion1231/cc-switch) (GitHub, 2026-12-12 09:47): A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
+- [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide) (GitHub, 2026-12-11 11:22): Java and back-end interview guide covering CS fundamentals, databases, distributed systems, high concurrency, system design and AI app development
+- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) (GitHub, 2026-12-12 07:17): Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+- [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) (GitHub, 2026-12-11 18:51): 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scra
+- [ruvnet/RuView](https://github.com/ruvnet/RuView) (GitHub, 2026-12-12 06:17): π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
+- [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) (GitHub, 2026-12-08 10:40): A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload
+- [abpframework/abp](https://github.com/abpframework/abp) (GitHub, 2026-12-11 08:22): Open-source web application framework for ASP.NET Core! Offers an opinionated architecture to build enterprise software solutions with best practices on top of the .NET. Provides the fundamental infrastructure, cross-cut
+- [255kb/stack-on-a-budget](https://github.com/255kb/stack-on-a-budget) (GitHub, 2026-12-12 08:11): A collection of services with great free tiers for developers on a budget. Sponsored by Mockoon, the best mock API tool. https://mockoon.com
+- [HeyPuter/everything](https://github.com/HeyPuter/everything) (GitHub, 2026-12-06 06:53): We're rebuilding and open-sourcing the world’s software from scratch.
+- [polarsource/polar](https://github.com/polarsource/polar) (GitHub, 2026-12-12 11:12): Polar — A billing platform for the intelligence era
+- [ixartz/SaaS-Boilerplate](https://github.com/ixartz/SaaS-Boilerplate) (GitHub, 2026-12-01 14:10): 🚀🎉📚 SaaS Boilerplate built with Next.js + Tailwind CSS + Shadcn UI + TypeScript. ⚡️ Full-stack React application with Auth, Multi-tenancy, Roles & Permissions, i18n, Landing Page, DB, Logging, Testing
+- [thedevdojo/wave](https://github.com/thedevdojo/wave) (GitHub, 2026-12-10 14:35): Wave - The Software as a Service Starter Kit, designed to help you build the SAAS of your dreams 🚀 💰 
+- [archtechx/tenancy](https://github.com/archtechx/tenancy) (GitHub, 2026-12-11 10:25): Automatic multi-tenancy for Laravel. No code changes needed.
+- [OpnForm/OpnForm](https://github.com/OpnForm/OpnForm) (GitHub, 2026-12-12 11:11): Beautiful Open-Source Form Builder
+- [Anil-matcha/awesome-open-source-saas-alternatives](https://github.com/Anil-matcha/awesome-open-source-saas-alternatives) (GitHub, 2026-12-11 23:39): Open source alternatives to paid SaaS apps: Notion, Slack, Auth0, Vercel and more. Curated list with licenses and GitHub stars.
+- [silexlabs/Silex](https://github.com/silexlabs/Silex) (GitHub, 2026-12-05 07:43): Silex is an online tool for visually creating static sites with dynamic data. With the free/libre spirit of internet, together.
+- [apptension/saas-boilerplate](https://github.com/apptension/saas-boilerplate) (GitHub, 2026-12-11 14:52): SaaS Boilerplate - Open Source and free SaaS stack that lets you build SaaS products faster in React, Django and AWS. Focus on essential business logic instead of coding repeatable features!
+- [jeremylongshore/tons-of-skills-marketplace](https://github.com/jeremylongshore/tons-of-skills-marketplace) (GitHub, 2026-12-12 08:03): Model-agnostic agent-skills platform with a harness-free canonical layer, verified adapters, and the ccpi package manager. Explore at tonsofskills.com.
+- [zenstackhq/zenstack](https://github.com/zenstackhq/zenstack) (GitHub, 2026-12-10 02:41): Modern data layer for TypeScript apps - type-safe ORM, built-in access control, automatic query services
+- [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) (GitHub, 2026-12-11 20:29): 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
+- [infiniflow/ragflow](https://github.com/infiniflow/ragflow) (GitHub, 2026-12-12 08:00): RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
+- [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) (GitHub, 2026-12-03 07:14): Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.
+- [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) (GitHub, 2026-12-07 04:14): 📚 Building Agents from Scratch: a hands-on tutorial on agent principles and practice
+- [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) (GitHub, 2026-11-30 11:27): Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can s
+- [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) (GitHub, 2026-12-12 03:59): Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.
+- [mem0ai/mem0](https://github.com/mem0ai/mem0) (GitHub, 2026-12-11 12:50): The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.
+- [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) (GitHub, 2026-12-11 23:49): Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience 
+- [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) (GitHub, 2026-12-12 11:10): DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.
+- [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) (GitHub, 2026-12-10 03:52): Understanding AI Agents: Design Principles and Engineering Practice (by Li Bojie) — open-source main repo with the full text, compiled PDF and per-chapter code
+- [microsoft/playwright](https://github.com/microsoft/playwright) (GitHub, 2026-12-12 03:39): Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. 
+- [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) (GitHub, 2026-12-11 19:06): JavaScript API for Chrome and Firefox
+- [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) (GitHub, 2026-12-12 06:32): The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+- [cypress-io/cypress](https://github.com/cypress-io/cypress) (GitHub, 2026-12-12 11:00): Fast, easy and reliable testing for anything that runs in a browser.
+- [huginn/huginn](https://github.com/huginn/huginn) (GitHub, 2026-12-11 17:52): Create agents that monitor and act on your behalf.  Your agents are standing by!
+- [usebruno/bruno](https://github.com/usebruno/bruno) (GitHub, 2026-12-11 17:55): Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)
+- [apache/airflow](https://github.com/apache/airflow) (GitHub, 2026-12-12 10:27): Apache Airflow - A platform to programmatically author, schedule, and monitor workflows
+- [fastlane/fastlane](https://github.com/fastlane/fastlane) (GitHub, 2026-12-11 15:18): 🚀 The easiest way to automate building and releasing your iOS and Android apps
+- [jaywcjlove/linux-command](https://github.com/jaywcjlove/linux-command) (GitHub, 2026-12-03 18:38): https://git.io/linux
+- [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) (GitHub, 2026-12-09 19:56): Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
+- [refined-github/refined-github](https://github.com/refined-github/refined-github) (GitHub, 2026-12-12 10:02): :octocat: Browser extension that simplifies the GitHub interface and adds useful features
+- [nextai-translator/nextai-translator](https://github.com/nextai-translator/nextai-translator) (GitHub, 2026-12-12 02:11): Browser extension and cross-platform desktop application for translation based on ChatGPT API.
+- [xifangczy/cat-catch](https://github.com/xifangczy/cat-catch) (GitHub, 2026-11-20 13:43): cat-catch Browser Resource Sniffing Extension
+- [gildas-lormeau/SingleFile](https://github.com/gildas-lormeau/SingleFile) (GitHub, 2026-12-11 21:19): Web Extension for saving a faithful copy of a complete web page in a single HTML file
+- [darkreader/darkreader](https://github.com/darkreader/darkreader) (GitHub, 2026-12-11 18:19): Dark Reader Chrome and Firefox extension
+- [voyager-crew/voyager](https://github.com/voyager-crew/voyager) (GitHub, 2026-12-12 11:04): Enhancement suite for Gemini, AI Studio, Claude, ChatGPT & DeepSeek — plus a prompt manager for any website, DeepSeek Harness included.
+- [dailydotdev/daily](https://github.com/dailydotdev/daily) (GitHub, 2026-11-27 11:55): daily.dev is the personalized developer news feed and community. Get the best tech content from all over the web in your browser new tab or on mobile. Free and open source.
+- [immersive-translate/immersive-translate](https://github.com/immersive-translate/immersive-translate) (GitHub, 2026-12-11 10:42): Immersive Dual Web Page Translation Extension: input box translation, hover translation, PDF, EPUB, subtitle and TXT file translation
+- [alyssaxuu/screenity](https://github.com/alyssaxuu/screenity) (GitHub, 2026-11-25 16:44): The free and privacy-friendly screen recorder with no limits 🎥
+- [Automattic/harper](https://github.com/Automattic/harper) (GitHub, 2026-12-11 16:16): Offline, privacy-first grammar checker. Fast, open-source, Rust-powered
+- [nanobrowser/nanobrowser](https://github.com/nanobrowser/nanobrowser) (GitHub, 2026-12-04 13:37): Open-source AI agent for web automation. Use your real, logged-in browser to automate daily tasks.
+- [ajayyy/SponsorBlock](https://github.com/ajayyy/SponsorBlock) (GitHub, 2026-12-09 00:14): Skip YouTube video sponsors (browser extension)
+- [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) (GitHub, 2026-12-11 14:08): A list of Free Software network services and web applications which can be hosted on your own servers
+- [immich-app/immich](https://github.com/immich-app/immich) (GitHub, 2026-12-12 02:47): High performance self-hosted photo and video management solution.
+- [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) (GitHub, 2026-12-12 10:56): #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere
+- [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) (GitHub, 2026-12-12 00:05): A fancy self-hosted monitoring tool
+- [unslothai/unsloth](https://github.com/unslothai/unsloth) (GitHub, 2026-12-12 11:12): Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+- [netdata/netdata](https://github.com/netdata/netdata) (GitHub, 2026-12-12 10:33): Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrati
+- [coollabsio/coolify](https://github.com/coollabsio/coolify) (GitHub, 2026-12-11 23:05): An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
+- [usememos/memos](https://github.com/usememos/memos) (GitHub, 2026-12-12 10:15): Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.
+- [go-gitea/gitea](https://github.com/go-gitea/gitea) (GitHub, 2026-12-12 00:37): Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD
+- [appwrite/appwrite](https://github.com/appwrite/appwrite) (GitHub, 2026-12-12 10:43): The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more
+- [QuantumNous/new-api](https://github.com/QuantumNous/new-api) (GitHub, 2026-12-12 10:35): Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.
+- [vercel/next.js](https://github.com/vercel/next.js) (GitHub, 2026-12-12 07:01): The React Framework
+- [shadcn-ui/ui](https://github.com/shadcn-ui/ui) (GitHub, 2026-12-10 16:15): Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.
+- [supabase/supabase](https://github.com/supabase/supabase) (GitHub, 2026-12-12 02:06): The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.
+- [calcom/cal.diy](https://github.com/calcom/cal.diy) (GitHub, 2026-11-13 19:35): Scheduling infrastructure for absolutely everyone.
+- [payloadcms/payload](https://github.com/payloadcms/payload) (GitHub, 2026-12-12 07:33): Payload is the open-source, fullstack Next.js framework, giving you instant backend superpowers. Get a full TypeScript backend and admin panel instantly. Use Payload as a headless CMS or for building powerful application
+- [AykutSarac/jsoncrack.com](https://github.com/AykutSarac/jsoncrack.com) (GitHub, 2026-11-25 08:35): ✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs.
+- [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) (GitHub, 2026-12-11 15:19): 📨 The ultimate agentic social media scheduling tool 🤖
+- [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) (GitHub, 2026-12-12 10:52): Clone any website with one command using AI coding agents
+- [trpc/trpc](https://github.com/trpc/trpc) (GitHub, 2026-12-11 20:30): 🧙‍♀️  Move Fast and Break Nothing. End-to-end typesafe APIs made easy. 
+- [CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit) (GitHub, 2026-12-12 01:51): The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol
+- [openclaw/openclaw](https://github.com/openclaw/openclaw) (GitHub, 2026-12-12 11:13): The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
+- [obra/superpowers](https://github.com/obra/superpowers) (GitHub, 2026-12-12 00:33): An agentic skills framework & software development methodology that works.
+- [github/spec-kit](https://github.com/github/spec-kit) (GitHub, 2026-12-11 20:40): 💫 Toolkit to help you get started with SDD or any other process!
+- [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) (GitHub, 2026-12-12 02:25): The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.
+- [tt-a1i/archify](https://github.com/tt-a1i/archify) (GitHub, 2026-12-12 11:13): Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
+- [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) (GitHub, 2026-12-12 10:51): All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash
+- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) (GitHub, 2026-12-12 11:00): 🙌 OpenHands: AI-Driven Development
+- [rtk-ai/rtk](https://github.com/rtk-ai/rtk) (GitHub, 2026-12-10 12:46): CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
+- [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) (GitHub, 2026-11-30 11:15): Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia
+- [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) (GitHub, 2026-12-10 06:09): A skill to stop your coding agent from burying the answer. ADHD-friendly output.
+- [herdrdev/herdr](https://github.com/herdrdev/herdr) (GitHub, 2026-12-05 21:06): the runtime your coding agents live on
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (GitHub, 2026-12-12 10:49): 3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) (GitHub, 2026-12-12 08:58): Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.
+- [Anil-matcha/suparagent](https://github.com/Anil-matcha/suparagent) (GitHub, 2026-12-11 14:07): Open-source, self-hosted alternative to Grok Bot, Claude Duet, OpenAI Dots, Meta Muse, Instinct, Manus Cue: AI coworkers (named agents) with instructions, memory, routines, their own isolated computer, and your approval 
+- [openshiporg/openship](https://github.com/openshiporg/openship) (GitHub, 2026-12-11 01:18): Open source order router connecting sales channels to fulfillment, built on Next.js and Keystone.js
+- [medusajs/medusa](https://github.com/medusajs/medusa) (GitHub, 2026-12-11 20:25): The world's most flexible commerce platform for agents and developers
+- [bagisto/bagisto](https://github.com/bagisto/bagisto) (GitHub, 2026-12-12 08:15): Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs
+- [saleor/saleor](https://github.com/saleor/saleor) (GitHub, 2026-12-11 16:09): Saleor Core: the high performance, composable, headless commerce API.
+- [spree/spree](https://github.com/spree/spree) (GitHub, 2026-12-12 11:03): Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.
+- [magento/magento2](https://github.com/magento/magento2) (GitHub, 2026-12-11 17:05): Prior to making any Submission(s), you must sign an Adobe Contributor License Agreement, available here at: https://opensource.adobe.com/cla.html. All Submissions you make to Adobe Inc. and its affiliates, assigns and su
+- [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce) (GitHub, 2026-12-12 02:42): A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.
+- [evershopcommerce/evershop](https://github.com/evershopcommerce/evershop) (GitHub, 2026-12-01 16:23): 🛍️ Typescript E-commerce Platform
+- [nopSolutions/nopCommerce](https://github.com/nopSolutions/nopCommerce) (GitHub, 2026-12-11 12:38): ASP.NET Core eCommerce software. nopCommerce is a free and open-source shopping cart.
+- [PrestaShop/PrestaShop](https://github.com/PrestaShop/PrestaShop) (GitHub, 2026-12-12 05:15): PrestaShop is the universal open-source software platform to build your e-commerce solution.
+- [idurar/idurar-erp-crm](https://github.com/idurar/idurar-erp-crm) (GitHub, 2026-12-12 01:31): Free Open Source ERP CRM Software Accounting Invoicing | Node.Js React
+- [aimeos/aimeos-laravel](https://github.com/aimeos/aimeos-laravel) (GitHub, 2026-12-11 13:57): Laravel ecommerce package for ultra fast online shops, scalable marketplaces, complex B2B applications and #gigacommerce
+- [vendurehq/vendure](https://github.com/vendurehq/vendure) (GitHub, 2026-12-12 10:45): Open-source headless commerce platform built with TypeScript, NestJS, React, and GraphQL
+- [Sylius/Sylius](https://github.com/Sylius/Sylius) (GitHub, 2026-12-11 15:16): Headless open-source eCommerce platform on top of PHP/Symfony/API Platform
+- [cporter202/API-mega-list](https://github.com/cporter202/API-mega-list) (GitHub, 2026-11-27 16:43): This GitHub repo is a powerhouse collection of APIs you can start using immediately to build everything from simple automations to full-scale applications. One of the most valuable API lists on GitHub—period. 💪
+- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) (GitHub, 2026-12-11 11:18): A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+- [mui/material-ui](https://github.com/mui/material-ui) (GitHub, 2026-12-12 09:55): Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.
+- [saadeghi/daisyui](https://github.com/saadeghi/daisyui) (GitHub, 2026-12-10 20:23): 🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library
+- [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui) (GitHub, 2026-12-11 14:39): Chakra UI is a component system for building SaaS products with speed ⚡️
+- [onlook-dev/onlook](https://github.com/onlook-dev/onlook) (GitHub, 2026-12-12 10:31): The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers t
+- [stenciljs/core](https://github.com/stenciljs/core) (GitHub, 2026-12-11 16:06): A toolchain for building scalable, enterprise-ready component systems on top of TypeScript and Web Component standards. Stencil components can be distributed natively to React, Angular, Vue, (+ more) and traditional web 
+- [primer/css](https://github.com/primer/css) (GitHub, 2026-12-12 03:27): Primer is GitHub's design system. This is the CSS implementation
+- [markmead/hyperui](https://github.com/markmead/hyperui) (GitHub, 2026-12-06 21:33): Free Tailwind CSS v4 components for your next project, designed to enhance your web development with the latest features and styles 🚀
+- [mui/base-ui](https://github.com/mui/base-ui) (GitHub, 2026-12-12 00:34): Unstyled UI components for building accessible web apps and design systems. From the creators of Radix, Floating UI, and Material UI.
+- [material-components/material-web](https://github.com/material-components/material-web) (GitHub, 2026-12-12 01:14): Material Design Web Components
+- [DouyinFE/semi-design](https://github.com/DouyinFE/semi-design) (GitHub, 2026-11-24 03:56): 🚀A modern, comprehensive, flexible design system and React UI library, AI-friendly built-in.🎨Provide 3000+ Design Tokens, easy to build your design system. Make Semi Design to Any Design.🧑🏻‍💻 Design to Code in one click
+- [carbon-design-system/carbon](https://github.com/carbon-design-system/carbon) (GitHub, 2026-12-12 09:02): A design system built by IBM
+- [themesberg/flowbite](https://github.com/themesberg/flowbite) (GitHub, 2026-12-05 13:09): Open-source UI component library and front-end development framework based on Tailwind CSS
+- [strapi/strapi](https://github.com/strapi/strapi) (GitHub, 2026-12-11 23:54): 🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.
+- [nocodb/nocodb](https://github.com/nocodb/nocodb) (GitHub, 2026-12-12 10:06): 🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative
+- [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) (GitHub, 2026-12-12 06:23): Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and 
+- [directus/directus](https://github.com/directus/directus) (GitHub, 2026-12-11 21:03): The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more.
+- [simstudioai/sim](https://github.com/simstudioai/sim) (GitHub, 2026-12-12 03:08): Sim translates company workflows into background agents. It automates the business processes best suited for AI agents.
+- [4ian/GDevelop](https://github.com/4ian/GDevelop) (GitHub, 2026-12-12 07:33): 🎮 Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone.
+- [GrapesJS/grapesjs](https://github.com/GrapesJS/grapesjs) (GitHub, 2026-11-29 00:00): Free and Open source Web Builder Framework. Next generation tool for building templates without coding
+- [nocobase/nocobase](https://github.com/nocobase/nocobase) (GitHub, 2026-12-12 10:38): NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people make the decisions.
+- [jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) (GitHub, 2026-12-02 09:29): 🎭 277 plug-and-play AI expert roles for 20 tools including Claude Code, Cursor and Copilot, across 20 departments such as engineering, design, marketing and finance; the agency-orchestrator lets several experts collaborate automatically as a DAG from one sentence.
+- [teableio/teable](https://github.com/teableio/teable) (GitHub, 2026-12-12 11:12): ✨ AI Spreadsheet for Business
+- [datawhalechina/easy-vibe](https://github.com/datawhalechina/easy-vibe) (GitHub, 2026-11-27 06:29): 💻  Vibe Coding 101｜Your First Course For AI Product Builders.
+- [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) (GitHub, 2026-12-10 19:52): 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice 
+- [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) (GitHub, 2026-12-12 09:41): Virtual whiteboard for sketching hand-drawn like diagrams
+- [files-community/Files](https://github.com/files-community/Files) (GitHub, 2026-12-10 21:18): A modern file manager that helps users organize their files and folders.
+- [sxyazi/yazi](https://github.com/sxyazi/yazi) (GitHub, 2026-12-11 09:09): 💥 Blazing fast terminal file manager written in Rust, based on async I/O.
+- [ShareX/ShareX](https://github.com/ShareX/ShareX) (GitHub, 2026-12-12 06:26): ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of de
+- [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) (GitHub, 2026-12-10 00:59): Collection of handy online tools for developers, with great UX. 
+- [Wox-launcher/Wox](https://github.com/Wox-launcher/Wox) (GitHub, 2026-12-12 09:04): A cross-platform launcher that simply works
+- [lissy93/dashy](https://github.com/lissy93/dashy) (GitHub, 2026-12-11 21:40): 🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!
+- [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity) (GitHub, 2026-12-12 11:13): A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.
+- [plotly/dash](https://github.com/plotly/dash) (GitHub, 2026-12-11 18:27): Data Apps & Dashboards for Python. No JavaScript Required.
+- [wavetermdev/waveterm](https://github.com/wavetermdev/waveterm) (GitHub, 2026-12-11 17:04): An open-source, AI-integrated, cross-platform terminal for seamless workflows
+- [HKUDS/nanobot](https://github.com/HKUDS/nanobot) (GitHub, 2026-12-12 11:05): Your lightweight open-source personal agent.
+- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) (GitHub, 2026-12-12 09:49): Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.
+- [mozilla-ai/llamafile](https://github.com/mozilla-ai/llamafile) (GitHub, 2026-12-10 21:42): Distribute and run LLMs with a single file.
+- [different-ai/openwork](https://github.com/different-ai/openwork) (GitHub, 2026-12-12 09:39): The open-source alternative to Claude Cowork (powered by opencode)
+- [MODSetter/SurfSense](https://github.com/MODSetter/SurfSense) (GitHub, 2026-12-11 07:05): Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9
+- [MakazhanAlpamys/Soup](https://github.com/MakazhanAlpamys/Soup) (GitHub, 2026-12-05 19:00): Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.
+- [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) (GitHub, 2026-12-12 10:15):  ~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arXiv, PubMed, your private documents. Everything Local & Encrypted.
+- [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) (GitHub, 2026-12-12 08:33): The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
+- [open-multi-agent/open-multi-agent](https://github.com/open-multi-agent/open-multi-agent) (GitHub, 2026-12-12 01:39): Self-hosted TypeScript agent runtime with durable approvals and verifiable run records. Own it, approve it, audit it.
+- [simplexai-labs/linger](https://github.com/simplexai-labs/linger) (GitHub, 2026-12-12 09:46): Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can ru
+- [dograh-hq/dograh](https://github.com/dograh-hq/dograh) (GitHub, 2026-12-12 10:34): Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across  Speech to Speech or LLM/STT/TTS, with a visual workflow builder, MCP native and telephony support.
+- [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed) (GitHub, 2026-12-12 10:38): Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control. 2,200+ medical models, 35 model-backed PII languages, and Python, MLX, Android and browser runtimes. Apache-2.0 SDK.
+- [AienTech/dossier](https://github.com/AienTech/dossier) (GitHub, 2026-12-06 10:15): A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.
+- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) (GitHub, 2026-12-10 23:26): Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
+- [larpcity/larp](https://github.com/larpcity/larp) (GitHub · new, 2026-12-05 11:09): LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp
+- [tiann/iDroid](https://github.com/tiann/iDroid) (GitHub · new, 2026-12-09 12:52): Open an app. You're in iOS.
+- [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) (GitHub · new, 2026-12-06 05:12): Game-Anything: Play Games. Learn Anything
+- [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) (GitHub · new, 2026-12-08 10:52): Curated list of awesome Claude trading resources.
+- [skuza-oss/vodka](https://github.com/skuza-oss/vodka) (GitHub · new, 2026-12-06 21:12): VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
+- [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) (GitHub · new, 2026-12-09 22:03): The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.
+- [Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron) (GitHub · new, 2026-12-05 14:06): Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.
+- [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) (GitHub · new, 2026-12-05 06:13): 
+- [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) (GitHub · new, 2026-12-09 12:17): Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)
+- [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) (GitHub · new, 2026-12-08 14:10): 
+- [xikhar/pixelcore](https://github.com/xikhar/pixelcore) (GitHub · new, 2026-12-04 00:52): An Agent Skill for making pixel art games and animations
+- [sai2fast/zword](https://github.com/sai2fast/zword) (GitHub · new, 2026-12-07 06:58): The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
+- [anshpay/simbox](https://github.com/anshpay/simbox) (GitHub · new, 2026-12-08 11:49): Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.
+- [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) (GitHub · new, 2026-12-10 15:21): Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.
+- [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows) (GitHub · new, 2026-12-06 02:37): Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.
+- [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) (GitHub · new, 2026-12-06 10:15): Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe
+- [datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic) (GitHub · new, 2026-12-04 11:00): 📚 Designing smart bodies from scratch
+- [anomalyco/tear](https://github.com/anomalyco/tear) (GitHub · new, 2026-12-10 17:27): Deterministic simulation and model-based testing. Verify your code.
+- [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) (GitHub · new, 2026-12-04 17:14): Open collection of machine-checked mathematical and computer science formalizations in Lean 4
+- [shengshu-ai/Vidu-S3](https://github.com/shengshu-ai/Vidu-S3) (GitHub · new, 2026-12-07 12:41): The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.
+- [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) (GitHub · new, 2026-12-07 01:16): AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.
+- [facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain) (GitHub · new, 2026-12-09 09:17): Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS
+- [Aditya1404Sal/wasmdroid](https://github.com/Aditya1404Sal/wasmdroid) (GitHub · new, 2026-12-06 06:16): 📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.
+- [BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin) (GitHub · new, 2026-12-05 08:21): I'll drop like lightning!
+- [MeshInfiltratorGuide/Lossless-Scaling-Desktop](https://github.com/MeshInfiltratorGuide/Lossless-Scaling-Desktop) (GitHub · new, 2026-12-12 01:20): Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
+- [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) (GitHub · new, 2026-12-03 19:33): Blender MCP, in Rust. 20x faster tool calls.
+- [nvdriver/nvdriver-windows](https://github.com/nvdriver/nvdriver-windows) (GitHub · new, 2026-12-03 00:52): The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver
+- [RX-003/g1-multiline-research](https://github.com/RX-003/g1-multiline-research) (GitHub · new, 2026-12-03 15:07): Google One +
+- [MiniMax-AI/MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4) (GitHub · new, 2026-12-03 07:05): 
+- [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) (GitHub · new, 2026-12-08 11:07): Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
+- [DimitriFourny/vibeOS](https://github.com/DimitriFourny/vibeOS) (GitHub · new, 2026-12-04 07:40): From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.
+- [NVlabs/nanolize](https://github.com/NVlabs/nanolize) (GitHub · new, 2026-12-04 16:03): Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD
+- [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) (GitHub · new, 2026-12-09 16:31): Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)
+- [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) (GitHub · new, 2026-12-09 22:12): Open Factory Spec is an open, declarative specification for building software factories.
+- [aporiafox/AI-Xue](https://github.com/aporiafox/AI-Xue) (GitHub · new, 2026-12-04 04:57): Foundations of AI / AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.
+- [sarvarbekabdupattoyev/dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win) (GitHub · new, 2026-12-03 11:33): Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.
+- [vercel-labs/tui](https://github.com/vercel-labs/tui) (GitHub · new, 2026-12-05 01:34): Fast terminal apps in TypeScript, compiled to native
+- [bunnymarcus/nano-banana-3-api](https://github.com/bunnymarcus/nano-banana-3-api) (GitHub · new, 2026-12-08 20:33): 🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.
+- [DominikScholz/walzer](https://github.com/DominikScholz/walzer) (GitHub · new, 2026-12-07 22:52): The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.
+- [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) (Hacker News, 2026-12-06 16:04): 
+- [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver) (Hacker News, 2026-11-30 12:24): 
+- [OpenMono: The open-source mono font](https://openmono.com/) (Hacker News, 2026-12-02 02:50): 
+- [Open source firmware for MediaTek MT7601U USB WiFi cards](https://github.com/matu6968/open-mt7601u-fw) (Hacker News, 2026-12-06 21:33): 
+- [Future of Software Is Open Source](https://bexx.io/post/future-of-software-is-open-source/) (Hacker News, 2026-12-04 06:34): 
+- [Open Source Volumetric Capture](https://ritmps.github.io/chumps/) (Hacker News, 2026-12-04 18:01): 
+- [FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI](https://github.com/maam00/fujikit) (Hacker News, 2026-11-30 18:08): 
+- [Open-source, GPU-first EM simulation and automated meshing for KiCad](https://github.com/0xSufi/fieldforge) (Hacker News, 2026-11-30 12:05): 
+
+## New products
+- [I made a tiny live replica of SFO](https://tinysfo.com/) (Hacker News, 2026-11-28 20:19): 
+- [I found a dead Microsoft URL on a $3 shirt and registered it](https://defyallchallenges.com/) (Hacker News, 2026-12-07 19:11): 
+- [Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX](https://github.com/weavon/weavon) (Hacker News, 2026-12-04 16:03): 
+- [misa77 – Up to 3x faster decompression than zstd, with better ratios](https://github.com/welcome-to-the-sunny-side/misa77/tree/main) (Hacker News, 2026-12-03 08:07): 
+- [ArchLang – floor plans as code, compiled to SVG/DXF/PDF](https://playground.archlang.uk/) (Hacker News, 2026-11-30 21:08): 
+- [I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/) (Hacker News, 2026-12-10 14:04): 
+- [Learn Japanese kanji by understanding their parts](https://p.migdal.pl/kanly/) (Hacker News, 2026-11-29 17:34): 
+- [Device, a free open-source DAW for Mac, Windows and Linux](https://devicedaw.github.io/) (Hacker News, 2026-11-30 19:18): 
+- [Gaussian Splat of a Blue Morpho Didius](https://superspl.at/scene/5a0f9818) (Hacker News, 2026-12-08 12:47): 
+- [Scene.p10node – A handbook of camera angles, shots and film technique](https://scene.p10node.org/en) (Hacker News, 2026-12-02 19:43): 
+- [Luciole Mono – terminal font designed for legibility](https://scriptor-pro.github.io/luciole-mono/) (Hacker News, 2026-11-28 12:50): 
+- [Open-source guitar practice studio with stem extraction and NAM rigs](https://guitarist.tools) (Hacker News, 2026-12-02 20:40): 
+- [Pryzmera – Fast PDF viewer fully rendering on the GPU](https://pryzmera.com/) (Hacker News, 2026-12-02 15:27): 
+- [German Enigma Machine Walkthrough](https://raemond.com/enigma/) (Hacker News, 2026-12-06 21:36): 
+- [Archive95, an independent archive of the early web](https://archive95.net/) (Hacker News, 2026-11-28 21:17): 
+- [Low-Poly Version of Helsinki](https://helsinki.catjam.fi/) (Hacker News, 2026-12-07 09:06): 
+- [Nixorium – NixOS fleet management, in daily use in my school's labs](https://github.com/giovantenne/nixorium) (Hacker News, 2026-12-03 14:15): 
+- [A map of where your savings would last a lifetime](https://wheretoretire.app) (Hacker News, 2026-12-07 18:50): 
+- [Gully Cricket](https://varun.ca/gully-cricket/) (Hacker News, 2026-11-29 22:49): 
+- [Simulating a 1975 dungeon board game to fix its class balance](https://github.com/someben/dungeon-bang) (Hacker News, 2026-11-30 21:42): 
+- [Understanding FAT16 – an interactive filesystem explainer](https://fat16.asciitweezers.com/) (Hacker News, 2026-11-28 16:00): 
+- [Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC](https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/) (Hacker News, 2026-12-02 15:51): 
+- [Underlay, Arch Linux full screen on a Mac without dual booting](https://seg6.space/underlay/) (Hacker News, 2026-12-11 04:39): 
+- [Clx 0.6 – Lua native compiler passes Lua 5.5.1 test suite](https://news.ycombinator.com/item?id=50782864) (Hacker News, 2026-12-06 11:01): 
+- [Post-quantum secure boot for the ESP32 and Pico 2](https://github.com/microtun/microtun-boot) (Hacker News, 2026-12-05 12:50): 
+- [HyScribe – A drop-in replacement for WordPress, written in Rust](https://github.com/hyscaler/HyScribe) (Hacker News, 2026-12-03 12:28): 
+- [Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat) (Hacker News, 2026-11-28 22:39): 
+- [Postbird – Lightweight Postgres GUI for Mac, Linux and Windows](https://postbirdapp.com/) (Hacker News, 2026-12-08 01:55): 
+- [Cekura – Benchmarking emotional intelligence in voice AI](https://news.ycombinator.com/item?id=50840628) (Hacker News, 2026-12-10 16:47): 
+- [Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)](https://github.com/gfire-sigs/gvx) (Hacker News, 2026-12-05 15:20): 
+- [GoModel – an open-source AI gateway – LiteLLM alternative](https://gomodel.enterpilot.io/) (Hacker News, 2026-12-01 14:24): 
+- [Ultra-wideband pt. 1 – how it works](https://awill.co/uwb-pt1) (Hacker News, 2026-12-10 05:26): 
+- [A 300k-line Zig desktop environment with its own compositor,GUI toolkit](https://github.com/oxydizer/rediwm) (Hacker News, 2026-11-29 23:12): 
+- [AI Era: an open timeline of artificial intelligence since 1700](https://eraofai.org/) (Hacker News, 2026-12-12 01:34): 
+- [Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta/) (Hacker News, 2026-11-28 21:47): 
+- [RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu) (Hacker News, 2026-11-29 04:52): 
+- [Danish public transport isochrones computed in the browser](https://www.isochrone.dk/) (Hacker News, 2026-12-10 15:10): 
+- [FiiO Snowsky Disc player custom firmware](https://github.com/olegantonyan/discfw) (Hacker News, 2026-12-05 20:37): 
+- [Minimail – A Gmail client for multiple accounts and AI agents](https://github.com/riseandignite/minimail) (Hacker News, 2026-12-08 12:47): 
+- [Plastic disk force chain simulator](https://forcechains.jkool.dev/) (Hacker News, 2026-12-04 19:15): 
+- [Code like a Viking (Hávamál programming language)](https://joisig.com/code-like-a-viking) (Hacker News, 2026-12-02 10:27): 
+- [Frostbyte – A lightweight Linear alternative for you and Claude Code](https://getfrostbyte.dev/?via=hn) (Hacker News, 2026-12-07 23:38): 
+- [GitHub Unwrapped – any GitHub profile as an animated story, no login](https://github-unwrapped.netlify.app) (Hacker News, 2026-12-11 15:19): 
+- [Muscle.fyi – a 3D atlas of muscles and the exercises that work them](https://muscle.fyi/) (Hacker News, 2026-12-10 13:10): 
+- [Custom X64-86 Operating System Written from Scratch](https://github.com/adriantips/boltossource) (Hacker News, 2026-12-03 06:51): 
+- [Pippin – Message your agents from any device](https://pippin.chat) (Hacker News, 2026-11-28 18:17): 
+- [Self-hosted Docker image registry. One container, two simple accounts](https://github.com/dellarb/registreasy) (Hacker News, 2026-12-03 04:53): 
+- [Platen Reader, a free and OSS EPUB Reader for iOS and Mac](https://shahidhussain.com/projects/platen-reader/) (Hacker News, 2026-12-02 14:11): 
+- [ZAR – A new archive format with history, deduplication, encryption](https://github.com/brmmm3/zar-rs) (Hacker News, 2026-11-30 16:23): 
+- [ArkType 3.0 – Set-theoretic precompiled TS validator](https://arktype.io/docs/blog/3.0) (Hacker News, 2026-12-03 17:15): 
+- [Web app to practice piano from a MIDI file](https://piano.alexitc.com) (Hacker News, 2026-11-30 12:49): 
+- [Symphony – sandboxed coding agents you manage like tickets](https://symphony.stavros.io) (Hacker News, 2026-11-30 13:12): 
+- [NearAuth – Your phone being next to your laptop is the second factor](https://nearauth.ai/continuous-authentication) (Hacker News, 2026-12-09 21:57): 
+- [AI tools that run in browser via WebGPU with no uploads](https://offlaneai.com/) (Hacker News, 2026-12-04 20:58): 
+- [Fuck it – how I surrendered my privacy to agents](https://dthree.github.io/posts/surrendered-my-privacy-to-agents/) (Hacker News, 2026-12-03 14:56): 
+- [Meta – Multi-repo workspaces and parallel Git worktree sets in Rust](https://github.com/gitkb/meta) (Hacker News, 2026-12-03 15:07): 
+- [Canaryfile. Post-quantum E2EE file sending](https://canaryfile.com) (Hacker News, 2026-12-10 00:56): 
+- [Rootbar – A bar above the macOS Dock that sorts windows by project](https://rootbar.app/) (Hacker News, 2026-12-06 14:23): 
+- [Opsh – A terminal AI assistant for Linux servers over SSH](https://opsh.dev/) (Hacker News, 2026-12-06 17:20): 
+- [Onlook (YC W25) – An open-source developer tool for designers](https://github.com/onlook-dev/onlook/) (Hacker News, 2026-11-19 16:34): 
+- [Versine (YC F26) – MCP to send and receive money](https://news.ycombinator.com/item?id=50634426) (Hacker News, 2026-11-24 20:44): 
+- [StarSling (YC P25) – Self-improving CI for agent-volume repos](https://news.ycombinator.com/item?id=50536468) (Hacker News, 2026-11-17 19:01): 
+- [Maritime (YC F26) – A managed cloud for production AI agents](https://news.ycombinator.com/item?id=50549188) (Hacker News, 2026-11-18 17:26): 
+- [Axonnic (YC F26) – Sleeves that track fingers and estimate force](https://news.ycombinator.com/item?id=50522776) (Hacker News, 2026-11-16 20:29): 
+- [Keeping faces and features consistent across 24 AI-driven comic pages](https://joonoo.art/create-comic) (Hacker News, 2026-11-24 17:53): 
+- [harness-hub/harness-leaderboard](https://huggingface.co/spaces/harness-hub/harness-leaderboard) (HF Spaces, 2026-10-15 06:00): Trending AI app on Hugging Face Spaces · docker
+- [hf-Asdqqq/wan2-2-i2v-v3](https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3) (HF Spaces, 2026-08-04 01:34): Trending AI app on Hugging Face Spaces · gradio
+- [baidu/Unlimited-SVG](https://huggingface.co/spaces/baidu/Unlimited-SVG) (HF Spaces, 2026-11-30 12:44): Trending AI app on Hugging Face Spaces · gradio
+- [kandinskylab/Kandinsky-ImageSR-2.0-Demo](https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo) (HF Spaces, 2026-11-25 12:32): Trending AI app on Hugging Face Spaces · gradio
+- [CohereLabs/cohere-transcribe-2.0](https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0) (HF Spaces, 2026-12-03 15:54): Trending AI app on Hugging Face Spaces · gradio
+- [hugging-apps/bfs-best-face-swap](https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap) (HF Spaces, 2026-09-27 18:26): Trending AI app on Hugging Face Spaces · gradio
+- [MiniMaxAI/minimax-h3-image](https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image) (HF Spaces, 2026-11-09 13:26): Trending AI app on Hugging Face Spaces · gradio
+- [amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer](https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer) (HF Spaces, 2026-09-25 09:54): Trending AI app on Hugging Face Spaces · gradio
+- [alesha-pro/moe-blogpost-ru](https://huggingface.co/spaces/alesha-pro/moe-blogpost-ru) (HF Spaces, 2026-12-07 19:06): Trending AI app on Hugging Face Spaces · static
+- [ukisai/swift-qwen4-35b-countdown](https://huggingface.co/spaces/ukisai/swift-qwen4-35b-countdown) (HF Spaces, 2026-12-10 17:44): Trending AI app on Hugging Face Spaces · static
+- [zerogpu-aoti/wan2-2-fp8da-aoti-faster](https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster) (HF Spaces, 2025-07-30 19:03): Trending AI app on Hugging Face Spaces · gradio
+- [ideogram-ai/ideogram-4.6](https://huggingface.co/spaces/ideogram-ai/ideogram-4.6) (HF Spaces, 2026-12-07 18:46): Trending AI app on Hugging Face Spaces · gradio
+- [google/cellgemma](https://huggingface.co/spaces/google/cellgemma) (HF Spaces, 2026-10-30 08:09): Trending AI app on Hugging Face Spaces · gradio
+- [webml-community/Qwen4-WebGPU](https://huggingface.co/spaces/webml-community/Qwen4-WebGPU) (HF Spaces, 2026-12-04 04:51): Trending AI app on Hugging Face Spaces · static
+- [waitinghere/Krea2T-Revamped](https://huggingface.co/spaces/waitinghere/Krea2T-Revamped) (HF Spaces, 2026-10-19 03:38): Trending AI app on Hugging Face Spaces · gradio
+- [Lakonik/pi-H3](https://huggingface.co/spaces/Lakonik/pi-H3) (HF Spaces, 2026-11-09 04:59): Trending AI app on Hugging Face Spaces · gradio
+- [HikariDawn/CodecOPSD-H3-Ref2VA](https://huggingface.co/spaces/HikariDawn/CodecOPSD-H3-Ref2VA) (HF Spaces, 2026-11-23 21:33): Trending AI app on Hugging Face Spaces · gradio
+- [selfit-camera/Omni-Image-Editor](https://huggingface.co/spaces/selfit-camera/Omni-Image-Editor) (HF Spaces, 2025-12-13 03:04): Trending AI app on Hugging Face Spaces · gradio
+- [FrameAI4687/Omni-Video-Factory](https://huggingface.co/spaces/FrameAI4687/Omni-Video-Factory) (HF Spaces, 2026-02-15 06:09): Trending AI app on Hugging Face Spaces · gradio
+- [aet256/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental](https://huggingface.co/spaces/aet256/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental) (HF Spaces, 2026-02-27 11:06): Trending AI app on Hugging Face Spaces · gradio
+- [amisima/Wan_2.2_I2V_Studio](https://huggingface.co/spaces/amisima/Wan_2.2_I2V_Studio) (HF Spaces, 2026-08-19 13:28): Trending AI app on Hugging Face Spaces · gradio
+- [rjwittams/earshot](https://huggingface.co/spaces/rjwittams/earshot) (HF Spaces, 2026-12-08 16:34): Trending AI app on Hugging Face Spaces · static
+- [Daankular/qwen-image-2.1-uncensored-aio-loras](https://huggingface.co/spaces/Daankular/qwen-image-2.1-uncensored-aio-loras) (HF Spaces, 2026-10-01 16:24): Trending AI app on Hugging Face Spaces · gradio
+- [prashant-AI-ML/Wan-2.2-pro-Superb](https://huggingface.co/spaces/prashant-AI-ML/Wan-2.2-pro-Superb) (HF Spaces, 2026-05-20 07:12): Trending AI app on Hugging Face Spaces · gradio
+- [dlouapre/looped-transformers](https://huggingface.co/spaces/dlouapre/looped-transformers) (HF Spaces, 2026-11-25 12:27): Trending AI app on Hugging Face Spaces · docker
+
+## News
+- [Does YC still accept non-AI startups since most of the hype is all about AI?](https://news.ycombinator.com/item?id=50840177) (Hacker News, 2026-12-10 16:14): 
+- [A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit](https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246) (Hacker News, 2026-12-07 03:57): 
+- [At YC Startup School, No One Cares About Anything](https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares) (Hacker News, 2026-11-28 20:09): 
+- [Jeff Dean's startup raises $1.2B](https://www.discoveryloop.com/blog/our-seed-round/) (Hacker News, 2026-12-03 04:29): 
+- [I randomly started caring about coconut water](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html) (Hacker News, 2026-12-01 16:14): 
+- [How tech lost its dream job status](https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct) (Hacker News, 2026-11-30 16:37): 
+- [Tell HN: Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617) (Hacker News, 2026-12-08 08:17): 
+- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) (Hacker News, 2026-12-11 18:57): 
+- [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) (Hacker News, 2026-12-07 18:46): 
+- [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973) (Hacker News, 2026-12-07 17:37): 
+- [MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead](https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/) (Hacker News, 2026-12-11 18:09): 
+- [Michael Levin's "Platonic Space Hypothesis" aims to explain emergent behavior](https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/) (Hacker News, 2026-12-01 18:05): 
+- [Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063) (Hacker News, 2026-11-28 15:55): 
+- [Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad](https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/) (Hacker News, 2026-12-01 13:36): 
+- [Apple honors Warren Buffett on their homepage](https://www.apple.com) (Hacker News, 2026-12-02 17:21): 
+- [Apple tests locking iPhone apps over missed device payments](https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/) (Hacker News, 2026-12-10 10:00): 
+- [Trust no single read: repairing 40-year-old Apple II floppies by majority vote](https://norsewanderer.com/blog/BlogDSK7.html) (Hacker News, 2026-12-05 22:10): 
+- [With the New Apple Watch, Everyone Will Record All of the Time](https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/) (Hacker News, 2026-12-02 14:23): 
+- [Banned from Google?](https://bannedfromgoogle.com/) (Hacker News, 2026-11-29 23:02): 
+- [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems) (Hacker News, 2026-12-05 06:44): 
+- [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv) (Hacker News, 2026-12-04 15:44): 
+- [Google account banned due to Gemini usage?](https://twitter.com/complex_maths/status/2126864616538165581) (Hacker News, 2026-11-29 14:01): 
+- [A Statement from Cryptography Researchers](https://cryptography-letter.ai) (Hacker News, 2026-12-11 13:13): 
+- [Portable Markdown – A PDF Alternative](https://portablemarkdown.com) (Hacker News, 2026-12-11 21:32): 
+- [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/) (Hacker News, 2026-12-11 18:53): 
+- [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator) (Hacker News, 2026-12-11 21:40): 
+- [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0) (Hacker News, 2026-12-11 23:10): 
+- [Radius](https://earendil.com/posts/radius/) (Hacker News, 2026-12-11 14:57): 
+- [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world) (Hacker News, 2026-12-12 01:09): 
+- [Don McLean has died](https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa) (Hacker News, 2026-12-11 09:42): 
+- [Crush v1.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0) (Hacker News, 2026-12-11 18:05): 
+- [Lean is cool, but have you heard of Dafny?](https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny) (Hacker News, 2026-12-11 17:42): 
+- [A kind thing more people should do](https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/) (Hacker News, 2026-12-11 21:23): 
+- [Hundreds of papers report randomly generated numbers as data](https://blacklight.science/posts/papers-report-rng-data) (Lobsters, 2026-12-11 17:37): science
+- [Zellij: Our position on Rex and Superlogical](https://zellij.dev/news/rex-closed-source) (Lobsters, 2026-12-11 20:55): culture
+- [Sony's Camera BootROM Backdoor](https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html) (Lobsters, 2026-12-11 10:46): reversing, security
+- [1.111B Class .xyz domains](https://gowtham.dev/blog/1-111-class.html) (Lobsters, 2026-12-11 02:36): networking, web
+- [Servo 0.9.0 (or November in Servo)](https://servo.org/blog/2026/12/11/servo-0.9.0-release/) (Lobsters, 2026-12-11 05:58): browsers, release, rust
+- [Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond](https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/) (Lobsters, 2026-12-12 03:20): hardware, web
+- [An Agreement with André, and What's Next](https://rubycentral.org/news/an-agreement-and-whats-next/) (Lobsters, 2026-12-11 18:09): ruby
+- [Why write engineering blog posts?](https://writethatblog.substack.com/p/why-write-engineering-blog-posts) (Lobsters, 2026-12-11 07:12): practices
+- [Inko 0.22.0 released](https://inko-lang.org/news/inko-0-22-0-released/) (Lobsters, 2026-12-11 08:35): plt, release
+- [A Statement from Cryptography Researchers](https://cryptography-letter.ai/) (Lobsters, 2026-12-11 11:05): ai, cryptography
+- [L4 In Small Pieces](https://tk.inc/blog/l4-in-small-pieces/) (Lobsters, 2026-12-11 20:02): osdev
+- [A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm](https://eprint.iacr.org/2026/3187) (Lobsters, 2026-12-11 18:24): cryptography
+- [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/) (Lobsters, 2026-12-10 19:32): formalmethods
+- [A 10x faster Hebrew Date algorithm](https://www.benjoffe.com/fast-hebrew-date) (Lobsters, 2026-12-10 15:14): c++, performance
+- [Finding bugs in DuckDB with property-based testing](https://wyounas.github.io/2026/10/26/finding-bugs-in-duckdb-with-property-based-testing/) (Lobsters, 2026-12-11 18:27): debugging
+- [RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards](https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/) (Lobsters, 2026-12-11 13:32): assembly
+- [GitLab Pushes a Prompt Injection to Every Instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) (Lobsters, 2026-12-10 22:04): security
+- [What are you doing this weekend?](https://lobste.rs/s/ckfnrp) (Lobsters, 2026-12-11 03:42): ask, programming
+- [From MLIR Primitives to LLVM Commit Access](https://thecloudlet.github.io/technical/compiler/from-mlir-primitives-to-llvm-commit-access/) (Lobsters, 2026-12-12 00:14): compilers, practices
+- [Austin, TX Lobsters meetup?](https://lobste.rs/s/wd9tvg) (Lobsters, 2026-12-11 01:02): event
+- [Virtual Memory in Practice](https://www.gingerbill.org/article/2026/12/11/memory-allocation-strategies-008/) (Lobsters, 2026-12-12 03:02): performance, programming
+- [God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/) (Lobsters, 2026-12-10 13:51): security
+- [VAGUE Desktop Project](https://vague-desktop.org/) (Lobsters, 2026-12-10 15:43): unix
+- [DEV Wrapped 2026: A Little Year-End Surprise for Our Community ❤️](https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la) (DEV, 2026-12-06 13:50): 🎉 Try DEV Wrapped 2026: DEV Wrapped 2026   TL;DR  I built DEV Wrapped 2026, a little year-end recap...
+- [You don't have to want to be a developer to build something anymore 🛠️](https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac) (DEV, 2026-12-10 12:21): Hi friends!   A few weeks ago, I shared that the podcast I learned to code with is back. That I used...
+- [Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)](https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1) (DEV, 2026-12-08 06:24): Last week I went to a tech meetup in London. You know the type. Free pizza, lanyards, a talk you half...
+- [DEVengers Pushing to the Theoretical Limits with Exclusive Early Access Organization Features on DEV!](https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55) (DEV, 2026-12-07 15:10): Hello everyone!  Some of you may already seen the message of the status of our...
+- [TypeScript Is Not Your Friend: The Illusion of Safety](https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58) (DEV, 2026-12-11 07:08): Is TypeScript really a reliable tool that will protect us from all the evil in the universe? Let's...
+- [Every Experiment Led Me Here](https://dev.to/devengers/every-experiment-led-me-here-54mg) (DEV, 2026-12-09 13:30): Hey DEV community!   My name is Julien.   I post here regularly, sharing my latest experiments and...
+- [Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.](https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj) (DEV, 2026-12-06 18:28): Nobody wanted to ban it. Nobody trusted it as written.   TL;DR: I ran a free simulation on BULX, a...
+- [I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You](https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn) (DEV, 2026-12-05 12:22): Yo Developers!!  So, a few days ago, I was thinking about building something using AI.  I didn't want...
+- [More Tests, Less Confidence: Unit Testing in the AI Age](https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp) (DEV, 2026-12-10 08:02): Recently, I've seen a few posts about unit testing in the AI age, and I've also spoken with several...
+- [The 36 Stratagems: Beyond the Final Page](https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0) (DEV, 2026-12-10 09:36): The 36 Stratagems: Beyond the Final Page   An invitation from The Third Cup to readers who...
+- [Congrats to the Presage SmartSpectra SDK Challenge Winners!](https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b) (DEV, 2026-12-10 19:42): We are excited to announce the winners of the Presage SmartSpectra SDK Challenge!  We asked you to...
+- [The latent heat of developer tools](https://blog.mlh.com/the-latent-heat-of-developer-tools-529b) (DEV, 2026-12-07 14:11): Switching out parts in your developer stack can be expensive. Sure, agentic coding makes it faster...
+- [You're a real Technical Writer only if...](https://dev.to/klaudiagrz/youre-a-real-technical-writer-only-if-3m5k) (DEV, 2026-12-10 10:48): Recently I've been writing about quite serious topics, and I felt like writing something lighter for...
+- [Necoz Has 53 Cats and Still No House!! 🐈💥](https://dev.to/necoz/necoz-has-53-cats-and-still-no-house-2j8b) (DEV, 2026-12-06 12:30): Hoi hoi! 😸  It's Sinterklaas season here in the Netherlands! 🎅🎁  Apparently, Sinterklaas brought us...
+- [🐾 DEV Pet Corner #9: Show Us Your Pets!](https://dev.to/hemapriya_kanagala/dev-pet-corner-9-show-us-your-pets-pn9) (DEV, 2026-12-06 18:19): TL;DR  DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...
+- [The Third Cup: Our Stories, So Far](https://dev.to/thethirdcup/the-third-cup-our-stories-so-far-4nfi) (DEV, 2026-12-09 03:01): A little look back at the people who stopped by, the stories they shared, and the seats still...
+- [Cozy Bytes 🍺 | Rust::How Long Can I Borrow Your Cat? 🐈🦀](https://dev.to/necoz/cozy-bytes-rusthow-long-can-i-borrow-your-cat-405i) (DEV, 2026-12-09 15:24): Hoi hoi! 😸  Let's learn another tiny bit of Rust! 🍻  Last time, we learned who owns the cat and how...
+- [Who Tests the Tests? Building an Open Source Test Quality Analyzer](https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4) (DEV, 2026-12-07 20:52): Nowadays there are a lot of tools to help teams check the quality of the code they are building, and...
+- [Losing a Hackathon Is Cheap: Study the Winners](https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig) (DEV, 2026-12-11 08:58): On December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let's just...
+- [Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session](https://dev.to/gde/reuse-recreate-or-clone-give-each-browser-ai-task-the-right-session-5a5k) (DEV, 2026-12-07 14:55): Two event briefs pass through the same browser AI feature. The first mentions a venue and date. The...
+- [React 19 use(): Why 103 Fetch Requests Never Left Suspense](https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1) (DEV, 2026-12-09 15:39): I wrapped a fetch() in use(), added a nice skeleton fallback, and opened the page.  The skeleton...
+- [I'm officially a WordPress Plugin Developer 🎉🐞](https://dev.to/necoz/im-officially-a-wordpress-plugin-developer-pk8) (DEV, 2026-12-09 21:11): After two blocked accounts, BeeLadybug is finally live on WordPress.org, and I got my Plugin Developer badge 🐝
+- [I'm 13 and I'm building my first C++ app 🥹](https://dev.to/akhourianmolkumar/im-13-and-im-building-my-first-c-app-1pp3) (DEV, 2026-12-10 10:39): Hi everyone!! 👋  I'm Anmol Akhouri, I'm 13 years old, and today I want to tell you something that is...
+- [Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D < N * C Law, and Keeping Agent Guardrails Fresh After Compaction](https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4) (DEV, 2026-12-05 18:13): Answering the toughest engineering questions from Part 5: why prose rules still lose 9.87% of the time, the D < N * C crossover law for deterministic locks, garbage-collecting stale scars with Turn-2 
+- [How I Keep Going After Rejection | Coffee with Debbie #3](https://dev.to/debs_obrien/how-i-keep-going-after-rejection-coffee-with-debbie-3-6pi) (DEV, 2026-12-09 21:53): Episode 3 of my show: another rejection, why I think hiring is all about people right now, and what helps me keep going.
+- [What Actually Determines AI Agent Runtime](https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8) (DEV, 2026-12-09 09:06): "Hey, how long will it take you to audit twenty open source repositories against the PR history on...
+- [The Third Cup: 30 Seconds to Write, 3 Hours to Debug](https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om) (DEV, 2026-12-08 10:07): Everyone says anyone can code now. Nobody talks about what happens 20 minutes later, when the app...
+- [I built a Necoz-inspired website to see who doesn't follow you back on GitHub 🙈🙉](https://dev.to/necoz/i-built-a-necoz-inspired-website-to-see-who-doesnt-follow-you-back-on-github-570g) (DEV, 2026-12-07 12:10): I like the "connections" system used by LinkedIn way better than the "follow" system used by GitHub....
+- [The Flower Hair-Clip Hotfix: A 6:30 AM Bus Ride Lesson in Problem Solving](https://dev.to/thethirdcup/the-flower-hair-clip-hotfix-a-630-am-bus-ride-lesson-in-problem-solving-41lg) (DEV, 2026-12-06 04:53): Semester 7 just wrapped up, and it got me thinking back to some commute lore from Phase 1—about three...
+- [The Startup Café, Part 3: 17 More Chairs at the Table ☕](https://dev.to/startupcafe/the-startup-cafe-part-3-17-more-chairs-at-the-table-3fp2) (DEV, 2026-12-07 09:58): 📌 Quick note: DEV only lets a post mention 10 people. So 10 of you are tagged with an @, and the...
+- [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/) (Hacker News, 2026-12-12 06:09): 
+- [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/) (Hacker News, 2026-12-12 05:16): 
+- [TensorFlow Enters Maintenance Mode](https://developers.googleblog.com/whats-new-in-tensorflow-222/) (Hacker News, 2026-12-11 23:26): 
+- [Critical Vulnerability Chain in TeamViewer Clients](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/) (Hacker News, 2026-12-07 11:35): 
+- [The vulnerability flood is 40 years of technical debt [pdf]](https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf) (Hacker News, 2026-12-10 19:17): 
+- [Can we stop with the vulnerability fear, uncertainty and doubt, please](https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/) (Hacker News, 2026-12-02 00:52): 
+- [Unpatched Critical Vulnerabilities in Orjson](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/) (Hacker News, 2026-12-10 12:32): 
+- [US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud) (Hacker News, 2026-11-30 15:52): 
+- [AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment](https://journals.sagepub.com/doi/10.1177/10949968261487442) (Hacker News, 2026-12-05 14:23): 
+- [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html) (Hacker News, 2026-12-05 19:12): 
+- [Ty 1.0: Fast Python type checker and language server](https://astral.sh/blog/ty-1.0) (Hacker News, 2026-12-01 16:55): 
+- [CellGemma – Model built to help accelerate discovery of new cancer therapies](https://deepmind.google/models/gemma/cellgemma/) (Hacker News, 2026-12-02 08:41): 
+- [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/) (Hacker News, 2026-12-08 01:32): 
+- [Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/) (Hacker News, 2026-12-09 20:34): 
+- [A Wave of Data Leaks in Japan Comes from a Single Marketing Tool](https://unseen-japan.com/karte-data-leak-japan-banks/) (Hacker News, 2026-12-06 22:59): 
+- [Leaked Rosstat data reveals 500k Russian war dead](https://en.zona.media/article/2026/11/23/rosstat_leaked) (Hacker News, 2026-11-28 22:36): 
+- [Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)](https://www.fortiguard.com/psirt/FG-IR-26-290) (Hacker News, 2026-12-10 01:10): 
+- [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW) (Hacker News, 2026-12-10 00:10): 
+- [Looks like the intelligence explosion will happen in 2027 after all](https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion) (Hacker News, 2026-12-09 13:08): 
+- [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/) (Hacker News, 2026-12-06 04:03): 
+- [Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel](https://www.bbc.com/news/articles/cvj6lg1nk2p2o) (Hacker News, 2026-12-10 20:38): 
+- [GameStop exits its entire Bitcoin position at below purchase price](https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price) (Hacker News, 2026-12-09 00:32): 
+- [Tesla and SpaceX end talks over merger](https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2) (Hacker News, 2026-12-07 12:12): 
+- [Tesla, SpaceX Call Off Merger Talks](https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV) (Hacker News, 2026-12-07 12:18): 
+- [Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)](https://wasmdroid.dev/) (Hacker News, 2026-12-07 09:06): 
+- [Vevo Is Ending Operations, but the Music Videos Will Remain](https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/) (Hacker News, 2026-12-09 01:34): 
+- [The EU is sneaking Chat Control through the backdoor](https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance) (Hacker News, 2026-12-08 16:59): 
+- [LibreOffice downloads and donations surge as Europe grows wary of US tech](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394) (Hacker News, 2026-12-09 19:55): 
+- [Generic drug names come from two women in Chicago (2019)](https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html) (Hacker News, 2026-12-09 12:09): 
+- [Building a networking switch ASIC chip](https://essenceia.github.io/projects/expresso/) (Hacker News, 2026-12-09 03:59): 
+- [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html) (Hacker News, 2026-12-09 06:28): 
+- [France bill would jail Monero and crypto-mixer users for five years](https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s) (Hacker News, 2026-12-09 18:48): 
+- [Private equity is making pet care worse, vets and owners say](https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care) (Hacker News, 2026-12-10 18:25): 
+- [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) (Hacker News, 2026-12-07 21:06): 
+- [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/) (Hacker News, 2026-12-09 21:29): 
+- [21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/) (Hacker News, 2026-12-07 21:20): 
+- [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal) (Hacker News, 2026-12-09 03:30): 
+- [Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded](https://thanosapollo.org/posts/romacs-intro/) (Hacker News, 2026-12-09 14:48): 
+- [Why not rewrite ESLint in Rust?](https://github.com/eslint/eslint/discussions/21626) (Hacker News, 2026-12-05 13:19): 
+- [Write Human Feedback to an MLflow Trace from TypeScript and Read It Back](https://dev.to/gde/write-human-feedback-to-an-mlflow-trace-from-typescript-and-read-it-back-4696) (DEV, 2026-12-09 14:57): I installed the TypeScript SDK, opened the MLflow example, and checked the method I wanted to...
+- [Keep Concurrent AI Requests Separate in NestJS with AsyncLocalStorage](https://dev.to/gde/keep-concurrent-ai-requests-separate-in-nestjs-with-asynclocalstorage-39lj) (DEV, 2026-12-05 14:54): Two users start agent work at the same time. One closes the connection. The other request continues....
+- [Why my developer agent never runs tests, and the rules that keep it on task](https://dev.to/shubham399/why-my-developer-agent-never-runs-tests-and-the-rules-that-keep-it-on-task-4odg) (DEV, 2026-12-09 01:44): The developer agent never runs the tests. It builds the whole ticket, checks its diff for stubs, hands the change to QA, and stops with BLOCKED after the same…
+- [Do Hackathons Still Make Sense in the AI Era?](https://dev.to/yonka/do-hackathons-still-make-sense-in-the-ai-era-4pba) (DEV, 2026-12-08 13:11): A reflection on how AI is changing hackathons, what competitions should reward, and whether their...
+- [What's the One Thing You Never Let AI Touch in Your Codebase?](https://dev.to/harsh2644/whats-the-one-thing-you-never-let-ai-touch-in-your-codebase-ken) (DEV, 2026-12-08 12:07): Let's play a game. 🎮 Imagine your AI assistant has full access to your repo. It's fast, it's...
+- [Let Local Models Do the Heavy Lifting, Keep Claude for the Thinking: 70 Measured Sessions](https://dev.to/jeethendra_kumar_d59245b5/let-local-models-do-the-heavy-lifting-keep-claude-for-the-thinking-70-measured-sessions-578h) (DEV, 2026-12-08 03:53): Hybrid Assist hands big reads and long drafts to local models while Claude reviews. 70 measured sessions: what failed, what fixed it.
+- [I Just Wanted to Experiment With AI... But Somehow Ended Up Releasing NinjaDuel V2💀 (Part 2)](https://dev.to/necoz/i-just-wanted-to-experiment-with-ai-but-somehow-ended-up-releasing-ninjaduel-v2-part-2-mn3) (DEV, 2026-12-07 13:05): So... remember that little ninja game I made as an experiment?  Yeah, THAT one.  If you haven't read...
+- [What to do when users create multiple accounts to abuse your AI](https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2) (DEV, 2026-11-30 18:12): Someone made six Google accounts to keep playing my AI game for free. Catching them took me deep into what your browser tells any website about you, without asking.
+- [AI Avatar v28 (Security Support, Voxel Avatar)🛡️](https://dev.to/webdeveloperhyper/ai-avatar-v28-security-support-voxel-avatar-2i5i) (DEV, 2026-11-16 04:34): Intro   AI Avatar is a free app where your VRoid (VRM) avatar cheers you with all its...
+- [I Know It's You, But I Can't Prove It](https://dev.to/codingwithjiro/i-know-its-you-but-i-cant-prove-it-39i2) (DEV, 2026-11-25 12:24): Imagine you have a list of usernames and passwords. Then a user logs in to your web application. You...
+- [One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight](https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj) (DEV, 2026-12-01 16:30): Why standard request-based rate limiting fails for LLM endpoints, how a 10-request test exposed the gap, and a 4-step defense to cap your AI costs.
+- [Can a plain table hijack an AI agent?](https://dev.to/edbrdi/can-a-plain-table-hijack-an-ai-agent-2pde) (DEV, 2026-11-19 09:20): Repo: every case in this article is in agent-redteam...
+- [JWT Says ‘Admin’. Should Your API Believe It?](https://dev.to/hadil/jwt-says-admin-should-your-api-believe-it-4m4m) (DEV, 2026-11-25 09:53): A JWT authorization check can look simple: your API receives a JSON Web Token, reads the user's roles...
+- [What if a zombie apocalypse started? (a 13-year-old's guide)](https://dev.to/akhourianmolkumar/what-if-a-zombie-apocalypse-started-a-13-year-olds-guide-305i) (DEV, 2026-12-11 10:42): Hi everyone, it's me, the 13-year-old who should be doing homework but is instead planning for the...
+- [I Provisioned My Keycloak Infrastructure With Terraform. Here’s What I’d Automate](https://dev.to/hadil/i-provisioned-my-keycloak-infrastructure-with-terraform-heres-what-id-automate-57oa) (DEV, 2026-12-02 09:34): Keycloak Terraform automation gives teams a way to manage identity infrastructure through...
+- [Can Your Agent Review Your Cloud Architecture?](https://dev.to/aws/can-your-agent-review-your-cloud-architecture-4coh) (DEV, 2026-11-25 20:32): A Well-Architected review used to be a multi-day effort when I was a solutions architect. The Agent Toolkit for AWS ships a real Well-Architected skill that reads your code, pulls the live framework f
+- [Should you split your agent's brain from its hands?](https://dev.to/googlecloud/should-you-split-your-agents-brain-from-its-hands-293d) (DEV, 2026-11-30 13:26): Treat each agent as its own suspendable machine, or run its brain as a web service driving remote sandboxes. A guide to the trade-offs around guardrails, idle time, and state.
+
+## Deals
+- [GitHub Student Developer Package](https://education.github.com/pack) (Curated, 2026-10-12): The students are certified free of charge and receive dozens of development tools and clouds (domain names, cloud hosts, IDE, etc.).
+- [Cloudflare Workers free of charge](https://workers.cloudflare.com/) (Curated, 2026-10-12): 100,000 requests per day for deployment of edge functions, stationary stations and KV, starting with independent developers.
+- [Oracle Claude Allways Free](https://www.oracle.com/cloud/free/) (Curated, 2026-10-12): Permanent free ARM cloud hosts and storage lines suitable for running small services and reptiles.
+- [Google Cloud Free Trial and Free Level](https://cloud.google.com/free) (Curated, 2026-10-12): The new users offered a trial grant and a long-term free layer of products.
+- [AWS Free Tier](https://aws.amazon.com/free/) (Curated, 2026-10-12): The new account is free of charge and on a trial basis, covering calculations, storage, databases.
+- [AWS Activate Entrepreneurship Support](https://aws.amazon.com/activate/) (Curated, 2026-10-12): Creative companies can apply for AWS cloud scale and technical support.
+- [Google for Startups Cloud Programme](https://cloud.google.com/startup) (Curated, 2026-10-12): The original company applied for the Google Cloud level, which is higher for AI.
+- [Microsoft for Startups](https://www.microsoft.com/en-us/startups) (Curated, 2026-10-12): Initial corporate support schemes, including the Azure scale and development tools.
+- [Free-for.dev list of free services](https://free-for.dev/) (Curated, 2026-10-12): Developmentists provide free-of-charge community-based services, organized by category.
+- [Jetbrains Education Free Authorization](https://www.jetbrains.com/community/education/) (Curated, 2026-10-12): Students and teachers have free access to the Jetbrains IDE.
+- [Notion for Startups](https://www.notion.com/startups) (Curated, 2026-10-12): Eligible start-up teams can apply for a notion payment scheme discount.
+- [Supabase Free Scheme](https://supabase.com/pricing) (Curated, 2026-10-12): Postgres + Authentication + Storage Free Layer, MVP backend sufficient.
+- [Vercel Hobby Free Scheme](https://vercel.com/pricing) (Curated, 2026-10-12): The individual project hosts the frontend and Serverless functions free of charge, with a global CDN.
+- [Netlifty, free set.](https://www.netlify.com/pricing/) (Curated, 2026-10-12): Static stations and functions are hosted free of charge and forms and deployment previews are open.
+- [Fly.io free of charge](https://fly.io/docs/about/pricing/) (Curated, 2026-10-12): Small packaging applications can be deployed at low cost to multiple regions worldwide.
+- [Render Free Examples](https://render.com/pricing) (Curated, 2026-10-12): Web services, Postgress and static stations provide a free layer for Demo.
+- [Neon Servers Postgres Free Level](https://neon.tech/pricing) (Curated, 2026-10-12): The branch database is supported on a free-of-charge basis by Postgress.
+- [Hugging Faces](https://huggingface.co/spaces) (Curated, 2026-10-12): Free hosting of AI Demo (Gradio/Streamlit), good community exposure.
+- [Google AI Studio Free API](https://aistudio.google.com/) (Curated, 2026-10-12): The Gemini model provides a free call line and is easy to make.
+- [Groq Free API](https://console.groq.com/) (Curated, 2026-10-12): Super-fast reasoning open source model API, free call level.
+- [OpenRouter Free Model](https://openrouter.ai/models) (Curated, 2026-10-12): An API polymer multi-model, some of which can be called free of charge.
+- [Cloudflare R2 Free of charge](https://developers.cloudflare.com/r2/pricing/) (Curated, 2026-10-12): The object is stored free of charge and without terminal traffic charges for 10 GB per month.
+- [GitHub Copilot Student/Open Source Free](https://github.com/features/copilot) (Curated, 2026-10-12): Copilot is free of charge to students and hot open source defenders.
+- [Figma Education Programme](https://www.figma.com/education/) (Curated, 2026-10-12): Students and educators have free access to the Figma professional version.
+- [Canva Education and the public good](https://www.canva.com/education/) (Curated, 2026-10-12): The Canva Advanced Edition is free of charge in educational and non-profit institutions.
+- [Resend Free Mail Line](https://resend.com/pricing) (Curated, 2026-10-12): Developer friendly mail API, 3000 free of charge per month.
+- [PostHog Free Level](https://posthog.com/pricing) (Curated, 2026-10-12): Product analysis, video recording and functional switches, with a large number of free events per month.
+- [Setry Developer Free Scheme](https://sentry.io/pricing/) (Curated, 2026-10-12): There is a free level of error monitoring, and single-person projects are sufficient.
+- [Notion Education Plus Free](https://www.notion.com/product/notion-for-education) (Curated, 2026-10-12): Notion Plus is free of charge if you register in school mailboxes.
+- [Cloudflare for Startups up to $250,000.](https://www.cloudflare.com/forstartups/) (Curated, 2026-10-12): Claudflare scale and business functional support for start-up companies.
+- [Cloudflare Pages Free static hosting](https://pages.cloudflare.com/) (Curated, 2026-10-12): Unlimited static requests and bandwidth, 500 times a month, suitable for independent stations.
+- [Cloudflare D1 Free SQLite Database](https://developers.cloudflare.com/d1/platform/pricing/) (Curated, 2026-10-12): Workers free layer with D1 reading and writing, zero-dimensional database.
+- [Cloudflare Workers AI free of charge every day](https://developers.cloudflare.com/workers-ai/platform/pricing/) (Curated, 2026-10-12): Free of charge, running open source models like Llama, Whisper.
+- [Azure Free Account: $200 + 12 months of free service](https://azure.microsoft.com/en-us/pricing/free-services) (Curated, 2026-10-12): Within 30 days of new registration, the amount of $200 is also provided free of charge on a permanent basis.
+- [Azure for Stuarts 100 dollars off credit card](https://azure.microsoft.com/en-us/free/students) (Curated, 2026-10-12): The student mailbox is certified with an Azure level of $100, without a credit card.
+- [Google for Startups AI tops $350,000](https://cloud.google.com/startup/ai) (Curated, 2026-10-12): AI Inc. can apply for a high Google Club grant and technical support.
+- [NVIDIA Enterprise Development](https://www.nvidia.com/en-us/startups/) (Curated, 2026-10-12): Free admission, GPU cloud discounts, training and investment.
+- [OpenAI developer platform pricing and free floor](https://platform.openai.com/docs/pricing) (Curated, 2026-10-12): Partial model participation in data sharing is free of charge token per day at a volume fee.
+- [We're on our way.](https://www.anthropic.com/startups) (Curated, 2026-10-12): Claude API.
+- [Medium La Plateforme Free Experiment Level](https://console.mistral.ai/) (Curated, 2026-10-12): Registration is free to test the Mistral model API.
+- [Cerebras Access Free API](https://cloud.cerebras.ai/) (Curated, 2026-10-12): Super-high-speed reasoning, development floor free of charge token daily level.
+- [Together AI New User Level](https://www.together.ai/pricing) (Curated, 2026-10-12): Registered experience scale with hundreds of open source models.
+- [Sambanova Cloud Free reasoning](https://cloud.sambanova.ai/) (Curated, 2026-10-12): Large models such as Llama and DeepSeek are available on the free floor.
+- [GitHub Models Free of charge](https://github.com/marketplace?type=models) (Curated, 2026-10-12): Models such as GPT, Llama and Phi are tested free of charge in GitHub.
+- [GitHub Copilot Free](https://github.com/features/copilot/plans) (Curated, 2026-10-12): Individuals are free of charge for 2000 completions and 50 chats per month.
+- [Gemini Code Assist is a free individual.](https://codeassist.google/) (Curated, 2026-10-12): Individual developers use it free of charge, with high monthly code completion.
+- [Google Colab Free GPU](https://colab.research.google.com/) (Curated, 2026-10-12): Browser runs Jupyter, free T4 GPU (sometimes limited).
+- [Kaggle Notes 30 hours a week GPU](https://www.kaggle.com/code) (Curated, 2026-10-12): Free GPU/TPU quota, suitable for training and fine-tuning small models.
+- [Lightning AI free GPU hours per month](https://lightning.ai/pricing) (Curated, 2026-10-12): The cloud, Studio, gives a free calculator amount per month.
+- [Modal, $30 a month for free.](https://modal.com/pricing) (Curated, 2026-10-12): Serverless GPU platform, introduction plan, monthly grant.
+- [Replicate model hosting fee per second](https://replicate.com/pricing) (Curated, 2026-10-12): Thousands of open source models are coded and some of them are tested free of charge.
+- [Firebase Spark Free Scheme](https://firebase.google.com/pricing) (Curated, 2026-10-12): Certification, Firestore and trusteeship are free of charge.
+- [Appwrite Cloud Free Scheme](https://appwrite.io/pricing) (Curated, 2026-10-12): Open source BaaS 3/ free-of-charge database, authentication, storage.
+- [Turso Free SQLite Edge Data Library](https://turso.tech/pricing) (Curated, 2026-10-12): The free layer contains hundreds of databases and several GB stores.
+- [MongoDB Atlas Free Cluster M0](https://www.mongodb.com/pricing) (Curated, 2026-10-12): Permanent free 512 MB cluster.
+- [Uplash Redis Free Level](https://upstash.com/pricing) (Curated, 2026-10-12): Servers Redis/Kafka/Type Bank, free of charge on request.
+- [Pinecone Starter Free Vector Library](https://www.pinecone.io/pricing/) (Curated, 2026-10-12): Free Serverles vector index, suitable for the RAG prototype.
+- [Qdrant Cloud free 1GB cluster](https://qdrant.tech/pricing/) (Curated, 2026-10-12): Permanent free vector database cluster.
+- [Clerk free of charge, 10,000-month certification.](https://clerk.com/pricing) (Curated, 2026-10-12): Log in to a registered component, free of charge, 10,000 months of work.
+- [Railway trial level](https://railway.com/pricing) (Curated, 2026-10-12): One key deploys backends and databases, and new users offer a trial scale.
+- [Koyeb Free Examples](https://www.koyeb.com/pricing) (Curated, 2026-10-12): Free floors can deploy a Web service with Postgres.
+- [Deno Deploy Free Level](https://deno.com/deploy/pricing) (Curated, 2026-10-12): 1 million per month requested edge function hosting.
+- [GitHub Pages Free static station](https://pages.github.com/) (Curated, 2026-10-12): Open warehouse hosts static websites free of charge and supports custom domain names.
+- [Linear Free Scheme + Entrepreneurship Credit](https://linear.app/pricing) (Curated, 2026-10-12): Free schemes are open-ended; a discount is provided by Linear for Startups.
+- [Notion AI pricing and trial](https://www.notion.com/pricing) (Curated, 2026-10-12): lymethally lydiadialydiadialydia lydialy lydia lydia lydia lydia lydia lydia lydia dia lydia lydia lydia lydia lydia lydia lydia lydia lydia lydia lydia lydia lydia lydia lydia lydia lydia lydia lydia lydia lydia lydia lydia lydia lydia lydia lydia lydia lyd lyd lyd lyd lylydia lydia lylyd lyd lyd lyd ly lyd lyd ly ly ly ly ly ly ly ly ly lylylyd lylyd lyd lyd lyd ly ly ly lyd ly ly ly lylylyd lyd ly lyd lyd lyly lyly ly lyly ly ly ly ly ly ly
+- [Figma Free Starter Scheme](https://www.figma.com/pricing/) (Curated, 2026-10-12): 3 design documents free of charge for individuals, and no student education editions.
+- [Framer Station Free of charge](https://www.framer.com/pricing) (Curated, 2026-10-12): A free scheme can publish a website with a framer sub-domain name.
+- [Webflow, free entrance.](https://webflow.com/pricing) (Curated, 2026-10-12): Free programs can be set up by webflow.io sub-domain names.
+- [Miro educational edition free of charge](https://miro.com/education-whiteboard/) (Curated, 2026-10-12): The Miro educational edition is free of charge for students and teachers.
+- [Autodesk Education Edition Free](https://www.autodesk.com/education/edu-software/overview) (Curated, 2026-10-12): Students use AutoCAD, Fusion and Maya software free of charge.
+- [Apple, educational benefits](https://www.apple.com/us-edu/store) (Curated, 2026-10-12): Students and teachers buy mac, iPad education.
+- [Microsoft 365 Free of charge for educational editions](https://www.microsoft.com/en-us/education/products/office) (Curated, 2026-10-12): The school mailbox can be used free of charge on the Office page and Teams.
+- [Spotify Premium student Half price.](https://www.spotify.com/us/student/) (Curated, 2026-10-12): Students accredited to a Premium half-price subscription.
+- [Namecheap student free of charge.me domain name](https://nc.me/) (Curated, 2026-10-12): The GitHub student bag is free of charge for one year.me domain name and SSL.
+- [DigitalOcean New Users $200](https://www.digitalocean.com/pricing) (Curated, 2026-10-12): That's all that counts on.
+- [DigitalOcean Hatt Scheme](https://www.digitalocean.com/hatch) (Curated, 2026-10-12): Start-ups can apply for cloud cover and technical support. Affirming the need to improve the quality of their work Globally,
+- [Vultr Free Level and New User Grant](https://www.vultr.com/pricing/) (Curated, 2026-10-12): VPS free floor and event grant.
+- [Hetzner has a higher value than a cloud host.](https://www.hetzner.com/cloud/) (Curated, 2026-10-12): European low price VPS, suitable for running away from SaaS.
+- [Ariane, free trial centre.](https://free.aliyun.com/) (Curated, 2026-10-12): Products such as cloud servers, databases, etc. are tested free of charge.
+- [It's free.](https://cloud.tencent.com/act/free) (Curated, 2026-10-12): Free experience with cloud servers, object storage, etc.
+- [Volcanic engines.](https://www.volcengine.com/product/ark) (Curated, 2026-10-12): New users of large models, such as bean buns, donate free reasoning.
+- [Ali Yun Yin, new user free token](https://bailian.console.aliyun.com/) (Curated, 2026-10-12): Free of charge for new users of models such as Tun Chi.
+- [DeepSeek Open Platform](https://platform.deepseek.com/) (Curated, 2026-10-12): Low-priced high-performance API, wrong-time margin.
+- [BigModel Free Model](https://bigmodel.cn/) (Curated, 2026-10-12): GLM Flash Model API calls free of charge.
+- [SiliconFlow SiliconFlow flow free model](https://siliconflow.cn/) (Curated, 2026-10-12): Multi-open source model API permanently calls free of charge.
+- [Stripe Atlas partner discount](https://stripe.com/atlas/partners) (Curated, 2026-10-12): The registered company receives discounts and amounts for cooperative services.
+- [Brex entrepreneurship benefits](https://www.brex.com/startups) (Curated, 2026-10-12): Co-operative SaaS discount packages for start-up companies.
+- [Mercury Enterprise Perks](https://mercury.com/perks) (Curated, 2026-10-12): Mercury bank users receive many SaaS concessions.
+- [Secret Entrepreneurship SaaS Preferential Pool](https://www.joinsecret.com/) (Curated, 2026-10-12): Hundreds of SaaS start-up discounts.
+- [AppSumo software buyout for life](https://appsumo.com/) (Curated, 2026-10-12): The SaaS Life Mandate (LTD) is time-limited and low.
+- [Awesome Black Friday / Cyber Monday developer discount](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) (Curated, 2026-10-12): GitHub collates an annual list of developers' software.
+- [Free-for-life list of permanent free services](https://github.com/ripienaar/free-for-dev) (Curated, 2026-10-12): This is the first time I've been able to work with a group of people in the country.
+- [Let's Encrypt Free SSL Certificate](https://letsencrypt.org/) (Curated, 2026-10-12): A free HTTPS certificate.
+- [HackerOne Gap Reward Platform](https://www.hackerone.com/bug-bounty-programs) (Curated, 2026-10-12): Rewards for the submission of loopholes and public rewards for many companies.
+- [Bugcrowd Gap Reward Project](https://bugcrowd.com/programs) (Curated, 2026-10-12): Open list of award items for leaks.
+- [Google Gap Incentive Scheme VRP](https://bughunters.google.com/) (Curated, 2026-10-12): The top hundreds of thousands of dollars are available for reporting loopholes to Google.
+- [Microsoft, the leakage reward plan.](https://www.microsoft.com/en-us/msrc/bounty) (Curated, 2026-10-12): MSRC offers a reward for loopholes in products such as Azure and Copilot.
+- [Apple Security Bounty](https://security.apple.com/bounty/) (Curated, 2026-10-12): The highest incentive for reporting loopholes to Apple was $2 million.
+- [OpenAI Bugcrowd](https://bugcrowd.com/openai) (Curated, 2026-10-12): OpenAI Open Laundromat Project.
+- [Anthropic Responsible Disclosure and Model Gap Reward](https://www.anthropic.com/responsible-disclosure-policy) (Curated, 2026-10-12): Anthropic security breach and escape reward.
+- [hunt AI/ML open-source gap reward](https://huntr.com/) (Curated, 2026-10-12): Pay a reward for an AI/ML open-source project gap.
+- [Immunefi Web3 Leaky Award](https://immunefi.com/) (Curated, 2026-10-12): The reward for the smart contract leak is extremely high.
+- [Snyk free open source security scan](https://snyk.io/plans/) (Curated, 2026-10-12): Free scanning relies on loopholes and code security issues.
+- [GitHub Advanced Security Open Store free of charge](https://github.com/features/security) (Curated, 2026-10-12): CodeQL scans and key scans are free of charge to open warehouses.
+- [Cloudflare Zero Trust 50 free](https://www.cloudflare.com/plans/zero-trust-services/) (Curated, 2026-10-12): Free zero confidence network access and security gateway.
+- [Tailscale Free Personal Scheme](https://tailscale.com/pricing) (Curated, 2026-10-12): A private network of 100 devices is organized free of charge.
+- [Plausible Community Edition](https://plausible.io/self-hosted-web-analytics) (Curated, 2026-10-12): Open-source, privacy-friendly website analysis, free of charge for hosting.
+- [Umami Cloud Free Level](https://umami.is/pricing) (Curated, 2026-10-12): Open source website statistics, clouds free of charge 100,000 events/months.
+- [Mailchimp Free Scheme](https://mailchimp.com/pricing/) (Curated, 2026-10-12): 500 Free mail marketing for contacts.
+- [Brevo 300 free e-mails per day](https://www.brevo.com/pricing/) (Curated, 2026-10-12): Service and marketing mail is free of charge.
+- [Buttondown free Newsletter](https://buttondown.com/pricing) (Curated, 2026-10-12): Within 100 subscribers are free of charge.
+- [Beehiv Free Newsletter](https://www.beehiiv.com/pricing) (Curated, 2026-10-12): Letters are sent free of charge to subscribers.
+- [Lemon Squeezy received no monthly fee.](https://www.lemonsqueezy.com/pricing) (Curated, 2026-10-12): MoR collections on a single basis, starting with the monthly fee.
+- [Polar Open Source Collection Platform](https://polar.sh/) (Curated, 2026-10-12): MoR for developers and subscriptions, low rate.
+- [ElevenLabs free voice level](https://elevenlabs.io/pricing) (Curated, 2026-10-12): Free 10,000 characters per month for AI speech synthesis.
+- [Perplexity Pro co-operates free of charge](https://www.perplexity.ai/pro) (Curated, 2026-10-12): Portexity regularly works with operators, banks, etc. to send Pro.
+- [Cursor Students Free Pro](https://cursor.com/students) (Curated, 2026-10-12): Student accreditation is free of charge for one year.
+- [V0 by Vercel Free Amount](https://v0.app/pricing) (Curated, 2026-10-12): UIs are generated free of charge every month with all applications.
+- [Bolt.new free token](https://bolt.new/pricing) (Curated, 2026-10-12): Free token every day to build a whole stack application with AI.
+- [Loveable Free Scheme](https://lovable.dev/pricing) (Curated, 2026-10-12): A daily free message to generate website applications using AI.
+- [Carnegie Mellon is putting computer science courses on YouTube for free](https://www.cs.cmu.edu/learn/) (Hacker News, 2026-11-16 20:43): 
+- [Free alternative TV network built from the Internet Archive's forgotten videos](https://spelunkr.tv) (Hacker News, 2026-11-23 01:13): 
+- [So all software is free as in money now?](https://matduggan.com/so-all-software-is-free-as-in-money-now/) (Hacker News, 2026-12-07 08:43): 
+- [The end of freelance web development](https://marcarea.com/weblog/2026/11/04/ai-and-me) (Hacker News, 2026-12-02 18:00): 
+- [FreeHand](https://microsoft.github.io/FreeHand/) (Hacker News, 2026-12-05 05:29): 
+- [FreeCAD 26.3 released, moving to three releases a year](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3) (Hacker News, 2026-12-07 03:31): 
+- [BetterSPICE is a free SPICE circuit simulator](https://bspicesim.com/) (Hacker News, 2026-12-05 04:52): 
+- [Proofs for Free](https://elm-lang.org/news/proofs-for-free) (Hacker News, 2026-12-09 18:22): 
+- [Why is Google cutting off Search from AI-free schools? Here are some theories](https://text.npr.org/nx-s1-6029408) (Hacker News, 2026-11-13 15:29): 
+- [Foolscap – a writing app that reads your book and never writes for you](https://foolscap.works/) (Hacker News, 2026-11-19 13:21): 
+- [Alter (YC S25) – Access control for multi-user agents](https://alterauth.com/) (Hacker News, 2026-10-21 06:42): 
+- [Apron Chat Protocol](https://apron.chat/) (Hacker News, 2026-11-12 16:52): 
+- [Guitoro, a virtual guitar you strum with your keyboard](https://guitoro.com/) (Hacker News, 2026-10-13 19:11): 
+- [Tinnitus frequency finder and audio notch tool](https://trynotched.com/find) (Hacker News, 2026-11-18 03:40): 
+- [Rchive – Every drive I've owned since the 90s, searchable in one window](https://www.rchive.computer/) (Hacker News, 2026-11-24 07:03): 
+- [Credit card skimming scripts using WebRTC found on popular shopping sites](https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer) (Hacker News, 2026-11-27 15:40): 
+- [Anthropic assigned highest junk credit rating in June](https://www.ft.com/content/5a310aee-f555-4266-874c-b1b4db20186d) (Hacker News, 2026-10-16 18:11): 
+- [CoreWeave bond yield tops 16% as AI credit stress rises](https://www.cnbc.com/2026/11/06/coreweave-bond-yield-tops-16percent-as-ai-credit-stress-rises.html) (Hacker News, 2026-11-10 03:20): 
+- [Anthropic to receive high 'junk' rating from credit agencies following IPO](https://techcrunch.com/2026/10/30/anthropic-expected-to-receive-high-junk-rating-from-credit-agencies-following-ipo-report-says/) (Hacker News, 2026-10-30 23:08): 
+- [Credit where credit is due](https://thefloatingcontinent.com/blog/credit-is-due/) (Hacker News, 2026-10-16 17:53): 
+- [Brazilian Credit Guarantor Fund Data Breach Affecting PII and Payout Data](https://www.fgc.org.br/comunicado) (Hacker News, 2026-11-05 23:32): 
+- [Subvocal – Talk to your computer without making noise](https://news.ycombinator.com/item?id=50340088) (Hacker News, 2026-11-02 17:16): 
+- [Per Arm's request, this site will be discontinued on 4 December 2026 :(](https://arm.jonpalmisc.com/) (Hacker News, 2026-11-23 19:17): 
+- [Tell HN: Gemini trains on chat history, even for subscribers (personal accounts)](https://news.ycombinator.com/item?id=50363461) (Hacker News, 2026-11-04 10:10): 
+- [A technical vision for the Haskell ecosystem](https://discourse.haskell.org/t/a-technical-vision-for-the-haskell-ecosystem/15078) (Hacker News, 2026-11-13 14:43): 
+- [Iran threatens to attack AI data centers; US residents send facility addresses](https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana) (Hacker News, 2026-12-03 00:23): 
+- [Materia-UI: A Final Fantasy VII UI component library](https://www.materia-ui.com/) (Hacker News, 2026-12-07 14:32): 
+- [The Components of Agent Memory](https://www.anthropic.com/research/components-of-agent-memory) (Hacker News, 2026-11-07 06:39): 
+- [CUI – Native UI components for C](https://yappologistic.github.io/CUI/) (Hacker News, 2026-11-09 19:35): 
+- [DBDelve – Open-Source DB Client Made with Rust and GPUI](https://news.ycombinator.com/item?id=50427934) (Hacker News, 2026-11-09 16:36): 
+- [Many of Amazon’s Black Friday and Cyber Monday “deals” offered no savings](http://groundworkcollaborative.org/news/amazons-decoy-deals-groundwork-investigation-reveals-nearly-1-in-3-black-friday-and-cyber-monday-deals-advertised-by-amazon-offered-no-savings-to-shoppers-nearly-1-in-10-w/) (Hacker News, 2026-11-16 13:39): 
+- [90 Days to Black Friday: Rewriting Shopify's Storefront Renderer in Rust](https://shopify.engineering/rust) (Hacker News, 2026-12-08 15:26): 
+- [15% of Black Friday and Cyber Monday Deals Were Fake](https://pricelasso.com/blog/black-friday-cyber-monday-fake-deals) (Hacker News, 2026-12-01 21:30): 
+- [Hard Drive pricing has gotten bad](https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/) (Hacker News, 2026-11-27 01:13): 
+- [Updates to R2 Pricing in 2027](https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/) (Hacker News, 2026-12-08 15:11): 
+- [Respan (YC W24) – Open-source Rust AI gateway built around plugins](https://news.ycombinator.com/item?id=50167583) (Hacker News, 2026-10-20 15:09): 
+- [Gauge – Open-Source CLI to recursively improve your docs](https://github.com/gauge-sh/gauge-cli) (Hacker News, 2026-11-04 20:31): 
+- [HackerTV – HN's most-recommended Youtube videos as 24/7 TV channels](https://hackertv.org) (Hacker News, 2026-11-03 01:18): 
+- [KetchUp – Open-source SketchUp alternative built with Rust and WebGPU](https://ketchup3d.github.io/app/) (Hacker News, 2026-11-08 22:35): 
+- [Yogurt – Free, private, open-source alternative to Granola](https://github.com/FrigadeHQ/yogurt) (Hacker News, 2026-11-11 15:33): 
+- [OpenComputer – an open source alternative to Devin](https://github.com/diggerhq/opencomputer) (Hacker News, 2026-11-20 20:19): 
+- [Omnara – Open-source alternative to Claude Managed Agents](https://github.com/omnara-ai/omnara) (Hacker News, 2026-10-21 16:44): 
+- [Kairos – Open-source risk and fraud decisioning platform](https://github.com/finic-ai/kairos) (Hacker News, 2026-11-03 21:16): 
+- [Ask HN: Is there is any open source Hacker News alternative?](https://news.ycombinator.com/item?id=50826155) (Hacker News, 2026-12-09 18:07): 
+- [Zigzag, a native Mac browser for people leaving Arc](https://github.com/ZigaoWang/zigzag) (Hacker News, 2026-11-14 13:17): 
+- [Olumino, a Markdown notes and spaced repetition app](https://olumino.app) (Hacker News, 2026-11-26 03:33): 
+- [DDR5 Spot Prices Fall over 7% in 30 Days and DDR4 Drops 11%](https://respawnfirst.com/ddr5-spot-prices-fall-over-7-in-30-days-and-ddr4-drops-11/) (Hacker News, 2026-12-11 15:48): 
+- [Bitcoin drops below $50k on fears AI will crack its encryption](https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html) (Hacker News, 2026-12-04 18:44): 
+- [TrnRT – An open-source LLM inference engine for AWS Trainium](https://github.com/RunanywhereAI/trnrt) (Hacker News, 2026-11-17 16:01): 
+- [An offline desktop companion to help maintain a healthy blink rhythm](https://eyesrhythm.com/) (Hacker News, 2026-11-07 21:47): 
+- [Someone Was Here – Find out who used your Mac while you were away](https://someonewashere.app/) (Hacker News, 2026-11-09 18:50): 
+
+## Ideas
+- [YC Priorities for Startups](https://www.ycombinator.com/rfs) (Curated, 2026-10-12): Y Combinator published a list of entrepreneurial directions for investment, a business-winder.
+- [Exploding Topics](https://explodingtopics.com/) (Curated, 2026-10-12): Tracking the rapidly growing search topics and identifying demand in advance.
+- [Google Trends](https://trends.google.com/) (Curated, 2026-10-12): Free view of keyword heat and regional distribution, validation of ideas and cross-border selection.
+- [Indie Hackers](https://www.indiehackers.com/) (Curated, 2026-10-12): Independent developers open up their communities of income and experience, with a large number of replicable cases.
+- [Starter Story.](https://www.starterstory.com/) (Curated, 2026-10-12): Entrepreneur interview: Disassembly income, customer and toolbox in each case.
+- [It's a daily report.](https://www.producthunt.com/) (Curated, 2026-10-12): New products are published daily to see what is being admired and what can be differentiated.
+- [Hacker News Show HN](https://news.ycombinator.com/show) (Curated, 2026-10-12): Developer displays homemade project blocks, early products and real feedback places.
+- [GitHub Trending](https://github.com/trending) (Curated, 2026-10-12): Open-source warehouses, with the fastest daily/weekly growth, find alternative, packaged projects.
+- [Shopivy cross-border.](https://www.shopify.com/) (Curated, 2026-10-12): Independent station construction and collection, cross-border DTC start-up programmes.
+- [Stripe Atlas](https://stripe.com/atlas) (Curated, 2026-10-12): Long-range registration of United States companies and the opening of collections, a common route for one company to sea.
+- [a16z Consumer level AI 100](https://a16z.com/100-gen-ai-apps/) (Curated, 2026-10-12): a16z regularly publishes the most popular generated AI application list to see the real needs of users.
+- [There's an AI for that](https://theresanaiforthat.com/) (Curated, 2026-10-12): AI Tool Catalogue and Daily New Up to Search for Empty Tracks.
+- [Futurepedia](https://www.futurepedia.io/) (Curated, 2026-10-12): AI Tools are complete and classified, and a breakdown of market saturation is observed.
+- [Acquire.com](https://acquire.com/) (Curated, 2026-10-12): Small SaaS buys and sells markets to see which products are worth and how much they earn.
+- [MicroConf](https://microconf.com/) (Curated, 2026-10-12): For self-financing SaaS founders, community and speaking resources.
+- [Failory.](https://www.failory.com/) (Curated, 2026-10-12): Failed entrepreneurship cases and interviews, avoiding common pits.
+- [Trends.vc](https://trends.vc/) (Curated, 2026-10-12): Each issue of a report with a breakdown of market trends, including opportunities and players.
+- [Reddit r/SideProject](https://www.reddit.com/r/SideProject/) (Curated, 2026-10-12): Communities where independent developers publish side projects and collect feedback.
+- [BetaList](https://betalist.com/) (Curated, 2026-10-12): Early entrepreneurship product release platform, identifying new directions and early users.
+- [Lenny's Newsletter.](https://www.lennysnewsletter.com/) (Curated, 2026-10-12): Product and growth depth articles, suitable for PMF judgement.
+- [Amazon Best Sellers](https://www.amazon.com/gp/bestsellers) (Curated, 2026-10-12): The Amazon's best-seller list, cross-border selection base reference.
+- [Etsy Trends](https://www.etsy.com/featured/trending-now) (Curated, 2026-10-12): Handicraft and creative goods platforms are suitable for a designer to go to sea.
+- [Gumroad Discover](https://gumroad.com/discover) (Curated, 2026-10-12): Producer digital product market, template/course/material realization reference.
+- [Lemon Squeezy.](https://www.lemonsqueezy.com/) (Curated, 2026-10-12): Digital products and the SaaS Collection Platform, to cover global taxes.
+- [Paddle.](https://www.paddle.com/) (Curated, 2026-10-12): SaaS records collections in the business model, suitable for one company to go to sea.
+- [Wise Business](https://wise.com/business/) (Curated, 2026-10-12): Multi-currency accounts are paid across borders at low rates.
+- [Make an AI Commodity Description Generator for Shopify sellers](https://apps.shopify.com/) (Curated, 2026-10-12): The bulk generates multilingual commodity titles and descriptions, which are just needed by vendors at SKU charges.
+- [It's an AI customer service machine for the vertical industry. People](https://www.indiehackers.com/) (Curated, 2026-10-12): (b) Selecting the industries of dentistry, residence, law firm etc. and accessing the knowledge base on a monthly basis.
+- [Chrome Plugin: The first key of the web page is translated into a small red book style note](https://chromewebstore.google.com/) (Curated, 2026-10-12): For content creators, free + subscription to advanced templates.
+- [Make open source projects a hosting, SaaS.](https://github.com/trending) (Curated, 2026-10-12): Picks high star but difficult to deploy open source tools to provide a one-key hosting fee.
+- [/8) I. Biographical and multilingual optimization of job applications](https://www.producthunt.com/) (Curated, 2026-10-12): For people seeking employment at sea, on a sub-paying basis, SEO has a large flow.
+- [Independent multilingual SEO landing page generation](https://www.indiehackers.com/) (Curated, 2026-10-12): Enter a product that automatically generates a page in 10 languages for sale to cross-border vendors.
+- [Notion / Obsidian Template Shop](https://gumroad.com/) (Curated, 2026-10-12): A model for study, job search, bookkeeping is sold in Gumroad, in stock.
+- [AI podcast short video slice tool](https://www.producthunt.com/) (Curated, 2026-10-12): Automatically cut the light plus subtitles and sold them to intellectuals.
+- [MCP Server Market and Hostage](https://modelcontextprotocol.io/) (Curated, 2026-10-12): The new infrastructure of the AI Age era is being sealed and hosted by MCP for in-house tools.
+- [I'm an AI clerk and tax clerk for small businesses.](https://www.indiehackers.com/) (Curated, 2026-10-12): Small, multi-currency traders in South-East Asia just needed to sign up on a monthly basis.
+- [Microsoft blames monster email outage on software defect introduced in July fix](https://www.theregister.com/saas/2026/11/16/microsoft-blames-monster-email-outage-on-software-defect-introduced-in-july-fix/5310026) (Hacker News, 2026-11-16 13:18): 
+- [Microsoft outage gives customers a crash course in dependence on Redmond](https://www.theregister.com/saas/2026/11/13/microsoft-outage-gives-customers-a-crash-course-in-dependence-on-redmond/5309805) (Hacker News, 2026-11-13 18:29): 
+- [Comcast's "fiber-powered Wi-Fi" is cable, AT&T says in false advertising case](https://arstechnica.com/tech-policy/2026/11/comcast-falsely-advertises-cable-internet-as-fiber-powered-att-lawsuit-says/) (Hacker News, 2026-11-16 20:48): 
+- [United Airlines experiencing a widespread system outage, airline says](https://www.cnn.com/2026/11/16/us/united-airlines-outage) (Hacker News, 2026-11-16 22:14): 
+- [Cause of FAA systems failure that grounded flights identified, L3Harris says](https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html) (Hacker News, 2026-12-01 02:45): 
+- [Singapore Says U.S. Not Helpful on Investigation into Suspected Spy's Company](https://www.nytimes.com/2026/11/12/business/nvidia-megaspeed-alice-huang.html) (Hacker News, 2026-11-12 18:14): 
+- [Cooling buildings is overtaking heating them as an energy need, IEA says](https://maccus.fr/en/cooling-overtaking-heating/) (Hacker News, 2026-11-19 14:57): 
+- [North Korean hackers used fake video calls in $400M crypto hack, says FBI](https://www.bbc.com/news/articles/cqdj1ellpd70o) (Hacker News, 2026-11-13 16:50): 
+- [Jensen Huang says he’s open to returning in first statement since resignation](https://www.cnbc.com/2026/11/17/nvidia-jensen-huang-statement.html) (Hacker News, 2026-11-17 16:40): 
+- [Microsoft says attempts to fix global outage not going 'as expected'](https://www.bbc.com/news/live/cq5y10ge3dp3t) (Hacker News, 2026-11-13 06:12): 
+- [Huang says he had security clearance but did not report his affair](https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html) (Hacker News, 2026-12-03 18:54): 
+- [Indie web browser Ladybird enters alpha testing](https://www.theregister.com/software/2026/11/26/indie-web-browser-ladybird-enters-alpha-testing/5311914) (Hacker News, 2026-11-27 07:58): 
+- [Ask HN: Any courses/products by indie makers worth getting today?](https://news.ycombinator.com/item?id=50656763) (Hacker News, 2026-11-26 16:16): 
+- [Ozempic indirectly boosts fertility, causing surprise pregnancies](https://health.clevelandclinic.org/ozempic-babies) (Hacker News, 2026-11-29 23:42): 
+- [CTO of 'RansomwareHelp' indicted for wire fraud](https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/) (Hacker News, 2026-11-26 17:47): 
+- [India's opposition storms Meta's offices to get its Instagram accounts back](https://korben.info/en/india-opposition-storms-meta-offices-instagram-accounts.html) (Hacker News, 2026-11-24 06:28): 
+- [Uncontacted Indigenous people emerge from Amazon forest to ask for food](https://www.washingtonpost.com/world/2026/11/19/uncontacted-indigenous-people-emerge-amazon-forest-ask-food/) (Hacker News, 2026-11-20 23:31): 
+- [Wikimedia Australia's Indigenous and Cultural Intellectual Property initiative](https://en.wikipedia.org/wiki/Wikipedia:Village_pump_(WMF)#Serious_concerns_about_Wikimedia_Australia%27s_Indigenous_and_Cultural_Intellectual_Property_initiative) (Hacker News, 2026-12-03 19:49): 
+- [Ask HN: How do independent engineers make a living from open-source work?](https://news.ycombinator.com/item?id=50713247) (Hacker News, 2026-12-01 10:47): 
+- [Agora – The Project Explorer (2.5D/3D Civ style)](https://news.ycombinator.com/item?id=50779728) (Hacker News, 2026-12-06 00:54): 
+- [Ask HN: I'm burned out](https://news.ycombinator.com/item?id=50808749) (Hacker News, 2026-12-08 14:25): 
+- [Ask HN: Apple suspended my dev account 69 days ago and no human will respond](https://news.ycombinator.com/item?id=50697631) (Hacker News, 2026-11-30 09:28): 
+- [Ask HN: Were you notified by DoorDash about its 274M-account data breach?](https://news.ycombinator.com/item?id=50795410) (Hacker News, 2026-12-07 14:06): 
+- [Ask HN: What are the best resources/examples for writing well?](https://news.ycombinator.com/item?id=50820868) (Hacker News, 2026-12-09 10:29): 
+- [Ask HN: Who is hiring? (December 2026)](https://news.ycombinator.com/item?id=50716606) (Hacker News, 2026-12-01 16:01): 
+- [Ask HN: Technical books for learning AI?](https://news.ycombinator.com/item?id=50854831) (Hacker News, 2026-12-11 15:57): 
+- [Ask HN: Who wants to be hired? (December 2026)](https://news.ycombinator.com/item?id=50716605) (Hacker News, 2026-12-01 16:01): 
+- [Ask HN: How do I make less mistakes?](https://news.ycombinator.com/item?id=50808369) (Hacker News, 2026-12-08 13:59): 
+- [Ask HN: What non-AI products are you working on?](https://news.ycombinator.com/item?id=50760079) (Hacker News, 2026-12-04 12:52): 
+- [Ask HN: How do I reach a human being at Microsoft to fix a problem?](https://news.ycombinator.com/item?id=50773852) (Hacker News, 2026-12-05 14:21): 
+- [Nvidia stopped disclosing Singapore sales as revenues hit $104B](https://www.ft.com/content/dbde7a30-548c-4f9d-a4be-7898a0c24dcf) (Hacker News, 2026-11-17 17:12): 
+- [Cuban: Facebook knowingly runs AI deepfake scam ads; docs say $16B fraud revenue](https://finance.yahoo.com/technology/ai/articles/mark-cuban-says-facebook-knowingly-213000020.html) (Hacker News, 2026-11-05 23:09): 
+- [Google Search is now less than half of Alphabet’s revenue](https://www.kadoa.com/companies/insights/google-search-below-half) (Hacker News, 2026-10-29 16:42): 
+- [Anthropic reports $17B in Q3 revenue, commitments of $895B in revised S-1](https://www.cnbc.com/2026/11/02/anthropic-ant-s-1-quarter-financials.html) (Hacker News, 2026-11-02 14:38): 
+- [Microsoft fixes a Windows 11 annoyance as PC revenue declines](https://arstechnica.com/gadgets/2026/10/windows-11-gets-right-click-menu-improvements-as-pc-revenue-slides/) (Hacker News, 2026-11-03 12:58): 
+- [Lovable apps expose passport details and more than 200K private messages](https://www.crissyfield.de/research/lovable-en/) (Hacker News, 2026-11-14 17:43): 
+- [Postgres 19 is late because so many more bugs are being found now](http://rhaas.blogspot.com/2026/10/postgres-19-is-late-and-its-ais-fault.html) (Hacker News, 2026-10-31 01:38): 
+- [How the European Commission rolled out Matrix to more than 40k staff](https://element.io/blog/how-the-european-commission-rolled-out-matrix-to-more-than-40-000-staff/) (Hacker News, 2026-11-19 10:58): 
+- [Moratorium](https://www-cs-faculty.stanford.edu/~knuth/moratorium.html) (Hacker News, 2026-11-28 03:49): 
+- [Richest 0.01% of Americans now hold more than in 1929](https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j) (Hacker News, 2026-12-04 14:37): 
+- [I wish tech companies knew more about me](https://rakhim.exotext.com/i-wish-tech-companies-knew-more-about-me) (Hacker News, 2026-11-05 13:40): 
+- [Running a bootstrapped SaaS for 20 years with my brother](https://blog.zamzar.com/2026/10/30/20-years-766-million-files-two-chameleons/) (Hacker News, 2026-10-30 13:58): 
+- [Uncracked City, detective game where you question LLM suspects that lie](https://uncracked.city) (Hacker News, 2026-11-03 21:20): 
+- [A terminal-native idle factory game, written in Rust with ratatui](https://gitlab.com/snipedbywifi/terminactory) (Hacker News, 2026-11-14 14:05): 
+- [Ask HN: How did you convince family and friends to join your XMPP/Matrix server?](https://news.ycombinator.com/item?id=50405250) (Hacker News, 2026-11-07 15:14): 
+- [MaxxBench – "Nice DeepSWE score. But is it true?"](https://maxxbench.unlap.ai/research/why-maxxbench/) (Hacker News, 2026-11-07 17:19): 
+- [GPT-6.2 Astra is the first model to beat Googlers' code golf records](https://bjin.github.io/go-codegolf-benchmark/#leaderboard) (Hacker News, 2026-11-22 16:44): 
+- [Backdoor in Claude Code for VS Code extension on the Cursor Marketplace](https://phorion.io/blog/offical-claude-code-vsx-compromise/) (Hacker News, 2026-10-30 07:09): 
+- [Claude Code VS Code extension with backdoor released on Cursor marketplace](https://doublepulsar.com/anthropic-hacked-to-deliver-remote-access-trojan-to-claude-developer-laptops-worldwide-1148a92baae2) (Hacker News, 2026-10-30 10:22): 
+- [Pomerado (YC F26) – Turn any website into an MCP for agents](https://news.ycombinator.com/item?id=50455811) (Hacker News, 2026-11-11 17:11): 
+- [Goldman Sachs values Stack Overflow, which Prosus acquired for $1.8B, at $50M](https://twitter.com/refsrc/status/2127426272737612080) (Hacker News, 2026-11-30 15:36): 
+- [Google has acquired Crusoe's data center site in southeast Wyoming](https://www.crusoe.ai/resources/newsroom/crusoe-wyoming-data-center-campus-update) (Hacker News, 2026-11-06 20:09): 
+- [DoorDash to acquire Instacart](https://about.doordash.com/en-us/news/doordash-to-acquire-instacart) (Hacker News, 2026-10-29 12:33): 
+- [OpenAI to acquire Pierre Computer Company](https://openai.com/index/openai-to-acquire-pierre/) (Hacker News, 2026-11-04 15:21): 
+- [ClickHouse Acquires Xata](https://xata.io/blog/xata-is-joining-clickhouse) (Hacker News, 2026-11-10 06:14): 
