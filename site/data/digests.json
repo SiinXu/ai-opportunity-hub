@@ -1,6 +1,1101 @@
 {
- "latest": "2026-12-13",
+ "latest": "2026-12-14",
  "digests": [
+  {
+   "date": "2026-12-14",
+   "path": "digest/2026-12-14/",
+   "kind": "daily",
+   "auto": true,
+   "cutoff": "2026-12-13T23:30:00Z",
+   "generated": "2026-12-14T10:55:37Z",
+   "new_count": 34,
+   "title": {
+    "zh-Hans": "早间技术热点 · 2026-12-14",
+    "zh-Hant": "早間技術熱點 · 2026-12-14",
+    "en": "Morning tech digest · 2026-12-14",
+    "ja": "朝のテックダイジェスト · 2026-12-14",
+    "ko": "아침 테크 다이제스트 · 2026-12-14",
+    "ms": "Ringkasan teknologi pagi · 2026-12-14",
+    "vi": "Bản tin công nghệ buổi sáng · 2026-12-14",
+    "fr": "Digest tech du matin · 2026-12-14",
+    "es": "Resumen tecnológico matinal · 2026-12-14",
+    "de": "Morgendlicher Tech-Digest · 2026-12-14"
+   },
+   "lede": {
+    "zh-Hans": "上海时间 2026-12-14 07:30 自动生成：从上一期以来 OPC Radar 新收录的 34 条信号里，按热度挑出最值得看的内容。",
+    "zh-Hant": "上海時間 2026-12-14 07:30 自動生成：從上一期以來 OPC Radar 新收錄的 34 條信號裡，按熱度挑出最值得看的內容。",
+    "en": "Generated automatically at 07:30 Asia/Shanghai on 2026-12-14: the hottest of the 34 signals OPC Radar picked up since the previous issue.",
+    "ja": "2026-12-14 07:30（上海時間）に自動生成：前号以降に OPC Radar が新たに拾った 34 件のシグナルから、注目度の高いものを選びました。",
+    "ko": "2026-12-14 07:30(상하이 시간)에 자동 생성: 지난 호 이후 OPC Radar가 새로 수집한 신호 34개 중 가장 주목받는 것을 골랐습니다.",
+    "ms": "Dijana secara automatik pada 07:30 waktu Shanghai, 2026-12-14: isyarat paling hangat daripada 34 isyarat baharu yang dikutip OPC Radar sejak isu sebelumnya.",
+    "vi": "Tự động tạo lúc 07:30 giờ Thượng Hải ngày 2026-12-14: những tín hiệu nổi bật nhất trong 34 tín hiệu mới OPC Radar thu thập từ số trước.",
+    "fr": "Généré automatiquement à 07:30 heure de Shanghai le 2026-12-14 : les plus marquants des 34 signaux repérés par OPC Radar depuis le numéro précédent.",
+    "es": "Generado automáticamente a las 07:30 hora de Shanghái del 2026-12-14: lo más destacado de las 34 señales que OPC Radar recogió desde el número anterior.",
+    "de": "Automatisch erstellt um 07:30 Uhr Shanghai-Zeit am 2026-12-14: das Wichtigste aus 34 neuen Signalen, die OPC Radar seit der letzten Ausgabe gesammelt hat."
+   },
+   "label": {
+    "zh-Hans": "早间技术热点",
+    "zh-Hant": "早間技術熱點",
+    "en": "Morning tech digest",
+    "ja": "朝のテックダイジェスト",
+    "ko": "아침 테크 다이제스트",
+    "ms": "Ringkasan teknologi pagi",
+    "vi": "Bản tin công nghệ buổi sáng",
+    "fr": "Digest tech du matin",
+    "es": "Resumen tecnológico matinal",
+    "de": "Morgendlicher Tech-Digest"
+   },
+   "top": [
+    {
+     "id": "hn-50869724",
+     "title": {
+      "zh-Hans": "AI特工用303监视器的密钥破解 HDCP 2.x加密",
+      "zh-Hant": "AI特工用303監視器的金鑰破解 HDCP 2.x加密",
+      "en": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "ja": "AI エージェントは、HDMI の HDCP 2.x 暗号化を 303 モニターのキーでクラックします。",
+      "ko": "AI 대리인은 303 감시자에서 열쇠를 가진 HDMI의 HDCP 2.x 암호화를 부수합니다",
+      "ms": "Agen AI agen agen agen agen agen AI agen narkoba HDMI's HDCP 2.x enkripsi dengan kunci dari 303 monitor",
+      "vi": "Đặc vụ Al crack mã hóa HDMI 2.x với phím từ 303 màn hình",
+      "fr": "L'agent AI craque le chiffrement HDCP 2.x de HDMI avec les clés de 303 moniteurs",
+      "es": "Agente de IA rompe el cifrado HDCP 2.x de HDMI con claves de 303 monitores",
+      "de": "AI-Agent knackt HDMIs HDCP 2.x-Verschlüsselung mit Schlüsseln von 303 Monitoren"
+     },
+     "summary": {
+      "zh-Hans": "Hacker News 上的链接，原文来自 mlq.ai。",
+      "zh-Hant": "Hacker News 上的連結，原文來自 mlq.ai。",
+      "en": "Shared on Hacker News; original at mlq.ai.",
+      "ja": "Hacker News で共有されたリンク。元記事は mlq.ai にあります。",
+      "ko": "Hacker News에서 공유된 링크입니다. 원문은 mlq.ai에 있습니다.",
+      "ms": "Dikongsi di Hacker News; artikel asal di mlq.ai.",
+      "vi": "Được chia sẻ trên Hacker News; bài gốc tại mlq.ai.",
+      "fr": "Partagé sur Hacker News ; original sur mlq.ai.",
+      "es": "Compartido en Hacker News; original en mlq.ai.",
+      "de": "Geteilt auf Hacker News; Original auf mlq.ai."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 562 分 · 178 条评论",
+      "zh-Hant": "Hacker News 562 分 · 178 則留言",
+      "en": "562 points · 178 comments on Hacker News",
+      "ja": "Hacker News 562 ポイント · コメント 178 件",
+      "ko": "Hacker News 562점 · 댓글 178개",
+      "ms": "562 mata · 178 komen di Hacker News",
+      "vi": "562 điểm · 178 bình luận trên Hacker News",
+      "fr": "562 points · 178 commentaires sur Hacker News",
+      "es": "562 puntos · 178 comentarios en Hacker News",
+      "de": "562 Punkte · 178 Kommentare auf Hacker News"
+     },
+     "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+     "src": "mlq.ai",
+     "date": "2026-12-12",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50869724"
+     ],
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50880229",
+     "title": {
+      "zh-Hans": "Linux 用于带有 Vulkan 1.4 的 M4 Macs ; M5 启动 Imminent; 重力 Linux 发布",
+      "zh-Hant": "Linux 用於帶有 Vulkan 1.4 的 M4 Macs ; M5 啟動 Imminent; 重力 Linux 釋出",
+      "en": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "ja": "Vulkan 1.4 で M4 Mac 用の Linux; M5 起動 Imminent; Gravity Linux リリース",
+      "ko": "Vulkan 1.4를 가진 M4 Macs를 위한 리눅스; M5 발사 Imminent; Gravity 리눅스 방출",
+      "ms": "Linux untuk M4 Mac dengan Vulkan 1.4; M5 Launch Impinent; Gravity Linux Release",
+      "vi": "Linux cho M4 Macs với Vulkan 1. 4; M5 khởi động Imminent; hấp dẫn Linux phát hành",
+      "fr": "Linux pour Mac M4 avec Vulkan 1.4; M5 Lancement Imminent; Gravity Linux Release",
+      "es": "Linux para Mac M4 con Vulkan 1.4; M5 lanzan Imminent; Gravity Linux Release",
+      "de": "Linux für M4 Macs mit Vulkan 1.4; M5 Launch unmittelbar bevorstehend; Gravity Linux Release"
+     },
+     "summary": {
+      "en": "Gravity Linux is a Fedora remix bringing a fast, modern Linux desktop to Apple Silicon Macs.",
+      "zh-Hans": "Gravity Linux是一个Fedora remix,将一个快速,现代化的Linux桌面带给苹果硅Macs.",
+      "ja": "Gravity Linux は、高速でモダンな Linux デスクトップを Apple シリコン Mac にリミックスする Fedora リミックスです。",
+      "ko": "Gravity Linux는 Fedora remix는 Apple Silicon Macs에 빠르고 현대적인 Linux 데스크톱을 가져 왔습니다.",
+      "ms": "Gravity Linux adalah sebuah Fedora remix membawa desktop Linux yang cepat dan modern ke Apple Silikon Macs.",
+      "vi": "Trọng lực Linux là một bản phối hợp Fedora mang lại một màn hình nền Linux nhanh, hiện đại tới Apple Silicon Macs.",
+      "fr": "Gravity Linux est un remix Fedora apportant un bureau Linux rapide et moderne aux Macs Apple Silicon.",
+      "es": "Gravity Linux es un remix Fedora que trae un escritorio Linux rápido y moderno a Apple Silicon Macs.",
+      "de": "Gravity Linux ist ein Fedora-Remix, der einen schnellen, modernen Linux-Desktop auf Apple Silicon Macs bringt.",
+      "zh-Hant": "Gravity Linux是一個Fedora remix,將一個快速,現代化的Linux桌面帶給蘋果矽Macs."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 489 分 · 210 条评论",
+      "zh-Hant": "Hacker News 489 分 · 210 則留言",
+      "en": "489 points · 210 comments on Hacker News",
+      "ja": "Hacker News 489 ポイント · コメント 210 件",
+      "ko": "Hacker News 489점 · 댓글 210개",
+      "ms": "489 mata · 210 komen di Hacker News",
+      "vi": "489 điểm · 210 bình luận trên Hacker News",
+      "fr": "489 points · 210 commentaires sur Hacker News",
+      "es": "489 puntos · 210 comentarios en Hacker News",
+      "de": "489 Punkte · 210 Kommentare auf Hacker News"
+     },
+     "url": "https://gravitylinux.org/blog/m4-release/",
+     "src": "gravitylinux.org",
+     "date": "2026-12-13",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50880229"
+     ],
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50879674",
+     "title": {
+      "zh-Hans": "AI Hulud:针对AI代理人的活的恶意运动正在蔓延",
+      "zh-Hant": "AI Hulud:針對AI代理人的活的惡意運動正在蔓延",
+      "en": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "ja": "AI Hulud:AIエージェントをターゲティングするライブキャンペーンが普及している",
+      "ko": "AI Hulud : AI Agents를 타겟팅하는 라이브 Malicious 캠페인",
+      "ms": "AI Hulud: AI AI AI AI AI Hulud: AI AI AI AI AI Hulud: AI Live Malicious Campaign Targeting AI Agen adalah Menyebar",
+      "vi": "AI Hulud: Một chiến dịch tranh cử linh hoạt nhắm vào các đặc vụ Al đang lan rộng",
+      "fr": "AI Huld: Une campagne vivante et malveillante ciblant les agents d'IA se propage",
+      "es": "AI Hulud: A Live Malicious Campaign Targeting AI Agents is Spreading",
+      "de": "AI Hulud: Eine lebendige bösartige Kampagne, die auf KI-Agenten abzielt, breitet sich aus"
+     },
+     "summary": {
+      "en": "AI Hulud is a new variant of the Shai-Hulud worm, and it targets the AI agent instead of the developer. The worm plants files in repositories that Claude, Gemini and Cursor read the moment the folder…",
+      "zh-Hans": "AI Hulud是Shai-Hulud蠕虫的新变种,它针对的是AI代理而不是开发者. 寄存器中的蠕虫植物文件 克劳德,双子座和库尔索读到了文件夹的那一刻...",
+      "ja": "AI Hulud は Shai-Hulud ワームの新しいバリアントで、開発者の代わりに AI エージェントをターゲットにしています。 Claude、Gemini、Cursorがフォルダの瞬間を読み込むリポジトリのワーム植物ファイル...",
+      "ko": "AI Hulud는 Shai-Hulud 웜의 새로운 변형이며 개발자 대신 AI 에이전트를 대상으로합니다. Claude, Gemini 및 Cursor가 폴더를 읽는 저장소의 웜 플랜트 파일 ...",
+      "ms": "AI AI Hulud adalah varian baru dari cacing Shai-Hulud, dan menargetkan agen AI sebagai pengganti pengembang. Berkas tanaman cacing di repositori bahwa Claude, Gemini dan Kursor membaca saat folder ...",
+      "vi": "AI Hulud là một biến thể mới của giun Shai-Hlud, và nó nhắm vào đặc vụ AI thay vì người phát triển. Các hồ sơ về giun cây trong kho lưu trữ mà Claude, Song Tử và con trỏ đọc ngay lúc thư mục...",
+      "fr": "AI Huld est une nouvelle variante du ver Shai-Hulud, qui cible l'agent AI au lieu du développeur. Le ver plante des fichiers dans des dépôts que Claude, Gemini et Cursor ont lus au moment où le dossier...",
+      "es": "AI Hulud es una nueva variante del gusano Shai-Hulud, y apunta al agente AI en lugar del desarrollador. Los archivos de las plantas de gusano en los repositorios que Claude, Gemini y Cursor leen el momento de la carpeta...",
+      "de": "AI Hulud ist eine neue Variante des Shai-Hulud-Wurms und zielt auf den KI-Agenten statt auf den Entwickler ab. Der Wurm pflanzt Dateien in Repositorien, die Claude, Gemini und Cursor in dem Moment lesen, in dem der Ordner...",
+      "zh-Hant": "AI Hulud是Shai-Hulud蠕蟲的新變種,它針對的是AI代理而不是開發者. 暫存器中的蠕蟲植物檔案 克勞德,雙子座和庫爾索讀到了資料夾的那一刻..."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 98 分 · 62 条评论",
+      "zh-Hant": "Hacker News 98 分 · 62 則留言",
+      "en": "98 points · 62 comments on Hacker News",
+      "ja": "Hacker News 98 ポイント · コメント 62 件",
+      "ko": "Hacker News 98점 · 댓글 62개",
+      "ms": "98 mata · 62 komen di Hacker News",
+      "vi": "98 điểm · 62 bình luận trên Hacker News",
+      "fr": "98 points · 62 commentaires sur Hacker News",
+      "es": "98 puntos · 62 comentarios en Hacker News",
+      "de": "98 Punkte · 62 Kommentare auf Hacker News"
+     },
+     "url": "https://www.air.security/blog-posts/ai-hulud",
+     "src": "air.security",
+     "date": "2026-12-13",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50879674"
+     ],
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50876782",
+     "title": {
+      "zh-Hans": "用于 Open- Wight 模型的定型 BitTorrent Infohashes",
+      "zh-Hant": "用於 Open- Wight 模型的定型 BitTorrent Infohashes",
+      "en": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "ja": "Open-Weight モデルの決定的BitTorrent Infohashes",
+      "ko": "Open-Weight 모델에 대한 Deterministic BitTorrent Infohashes",
+      "ms": "BitTorrent Determinastik Infohashes untuk Model Berat Terbuka",
+      "vi": "Định kỳ Thông tin BitTorrent cho Mô hình cân nặng Mở",
+      "fr": "Infohashes déterministes BitTorrent pour les modèles ouverts",
+      "es": "BitTorrent Infohashes para modelos de peso abierto",
+      "de": "Deterministische BitTorrent Infohashes für Open-Weight-Modelle"
+     },
+     "summary": {
+      "en": "Your BitTorrent swiss army knife for AI model P2P sharing",
+      "zh-Hans": "BitTorrent为AI型P2P共享的军刀",
+      "ja": "あなたのBitTorrentはAIモデルP2Pの共有のための軍隊のナイフをswas",
+      "ko": "당신의 BitTorrent는 AI 모형 P2P 공유를 위한 육군 칼을 swiss",
+      "ms": "Pisau tentara BitTorrent Swiss Anda untuk AI model P2P berbagi",
+      "vi": "Con dao quân sự của bạn dùng cho việc chia sẻ mẫu P2P",
+      "fr": "Votre couteau d'armée suisse BitTorrent pour le partage de modèle IA P2P",
+      "es": "Tu cuchillo del ejército de swiss de BitTorrent para compartir el modelo AI P2P",
+      "de": "Ihr BitTorrent Schweizer Armeemesser für AI-Modell P2P-Sharing",
+      "zh-Hant": "BitTorrent為AI型P2P共享的軍刀"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 288 分 · 42 条评论",
+      "zh-Hant": "Hacker News 288 分 · 42 則留言",
+      "en": "288 points · 42 comments on Hacker News",
+      "ja": "Hacker News 288 ポイント · コメント 42 件",
+      "ko": "Hacker News 288점 · 댓글 42개",
+      "ms": "288 mata · 42 komen di Hacker News",
+      "vi": "288 điểm · 42 bình luận trên Hacker News",
+      "fr": "288 points · 42 commentaires sur Hacker News",
+      "es": "288 puntos · 42 comentarios en Hacker News",
+      "de": "288 Punkte · 42 Kommentare auf Hacker News"
+     },
+     "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+     "src": "github.com",
+     "date": "2026-12-13",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50876782"
+     ],
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50881180",
+     "title": {
+      "zh-Hans": "OnePlus Pad 2 Pro 上的原生macOS",
+      "zh-Hant": "OnePlus Pad 2 Pro 上的原生macOS",
+      "en": "Native macOS on OnePlus Pad 2 Pro",
+      "ja": "OnePlus Pad 2 ProのネイティブmacOS",
+      "ko": "OnePlus 패드 2 Pro의 기본 macOS",
+      "ms": "MacOS pribumi di OnePlus Pad 2 Pro",
+      "vi": "Name",
+      "fr": "Native macOS sur OnePlus Pad 2 Pro",
+      "es": "MacOS nativos en OnePlus Pad 2 Pro",
+      "de": "Native macOS auf OnePlus Pad 2 Pro"
+     },
+     "summary": {
+      "zh-Hans": "Hacker News 上的链接，原文来自 github.com。",
+      "zh-Hant": "Hacker News 上的連結，原文來自 github.com。",
+      "en": "Shared on Hacker News; original at github.com.",
+      "ja": "Hacker News で共有されたリンク。元記事は github.com にあります。",
+      "ko": "Hacker News에서 공유된 링크입니다. 원문은 github.com에 있습니다.",
+      "ms": "Dikongsi di Hacker News; artikel asal di github.com.",
+      "vi": "Được chia sẻ trên Hacker News; bài gốc tại github.com.",
+      "fr": "Partagé sur Hacker News ; original sur github.com.",
+      "es": "Compartido en Hacker News; original en github.com.",
+      "de": "Geteilt auf Hacker News; Original auf github.com."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 177 分 · 73 条评论",
+      "zh-Hant": "Hacker News 177 分 · 73 則留言",
+      "en": "177 points · 73 comments on Hacker News",
+      "ja": "Hacker News 177 ポイント · コメント 73 件",
+      "ko": "Hacker News 177점 · 댓글 73개",
+      "ms": "177 mata · 73 komen di Hacker News",
+      "vi": "177 điểm · 73 bình luận trên Hacker News",
+      "fr": "177 points · 73 commentaires sur Hacker News",
+      "es": "177 puntos · 73 comentarios en Hacker News",
+      "de": "177 Punkte · 73 Kommentare auf Hacker News"
+     },
+     "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+     "src": "github.com",
+     "date": "2026-12-13",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50881180"
+     ],
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50872936",
+     "title": {
+      "zh-Hans": "RScode: Rust 中的 VSCode 克隆",
+      "zh-Hant": "RScode: Rust 中的 VSCode 克隆",
+      "en": "RScode: A VSCode Clone in Rust",
+      "ja": "RScode: RustのVSCodeクローン",
+      "ko": "RScode: Rust에서 VSCode 복제",
+      "ms": "Klon VSCode di Rust",
+      "vi": "Comment",
+      "fr": "RScode: Un clone VSCode dans la rouille",
+      "es": "RScode: un cierre de VSCode en Rust",
+      "de": "RScode: Ein VSCode-Klon in Rust"
+     },
+     "summary": {
+      "en": "Visual Studio Code, rebuilt in Rust",
+      "zh-Hans": "Visual Studio代码, 重建于 Rust",
+      "ja": "ビジュアルスタジオコード、Rustで再構築",
+      "ko": "Visual Studio Code, Rust에 재건",
+      "ms": "Studio Studio Kode Visual, dibangun kembali di Rust",
+      "vi": "Mã phòng thu hình ảnh, được xây dựng lại ở Rust",
+      "fr": "Visual Studio Code, reconstruit à Rust",
+      "es": "Visual Studio Code, reconstruido en Rust",
+      "de": "Visual Studio Code, wieder aufgebaut in Rust",
+      "zh-Hant": "Visual Studio程式碼, 重建於 Rust"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 178 分 · 147 条评论",
+      "zh-Hant": "Hacker News 178 分 · 147 則留言",
+      "en": "178 points · 147 comments on Hacker News",
+      "ja": "Hacker News 178 ポイント · コメント 147 件",
+      "ko": "Hacker News 178점 · 댓글 147개",
+      "ms": "178 mata · 147 komen di Hacker News",
+      "vi": "178 điểm · 147 bình luận trên Hacker News",
+      "fr": "178 points · 147 commentaires sur Hacker News",
+      "es": "178 puntos · 147 comentarios en Hacker News",
+      "de": "178 Punkte · 147 Kommentare auf Hacker News"
+     },
+     "url": "https://github.com/rokartur/rscode",
+     "src": "github.com",
+     "date": "2026-12-13",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50872936"
+     ],
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50872798",
+     "title": {
+      "zh-Hans": "问韩:你乐观什么?",
+      "zh-Hant": "問韓:你樂觀什麼?",
+      "en": "Ask HN: What are you optimistic about?",
+      "ja": "HNを尋ねる:あなたの楽観主義は何ですか?",
+      "ko": "HN에게 무엇을 낙관합니까?",
+      "ms": "Anda optimis tentang apa?",
+      "vi": "Bạn lạc quan về điều gì?",
+      "fr": "Demandez à HN: De quoi êtes-vous optimiste?",
+      "es": "Pregunta HN: ¿De qué estás optimista?",
+      "de": "Fragen Sie HN: Was sind Sie optimistisch?"
+     },
+     "summary": {
+      "en": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN.",
+      "zh-Hans": "我试图做一个Brockman/desedge.org(https://www.",
+      "ja": "HNのBrockman/edge.org(https://www.edge.org/annual-questions)スタイルの年次質問シリーズをしようとしています。",
+      "ko": "나는 Brockman / edge.org (https://www.edge.org/annual-questions) 스타일의 연례 질문 시리즈를하려고합니다.",
+      "ms": "Saya mencoba melakukan Brockman/edge.org (https://www.edge.org/annual-questions) gaya seri pertanyaan tahunan di HN.",
+      "vi": "Tôi đang cố gắng thực hiện một loạt câu hỏi hàng năm về HN.",
+      "fr": "J'essaie de faire une série de questions annuelles de style Brockman/edge.org (https://www.edge.org/annual-questions) sur HN.",
+      "es": "Estoy tratando de hacer una serie de preguntas anuales de estilo Brockman/edge.org (https://www.edge.org/annual-questions) sobre HN.",
+      "de": "Ich versuche, eine jährliche Fragereihe im Stil von Brockman/edge.org (https://www.edge.org/annual-questions) über HN zu drehen.",
+      "zh-Hant": "我試圖做一個Brockman/desedge.org(https://www."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 647 分 · 1235 条评论",
+      "zh-Hant": "Hacker News 647 分 · 1235 則留言",
+      "en": "647 points · 1235 comments on Hacker News",
+      "ja": "Hacker News 647 ポイント · コメント 1235 件",
+      "ko": "Hacker News 647점 · 댓글 1235개",
+      "ms": "647 mata · 1235 komen di Hacker News",
+      "vi": "647 điểm · 1235 bình luận trên Hacker News",
+      "fr": "647 points · 1235 commentaires sur Hacker News",
+      "es": "647 puntos · 1235 comentarios en Hacker News",
+      "de": "647 Punkte · 1235 Kommentare auf Hacker News"
+     },
+     "url": "https://news.ycombinator.com/item?id=50872798",
+     "src": "news.ycombinator.com",
+     "date": "2026-12-13",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50880426",
+     "title": {
+      "zh-Hans": "问韩:你在忙什么? (2026年12月号)",
+      "zh-Hant": "問韓:你在忙什麼? (2026年12月號)",
+      "en": "Ask HN: What are you working on? (December 2026)",
+      "ja": "HNを尋ねる:あなたが何を働いていますか? (12月2026)",
+      "ko": "HN에게 질문하십시오: 당신은 위에 일하고 있습니까? (12월 2026)",
+      "ms": "Apa yang sedang kau kerjakan? (Desember 2026)",
+      "vi": "Anh đang làm gì vậy? (Tiếng chuông 2026)",
+      "fr": "Demandez à HN : Sur quoi travaillez-vous ? (décembre 2026)",
+      "es": "Pregunta a HN: ¿En qué estás trabajando? (diciembre 2026)",
+      "de": "Fragen Sie HN: Woran arbeiten Sie? (Dezember 2026)"
+     },
+     "summary": {
+      "en": "What are you working on? What have you been curious about lately?",
+      "zh-Hans": "你在忙什麽? 最近你对什么好奇?",
+      "ja": "どんな仕事をしていますか? 最近気に入ったのは?",
+      "ko": "당신은 무엇을 작동합니까? 당신은 늦게에 대해 호기심이 있습니까?",
+      "ms": "Apa yang kau kerjakan? Apa yang membuatmu penasaran akhir-akhir ini?",
+      "vi": "Anh đang làm gì vậy? Gần đây anh tò mò điều gì?",
+      "fr": "Sur quoi travaillez-vous ? De quoi es-tu curieux dernièrement ?",
+      "es": "¿En qué estás trabajando? ¿De qué has tenido curiosidad últimamente?",
+      "de": "Woran arbeitest du? Worauf waren Sie in letzter Zeit neugierig?",
+      "zh-Hant": "你在忙什麼? 最近你對什麼好奇?"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 252 分 · 807 条评论",
+      "zh-Hant": "Hacker News 252 分 · 807 則留言",
+      "en": "252 points · 807 comments on Hacker News",
+      "ja": "Hacker News 252 ポイント · コメント 807 件",
+      "ko": "Hacker News 252점 · 댓글 807개",
+      "ms": "252 mata · 807 komen di Hacker News",
+      "vi": "252 điểm · 807 bình luận trên Hacker News",
+      "fr": "252 points · 807 commentaires sur Hacker News",
+      "es": "252 puntos · 807 comentarios en Hacker News",
+      "de": "252 Punkte · 807 Kommentare auf Hacker News"
+     },
+     "url": "https://news.ycombinator.com/item?id=50880426",
+     "src": "news.ycombinator.com",
+     "date": "2026-12-13",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    }
+   ],
+   "more": [
+    {
+     "id": "hn-50872677",
+     "title": {
+      "zh-Hans": "Opus和Sonnet在技能上不断违反书面规则",
+      "zh-Hant": "Opus和Sonnet在技能上不斷違反書面規則",
+      "en": "Opus and Sonnet keep breaking written rules in skills",
+      "ja": "Opus と Sonnet は、スキルで書かれたルールを破り続けます",
+      "ko": "Opus와 Sonnet는 기술에 대한 서면 규칙을 끊기",
+      "ms": "Opus dan Sonnet tetap melanggar aturan tertulis dalam keterampilan",
+      "vi": "Opus và Sonnet tiếp tục vi phạm các quy tắc văn bản về kỹ năng",
+      "fr": "Opus et Sonnet continuent de violer les règles écrites dans les compétences",
+      "es": "Opus y Sonnet siguen rompiendo reglas escritas en habilidades",
+      "de": "Opus und Sonnet brechen weiterhin schriftliche Regeln in Fähigkeiten"
+     },
+     "summary": {
+      "en": "Randal Olson's benchmark shows Superpowers slows frontier coding models and raises cost. Our logs of 3,787 broken rules suggest keeping only scripted checks.",
+      "zh-Hans": "Randal Olson的基准显示超能力慢了前沿编码模型,提高了成本. 我们的3 787条破例记录显示 只能进行脚本检查",
+      "ja": "Randal Olson のベンチマークは、スーパーパワーがフロンティアのコーディングモデルを遅くし、コストを上げます。 3,787の壊れたルールのログは、スクリプトされたチェックだけを保持することを示唆しています。",
+      "ko": "Randal Olson의 벤치 마크는 Superpowers 느린 frontier 코딩 모델과 비용 인상을 보여줍니다. 3,787의 끊긴 규칙의 우리의 통나무는 단지 스크립트 검사를 지킵니다.",
+      "ms": "benchmark Randal Olson menunjukkan kekuatan super memperlambat model coding perbatasan dan menaikkan biaya. Log log log kami dari 3,787 aturan yang rusak disarankan hanya mencatat cek.",
+      "vi": "Điểm đánh dấu của Randal Olson cho thấy Siêu năng lượng làm chậm mô hình mã hóa biên giới và tăng chi phí. Nhật ký của chúng tôi là 3.787 luật lệ bị vi phạm nên chỉ giữ lại những tờ séc có chữ ký.",
+      "fr": "La référence de Randal Olson montre que Superpowers ralentit les modèles de codage à la frontière et augmente les coûts. Nos journaux de 3 787 règles cassées suggèrent de ne garder que des vérifications scénarisées.",
+      "es": "El punto de referencia de Randal Olson muestra Superpowers retrasa los modelos de codificación de fronteras y aumenta el costo. Nuestros registros de 3.787 reglas rotas sugieren mantener sólo cheques con script.",
+      "de": "Randal Olsons Benchmark zeigt, dass Supermächte die Grenzcodierungsmodelle verlangsamen und die Kosten erhöhen. Unsere Protokolle von 3.787 gebrochenen Regeln schlagen vor, nur Skript-Checks zu halten.",
+      "zh-Hant": "Randal Olson的基準顯示超能力慢了前沿編碼模型,提高了成本. 我們的3 787條破例記錄顯示 只能進行指令碼檢查"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 190 分 · 133 条评论",
+      "zh-Hant": "Hacker News 190 分 · 133 則留言",
+      "en": "190 points · 133 comments on Hacker News",
+      "ja": "Hacker News 190 ポイント · コメント 133 件",
+      "ko": "Hacker News 190점 · 댓글 133개",
+      "ms": "190 mata · 133 komen di Hacker News",
+      "vi": "190 điểm · 133 bình luận trên Hacker News",
+      "fr": "190 points · 133 commentaires sur Hacker News",
+      "es": "190 puntos · 133 comentarios en Hacker News",
+      "de": "190 Punkte · 133 Kommentare auf Hacker News"
+     },
+     "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+     "src": "ajaychavda.com",
+     "date": "2026-12-13",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50876124",
+     "title": {
+      "zh-Hans": "问HN:2026年度最佳播客?.",
+      "zh-Hant": "問HN:2026年度最佳播客?.",
+      "en": "Ask HN: Best podcasts of 2026?",
+      "ja": "HN: 2026年のベストポッドキャスト?",
+      "ko": "HN : 2026의 최고의 팟 캐스트?",
+      "ms": "Ask HN: podcast terbaik 2026?",
+      "vi": "Số tốt nhất của năm 2026?",
+      "fr": "Demandez à HN: Meilleurs podcasts de 2026?",
+      "es": "Pregunta HN: ¿Los mejores podcasts de 2026?",
+      "de": "Fragen Sie HN: Die besten Podcasts von 2026?"
+     },
+     "summary": {
+      "en": "For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint",
+      "zh-Hans": "- TBPN - 二战与汤姆·汉克斯 - 熊亨特 - G市场教授 - 菲洛斯菲兹 这个! - 斯特拉理工 - 肖恩·卡罗尔的思维风景 - Cheeky Pint",
+      "ja": "私のために: - TBPN - トムハンクスと世界大戦 - クマハント - 博士G市場 - 哲学者 お問い合わせ - ストラテジー - シーン・カルロールのマインドスケープ - チェキー・ピネット",
+      "ko": "나를 위해: - TBPN - 톰 Hanks와 세계 대전 - 곰 사냥 - 교수 G Markets - Philosphize 이름 * - Stratechery - Sean Carroll의 Mindscape - 뺨 핀",
+      "ms": "- TBPN - Perang Dunia II dengan Tom Hanks - Bear Hunt - Prof G Markets - Philosphize Ini! Teknologi Strategi - Mindscape Sean Carroll - Cheeky Pint",
+      "vi": "Đối với tôi: - Chiến tranh thế giới thứ II lao - với Tom Hanks - Bear Hunt - Prof G Markets - Philosphaze Cái này! - Stratechy - Sean Carroll’s Mindscape - Cheeky Pint",
+      "fr": "Pour moi: - TBPN - Deuxième Guerre mondiale avec Tom Hanks - Chasse aux ours - Prof G Marchés - Philosphize Ça ! - Stratechery - Sean Carrolls Mindscape - Cheeky Pint",
+      "es": "Para mí: - TBPN - Segunda Guerra Mundial con Tom Hanks - Bear Hunt - Prof G Markets - Philosphize ¡Esto! - Stratechery - Mindscape de Sean Carroll - Cheeky Pint",
+      "de": "Für mich: - TBPN - Zweiter Weltkrieg mit Tom Hanks - Bear Hunt - Prof G Markets - Philosphize Das! - Stratechery - Sean Carroll's Mindscape - Cheeky Pint",
+      "zh-Hant": "- TBPN - 二戰與湯姆·漢克斯 - 熊亨特 - G市場教授 - 菲洛斯菲茲 這個! - 斯特拉理工 - 肖恩·卡羅爾的思維風景 - Cheeky Pint"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 316 分 · 375 条评论",
+      "zh-Hant": "Hacker News 316 分 · 375 則留言",
+      "en": "316 points · 375 comments on Hacker News",
+      "ja": "Hacker News 316 ポイント · コメント 375 件",
+      "ko": "Hacker News 316점 · 댓글 375개",
+      "ms": "316 mata · 375 komen di Hacker News",
+      "vi": "316 điểm · 375 bình luận trên Hacker News",
+      "fr": "316 points · 375 commentaires sur Hacker News",
+      "es": "316 puntos · 375 comentarios en Hacker News",
+      "de": "316 Punkte · 375 Kommentare auf Hacker News"
+     },
+     "url": "https://news.ycombinator.com/item?id=50876124",
+     "src": "news.ycombinator.com",
+     "date": "2026-12-13",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50876802",
+     "title": {
+      "zh-Hans": "在新服务器上的第一个步骤",
+      "zh-Hant": "在新伺服器上的第一個步驟",
+      "en": "First steps on a new server",
+      "ja": "新しいサーバーで最初のステップ",
+      "ko": "새 서버의 첫 단계",
+      "ms": "Langkah pertama pada server baru",
+      "vi": "Bước đầu trên máy chủ mới",
+      "fr": "Premières étapes sur un nouveau serveur",
+      "es": "Primeros pasos en un nuevo servidor",
+      "de": "Erste Schritte auf einem neuen Server"
+     },
+     "summary": {
+      "en": "Over the last decade I’ve been playing with dozens of servers from multiple providers. These are the steps I’ve been perfecting to get up to speed fast and feel right at home on a new machine.",
+      "zh-Hans": "在过去十年里, 我玩了很多服务器, 这些步骤是我不断完善的,",
+      "ja": "過去10年間、複数のプロバイダーから数十台のサーバーでプレイしてきました。 これらは、新しいマシンで自宅で高速かつ迅速に感じるために完璧にしてきた手順です。",
+      "ko": "지난 10 년 동안 나는 여러 공급자에서 수십 개의 서버로 재생되었습니다. 이것은 내가 빠른 속도로 얻을 수있는 단계이며 새로운 기계에 집에 오른쪽 느낌.",
+      "ms": "Selama dekade terakhir ini, saya bermain dengan puluhan server dari berbagai penyedia. Ini adalah langkah - langkah yang telah saya sempurnakan untuk cepat dan merasa nyaman di rumah dengan mesin baru.",
+      "vi": "Trong thập niên vừa qua, tôi đã chơi với hàng chục máy chủ từ nhiều nhà cung cấp khác nhau. Đó là những bước tôi đã hoàn thiện để nhanh chóng bắt kịp và cảm thấy như ở nhà bằng một cỗ máy mới.",
+      "fr": "Au cours de la dernière décennie, j'ai joué avec des dizaines de serveurs de plusieurs fournisseurs. Ce sont les étapes que j'ai été parfait pour monter à la vitesse rapide et se sentir juste à la maison sur une nouvelle machine.",
+      "es": "Durante la última década he estado jugando con docenas de servidores de múltiples proveedores. Estos son los pasos que he estado perfeccionando para levantarme para acelerar rápido y sentirme en casa en una máquina nueva.",
+      "de": "In den letzten zehn jahren habe ich mit dutzenden von servern von mehreren anbietern gespielt. Dies sind die Schritte, die ich perfektioniert habe, um schnell auf die Geschwindigkeit zu kommen und mich auf einer neuen Maschine wie zu Hause zu fühlen.",
+      "zh-Hant": "在過去十年裡, 我玩了很多伺服器, 這些步驟是我不斷完善的,"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 492 分 · 234 条评论",
+      "zh-Hant": "Hacker News 492 分 · 234 則留言",
+      "en": "492 points · 234 comments on Hacker News",
+      "ja": "Hacker News 492 ポイント · コメント 234 件",
+      "ko": "Hacker News 492점 · 댓글 234개",
+      "ms": "492 mata · 234 komen di Hacker News",
+      "vi": "492 điểm · 234 bình luận trên Hacker News",
+      "fr": "492 points · 234 commentaires sur Hacker News",
+      "es": "492 puntos · 234 comentarios en Hacker News",
+      "de": "492 Punkte · 234 Kommentare auf Hacker News"
+     },
+     "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+     "src": "david.alvarezrosa.com",
+     "date": "2026-12-13",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50874752",
+     "title": {
+      "zh-Hans": "消失的白色圣诞节",
+      "zh-Hant": "消失的白色聖誕節",
+      "en": "Disappearing White Christmas",
+      "ja": "白いクリスマスを彩る",
+      "ko": "흰 크리스마스를 극복",
+      "ms": "Menghilangkan Natal Putih",
+      "vi": "Biến mất Giáng Sinh Trắng",
+      "fr": "Disparition de Noël blanc",
+      "es": "Desapareciendo la Navidad Blanca",
+      "de": "Verschwindende weiße Weihnachten"
+     },
+     "summary": {
+      "en": "It’s this time of the year again when we hear this question a lot: “Will we have a white Christmas this year?” So I looked at the historical data :)",
+      "zh-Hans": "今年的这个时候,我们又听到很多这样的问题:“我们今年会有一个白色的圣诞节吗? ” 所以我看了历史数据:",
+      "ja": "It’s this time of the year again when we hear this question a lot: “Will we have a white Christmas this year?” So I looked at the historical data :)",
+      "ko": "이 질문을 많이 들었을 때 올해의이 시간입니다 : \"우리는 올해 흰색 크리스마스를 가지고?\" 그래서 나는 역사적인 자료에 보았다 :)",
+      "ms": "Ini adalah waktu tahun ini lagi ketika kita mendengar pertanyaan ini banyak, \\\"Apakah kita akan memiliki Natal putih tahun ini?\\\" Jadi saya melihat data sejarah :)",
+      "vi": "Giờ đây là thời điểm mà chúng ta được nghe nhiều câu hỏi này: “Năm nay chúng ta sẽ có một Giáng Sinh trắng không? Vì vậy, tôi nhìn vào dữ liệu lịch sử:)",
+      "fr": "C'est encore cette période de l'année quand nous entendons cette question beaucoup: -Est-ce que nous aurons un Noël blanc cette année? J'ai donc regardé les données historiques :)",
+      "es": "Es esta vez del año otra vez cuando escuchamos esta pregunta mucho: “¿Tendremos una Navidad blanca este año?” Así que miré los datos históricos:)",
+      "de": "Es ist wieder diese Jahreszeit, wenn wir diese Frage oft hören: \"Wir werden dieses Jahr ein weißes Weihnachten haben?\" Also schaute ich mir die historischen Daten an :",
+      "zh-Hant": "今年的這個時候,我們又聽到很多這樣的問題:“我們今年會有一個白色的聖誕節嗎? ” 所以我看了歷史資料:"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 446 分 · 244 条评论",
+      "zh-Hant": "Hacker News 446 分 · 244 則留言",
+      "en": "446 points · 244 comments on Hacker News",
+      "ja": "Hacker News 446 ポイント · コメント 244 件",
+      "ko": "Hacker News 446점 · 댓글 244개",
+      "ms": "446 mata · 244 komen di Hacker News",
+      "vi": "446 điểm · 244 bình luận trên Hacker News",
+      "fr": "446 points · 244 commentaires sur Hacker News",
+      "es": "446 puntos · 244 comentarios en Hacker News",
+      "de": "446 Punkte · 244 Kommentare auf Hacker News"
+     },
+     "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+     "src": "adriankrebs.ch",
+     "date": "2026-12-13",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50874317",
+     "title": {
+      "zh-Hans": "欧盟组织联合起来,推进具有复原力的开源替代方案",
+      "zh-Hant": "歐盟組織聯合起來,推進具有復原力的開源替代方案",
+      "en": "EU organizations join forces to advance a resilient open-source alternative",
+      "ja": "EU組織は、レジリエントなオープンソースの代替を推進するために力を結合",
+      "ko": "EU 조직은 탄력있는 오픈 소스 대안을 전하기 위해 힘에 합류",
+      "ms": "Organisasi UE UE bergabung kekuatan untuk memajukan alternatif open-source yang tangguh",
+      "vi": "Tổ chức EU hợp lực để thúc đẩy sự thay thế nguồn mở bền vững",
+      "fr": "Les organisations de l'UE unissent leurs forces pour promouvoir une alternative ouverte et résiliente",
+      "es": "Las organizaciones de la UE se unen a las fuerzas para promover una alternativa resiliente de código abierto",
+      "de": "EU-Organisationen schließen sich zusammen, um eine widerstandsfähige Open-Source-Alternative voranzutreiben"
+     },
+     "summary": {
+      "en": "Led by TOSIT with the support of Cigref, major European organizations are joining forces with software publishers OpenProject and XWiki to advance a",
+      "zh-Hans": "在TOSIT的领导下,在Cigref的支持下,欧洲主要组织正与软件出版商OpenProject和XWiki联手推进一个",
+      "ja": "大手ヨーロッパ組織のCigrefのサポートにより、TOSITがソフトウェアパブリッシャーOpenProjectとXWikiと連携し、",
+      "ko": "Cigref의 지원으로 TOSIT에 의해 주도, 주요 유럽 조직은 소프트웨어 출판사 OpenProject 및 XWiki와 함께 힘에 합류",
+      "ms": "Dipimpin oleh TOSIT dengan dukungan Cigref, organisasi-organisasi besar Eropa bergabung dengan pasukan dengan penerbit perangkat lunak OpenProject dan XWiki untuk memajukan",
+      "vi": "Dẫn đầu bởi TOSIT với sự hỗ trợ của Cigref, các tổ chức lớn ở châu Âu đang hợp tác với các nhà xuất bản phần mềm OpenProject và XWiki để phát triển một",
+      "fr": "Dirigé par TOSIT avec le soutien de Cigref, les grandes organisations européennes se joignent aux éditeurs de logiciels OpenProject et XWiki pour faire avancer une",
+      "es": "Dirigido por TOSIT con el apoyo de Cigref, las principales organizaciones europeas están uniendo fuerzas con los editores de software OpenProject y XWiki para avanzar en un",
+      "de": "Unter der Leitung von TOSIT mit Unterstützung von Cigref schließen sich große europäische Organisationen mit den Software-Publishern OpenProject und XWiki zusammen, um eine",
+      "zh-Hant": "在TOSIT的領導下,在Cigref的支援下,歐洲主要組織正與軟體出版商OpenProject和XWiki聯手推進一個"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 31 分 · 3 条评论",
+      "zh-Hant": "Hacker News 31 分 · 3 則留言",
+      "en": "31 points · 3 comments on Hacker News",
+      "ja": "Hacker News 31 ポイント · コメント 3 件",
+      "ko": "Hacker News 31점 · 댓글 3개",
+      "ms": "31 mata · 3 komen di Hacker News",
+      "vi": "31 điểm · 3 bình luận trên Hacker News",
+      "fr": "31 points · 3 commentaires sur Hacker News",
+      "es": "31 puntos · 3 comentarios en Hacker News",
+      "de": "31 Punkte · 3 Kommentare auf Hacker News"
+     },
+     "url": "https://www.cigref.fr/european-organizations-join-forces-to-advance-a-resilient-open-source-alternative",
+     "src": "cigref.fr",
+     "date": "2026-12-13",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50875702",
+     "title": {
+      "zh-Hans": "苹果的密码重置因错误而下线 503",
+      "zh-Hant": "蘋果的密碼重置因錯誤而下線 503",
+      "en": "Apple's password reset was offline with error 503",
+      "ja": "Appleのパスワードリセットはエラー503でオフラインでした",
+      "ko": "Apple의 비밀번호 재설정은 오류 503로 오프라인되었습니다.",
+      "ms": "Set ulang kata sandi milik Apple yang tidak aktif dengan kesalahan 503",
+      "vi": "Comment",
+      "fr": "La réinitialisation du mot de passe d'Apple était hors ligne avec erreur 503",
+      "es": "El restablecimiento de la contraseña de Apple estaba fuera de línea con el error 503",
+      "de": "Apples Passwort-Reset war offline mit Fehler 503"
+     },
+     "summary": {
+      "zh-Hans": "Hacker News 上的链接，原文来自 iforgot.apple.com。",
+      "zh-Hant": "Hacker News 上的連結，原文來自 iforgot.apple.com。",
+      "en": "Shared on Hacker News; original at iforgot.apple.com.",
+      "ja": "Hacker News で共有されたリンク。元記事は iforgot.apple.com にあります。",
+      "ko": "Hacker News에서 공유된 링크입니다. 원문은 iforgot.apple.com에 있습니다.",
+      "ms": "Dikongsi di Hacker News; artikel asal di iforgot.apple.com.",
+      "vi": "Được chia sẻ trên Hacker News; bài gốc tại iforgot.apple.com.",
+      "fr": "Partagé sur Hacker News ; original sur iforgot.apple.com.",
+      "es": "Compartido en Hacker News; original en iforgot.apple.com.",
+      "de": "Geteilt auf Hacker News; Original auf iforgot.apple.com."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 379 分 · 222 条评论",
+      "zh-Hant": "Hacker News 379 分 · 222 則留言",
+      "en": "379 points · 222 comments on Hacker News",
+      "ja": "Hacker News 379 ポイント · コメント 222 件",
+      "ko": "Hacker News 379점 · 댓글 222개",
+      "ms": "379 mata · 222 komen di Hacker News",
+      "vi": "379 điểm · 222 bình luận trên Hacker News",
+      "fr": "379 points · 222 commentaires sur Hacker News",
+      "es": "379 puntos · 222 comentarios en Hacker News",
+      "de": "379 Punkte · 222 Kommentare auf Hacker News"
+     },
+     "url": "https://iforgot.apple.com/",
+     "src": "iforgot.apple.com",
+     "date": "2026-12-13",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50876644",
+     "title": {
+      "zh-Hans": "我跟一个古老的回声点说话,把家乡变成了144平方千米的开放世界",
+      "zh-Hant": "我跟一個古老的回聲點說話,把家鄉變成了144平方千米的開放世界",
+      "en": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "ja": "古いエコー・ドットに話して、故郷を144km2のオープンワールドに変えました",
+      "ko": "나는 내 고향을 144 km2로 이전 에코 도트에 이야기하여 세계를 엽니 다",
+      "ms": "Saya mengubah kampung halaman saya menjadi dunia terbuka 144 km2 dengan berbicara dengan Echo Dot tua",
+      "vi": "Tôi biến quê hương tôi thành một thế giới mở rộng 144 km2 bằng cách nói chuyện với một chiếc Echo Dot cũ",
+      "fr": "J'ai transformé ma ville natale en un monde ouvert de 144 km2 en parlant à un vieux Echo Dot",
+      "es": "He convertido mi ciudad natal en un mundo abierto de 144 km2 hablando con un viejo Echo Dot",
+      "de": "Ich habe meine Heimatstadt in eine 144 km2 große offene Welt verwandelt, indem ich mit einem alten Echo Dot gesprochen habe"
+     },
+     "summary": {
+      "en": "I wired an old Echo Dot to Codex for voice-driven development. With Python, OpenStreetMap, Blender and Three.js, I built a 144 km² browser game of my hometown.",
+      "zh-Hans": "我把一个旧的Echo Dot给Codex用于语音驱动的开发. 与Python,OpenStreetMap,Blender和Tree.js一同打造了144 km2的家乡浏览器游戏.",
+      "ja": "古いEcho DotをCodexに有線して音声駆動の開発を行いました。 Python、OpenStreetMap、Blender、Three.jsを使って、故郷の144km2のブラウザゲームを作った。",
+      "ko": "나는 음성 중심 개발을 위한 Codex에 오래된 Echo Dot를 타전했습니다. Python, OpenStreetMap, Blender 및 Three.js를 사용하면 내 고향의 144km2 브라우저 게임을 만들었습니다.",
+      "ms": "Aku mengirim Echo Dot tua ke Kodeks untuk pengembangan voice-driven. Dengan Python, OpenStreetMap, Blender dan Three.js, saya membangun sebuah permainan peramban 144 km2 di kampung halaman saya.",
+      "vi": "Tôi đã nối một hệ thống Echo chấm cũ với Codex để phát triển giọng nói. Với Python, OpenStreetMap, Bleter và 3.js, tôi đã xây dựng một trò chơi trình duyệt 144 km2.",
+      "fr": "J'ai branché un ancien Echo Dot sur Codex pour un développement vocal. Avec Python, OpenStreetMap, Blender et Three.js, j'ai construit un jeu de navigateur de 144 km2 de ma ville natale.",
+      "es": "He cableado un viejo Echo Dot a Codex para el desarrollo impulsado por voz. Con Python, OpenStreetMap, Blender y Three.js, construí un juego de exploradores de 144 km2 de mi ciudad natal.",
+      "de": "Ich habe einen alten Echo Dot an Codex für die sprachgesteuerte Entwicklung verdrahtet. Mit Python, OpenStreetMap, Blender und Three.js habe ich ein 144 km2 großes Browserspiel meiner Heimatstadt aufgebaut.",
+      "zh-Hant": "我把一箇舊的Echo Dot給Codex用於語音驅動的開發. 與Python,OpenStreetMap,Blender和Tree.js一同打造了144 km2的家鄉瀏覽器遊戲."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 349 分 · 149 条评论",
+      "zh-Hant": "Hacker News 349 分 · 149 則留言",
+      "en": "349 points · 149 comments on Hacker News",
+      "ja": "Hacker News 349 ポイント · コメント 149 件",
+      "ko": "Hacker News 349점 · 댓글 149개",
+      "ms": "349 mata · 149 komen di Hacker News",
+      "vi": "349 điểm · 149 bình luận trên Hacker News",
+      "fr": "349 points · 149 commentaires sur Hacker News",
+      "es": "349 puntos · 149 comentarios en Hacker News",
+      "de": "349 Punkte · 149 Kommentare auf Hacker News"
+     },
+     "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+     "src": "quesma.com",
+     "date": "2026-12-13",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50879762",
+     "title": {
+      "zh-Hans": "Google Fi 添加Verizon作为第二个5G网络",
+      "zh-Hant": "Google Fi 新增Verizon作為第二個5G網路",
+      "en": "Google Fi adds Verizon as a second 5G network",
+      "ja": "Google Fi は 2 番目の 5G ネットワークとして Verizon を追加します。",
+      "ko": "Google Fi는 Verizon을 두 번째 5G 네트워크로 추가합니다.",
+      "ms": "Waffero Google Fi menambahkan Verizon sebagai jaringan 5G kedua",
+      "vi": "Google Fi thêm Verizon vào mạng 5G thứ hai",
+      "fr": "Google Fi ajoute Verizon comme deuxième réseau 5G",
+      "es": "Google Fi añade Verizon como segunda red 5G",
+      "de": "Google Fi fügt Verizon als zweites 5G-Netzwerk hinzu"
+     },
+     "summary": {
+      "en": "Google Fi Wireless is launching a new super network, combining two 5G networks with millions of Wi-Fi networks in one phone plan.",
+      "zh-Hans": "Google Fi Wireless正在推出一个新的超级网络,将两个5G网络与数百万个Wi-Fi网络合并在一个电话计划中.",
+      "ja": "Google Fi Wirelessは、新しいスーパーネットワークを立ち上げ、複数の5Gネットワークと複数のWi-Fiネットワークを1つの電話プランで組み合わせています。",
+      "ko": "Google Fi Wireless는 하나의 전화 계획에서 Wi-Fi 네트워크의 수백만과 두 개의 5G 네트워크를 결합하는 새로운 슈퍼 네트워크를 출시합니다.",
+      "ms": "Ubuntu Google Fi Wireless meluncurkan jaringan super baru, menggabungkan dua jaringan 5G dengan jutaan jaringan Wi-Fi dalam satu rencana telepon.",
+      "vi": "Google Fi Wireless đang phát triển một mạng siêu mới, kết hợp hai mạng 5G với hàng triệu mạng Wi-Fi trong một kế hoạch điện thoại.",
+      "fr": "Google Fi Wireless lance un nouveau super réseau, combinant deux réseaux 5G avec des millions de réseaux Wi-Fi dans un seul plan téléphonique.",
+      "es": "Google Fi Wireless está lanzando una nueva super red, combinando dos redes 5G con millones de redes Wi-Fi en un plan telefónico.",
+      "de": "Google Fi Wireless startet ein neues Supernetzwerk, das zwei 5G-Netzwerke mit Millionen von Wi-Fi-Netzwerken in einem Telefonplan kombiniert.",
+      "zh-Hant": "Google Fi Wireless正在推出一個新的超級網路,將兩個5G網路與數百萬個Wi-Fi網路合併在一個電話計劃中."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 234 分 · 169 条评论",
+      "zh-Hant": "Hacker News 234 分 · 169 則留言",
+      "en": "234 points · 169 comments on Hacker News",
+      "ja": "Hacker News 234 ポイント · コメント 169 件",
+      "ko": "Hacker News 234점 · 댓글 169개",
+      "ms": "234 mata · 169 komen di Hacker News",
+      "vi": "234 điểm · 169 bình luận trên Hacker News",
+      "fr": "234 points · 169 commentaires sur Hacker News",
+      "es": "234 puntos · 169 comentarios en Hacker News",
+      "de": "234 Punkte · 169 Kommentare auf Hacker News"
+     },
+     "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+     "src": "blog.google",
+     "date": "2026-12-13",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50880412",
+     "title": {
+      "zh-Hans": "全球出水量",
+      "zh-Hant": "全球出水量",
+      "en": "Global Azure Outage",
+      "ja": "グローバルなAzure Outage",
+      "ko": "글로벌 Azure 아웃리지",
+      "ms": "Ketinggalan Global Azure",
+      "vi": "Hậu quả toàn cầu",
+      "fr": "Fuite globale d'azur",
+      "es": "Global Azure Outage",
+      "de": "Globaler Azure-Ausfall"
+     },
+     "summary": {
+      "en": "Check the current Azure health status and view past incidents.",
+      "zh-Hans": "请检查azure目前的健康状况并查看过去的事件。",
+      "ja": "現在のAzure健康状態を確認し、過去のインシデントを表示してください。",
+      "ko": "현재 Azure 건강 상태를 확인하고 과거 사건을 볼 수 있습니다.",
+      "ms": "Periksa status kesehatan Azure saat ini dan lihat insiden masa lalu.",
+      "vi": "Kiểm tra tình trạng sức khỏe Azure hiện tại và xem những sự cố đã qua.",
+      "fr": "Vérifiez l'état de santé actuel d'Azure et visualisez les incidents passés.",
+      "es": "Compruebe el estado actual de salud de Azure y ver incidentes pasados.",
+      "de": "Überprüfen Sie den aktuellen Azure-Gesundheitsstatus und sehen Sie vergangene Vorfälle an.",
+      "zh-Hant": "請檢查azure目前的健康狀況並檢視過去的事件。"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 242 分 · 55 条评论",
+      "zh-Hant": "Hacker News 242 分 · 55 則留言",
+      "en": "242 points · 55 comments on Hacker News",
+      "ja": "Hacker News 242 ポイント · コメント 55 件",
+      "ko": "Hacker News 242점 · 댓글 55개",
+      "ms": "242 mata · 55 komen di Hacker News",
+      "vi": "242 điểm · 55 bình luận trên Hacker News",
+      "fr": "242 points · 55 commentaires sur Hacker News",
+      "es": "242 puntos · 55 comentarios en Hacker News",
+      "de": "242 Punkte · 55 Kommentare auf Hacker News"
+     },
+     "url": "https://azure.status.microsoft/en-us/status",
+     "src": "azure.status.microsoft",
+     "date": "2026-12-13",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50875205",
+     "title": {
+      "zh-Hans": "织物在极端高温下将皮肤冷却至12°C",
+      "zh-Hant": "織物在極端高溫下將皮膚冷卻至12°C",
+      "en": "Engineered fabric cools skin by up to 12°C in extreme heat",
+      "ja": "設計されていた生地は極度な熱の12°Cまでの皮を冷却します",
+      "ko": "엔지니어 직물은 극단적인 열에 있는 12°C까지 피부에 의하여 냉각합니다",
+      "ms": "Kain buatan mesin mendinginkan kulit hingga 12°C dalam panas yang ekstrem",
+      "vi": "Lớp vải được kỹ thuật làm mát da với nhiệt độ cao đến 12°C",
+      "fr": "Le tissu d'ingénierie refroidit la peau jusqu'à 12°C en chaleur extrême",
+      "es": "Tejido diseñado enfría la piel hasta 12°C en calor extremo",
+      "de": "Technischer Stoff kühlt Haut bei extremer Hitze um bis zu 12°C"
+     },
+     "summary": {
+      "en": "Researchers at King Abdullah University of Science and Technology (KAUST) have developed a textile that keeps skin cooler than cotton in extreme heat while suppressing bacteria associated with…",
+      "zh-Hans": "阿卜杜拉国王科技大学(KAUST)的研究人员开发了一种使皮肤比棉花更凉爽的纺织,同时抑制与.有关的细菌.",
+      "ja": "キング・アブドゥラ大学の科学と技術の研究者(KAUST)は、皮膚のクーラーを綿よりも極端な熱で保つ繊維を開発し、細菌を抑制しながら...",
+      "ko": "King Abdullah University of Science and Technology (KAUST)의 연구자들은 극한 열보다 피부 냉각기를 유지하고 박테리아를 억제하는 동안 ...",
+      "ms": "Para peneliti di King Abdullah University of Science and Technology (KAUST) telah mengembangkan tekstil yang membuat kulit lebih dingin daripada kapas dalam keadaan panas yang ekstrem sambil menekan bakteri yang berhubungan dengan...",
+      "vi": "Các nhà nghiên cứu tại Đại học Khoa học và Công nghệ King Abdullah đã phát triển một loại vải dệt giữ cho da mát hơn là bông trong nhiệt độ cực độ trong khi ngăn chặn vi khuẩn liên kết với...",
+      "fr": "Des chercheurs de la King Abdullah University of Science and Technology (KAUST) ont développé un textile qui maintient la peau plus froide que le coton dans la chaleur extrême tout en supprimant les bactéries associées à...",
+      "es": "Investigadores de la Universidad de Ciencia y Tecnología del Rey Abdullah (KAUST) han desarrollado un textil que mantiene la piel más fría que el algodón en calor extremo mientras reprime bacterias asociadas con...",
+      "de": "Forscher der King Abdullah University of Science and Technology (KAUST) haben ein Textil entwickelt, das die Haut in extremer Hitze kühler hält als Baumwolle, während es gleichzeitig Bakterien unterdrückt, die mit der Krankheit in Verbindung gebracht werden.",
+      "zh-Hant": "阿卜杜拉國王科技大學(KAUST)的研究人員開發了一種使皮膚比棉花更涼爽的紡織,同時抑制與.有關的細菌."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 293 分 · 130 条评论",
+      "zh-Hant": "Hacker News 293 分 · 130 則留言",
+      "en": "293 points · 130 comments on Hacker News",
+      "ja": "Hacker News 293 ポイント · コメント 130 件",
+      "ko": "Hacker News 293점 · 댓글 130개",
+      "ms": "293 mata · 130 komen di Hacker News",
+      "vi": "293 điểm · 130 bình luận trên Hacker News",
+      "fr": "293 points · 130 commentaires sur Hacker News",
+      "es": "293 puntos · 130 comentarios en Hacker News",
+      "de": "293 Punkte · 130 Kommentare auf Hacker News"
+     },
+     "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+     "src": "kaust.edu.sa",
+     "date": "2026-12-13",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    }
+   ],
+   "follow": [
+    {
+     "id": "gh-1493835409",
+     "title": {
+      "zh-Hans": "huami1314/Facet",
+      "zh-Hant": "huami1314/Facet",
+      "en": "huami1314/Facet",
+      "ja": "huami1314/Facet",
+      "ko": "huami1314/Facet",
+      "ms": "huami1314/Facet",
+      "vi": "huami1314/Facet",
+      "fr": "huami1314/Facet",
+      "es": "huami1314/Facet",
+      "de": "huami1314/Facet"
+     },
+     "summary": {
+      "en": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "zh-Hans": "iOS钱包卡面,状态栏和系统定制工具(iOS 16.0–27.3 RC)",
+      "ja": "iOSウォレットカード面、ステータスバー、システムカスタマイズユーティリティ(iOS 16.0～27.3 RC)",
+      "ko": "iOS 지갑 카드 얼굴, 상태 바 및 시스템 사용자 정의 유틸리티 (iOS 16.0–27.3 RC)",
+      "ms": "muka kartu iOS Walet, utilitas kustomisasi sistem & status bar status & (iOS 16.0–27.3 RC)",
+      "vi": "iOS ví mặt thẻ, thanh trạng thái & tiện ích tùy chỉnh hệ thống (iOS 16. 0–27.3 RC)",
+      "fr": "iOS utilitaire de personnalisation de carte de portefeuille, barre d'état et système (iOS 16.0–27.3 RC)",
+      "es": "cara de tarjeta iOS Wallet, barra de estado &amp; utilidad de personalización del sistema (iOS 16.0–27.3 RC)",
+      "de": "iOS Wallet Kartenblatt, Statusleiste und Systemanpassungsprogramm (iOS 16.0-27.3 RC)",
+      "zh-Hant": "iOS錢包卡面,狀態列和系統定製工具(iOS 16.0–27.3 RC)"
+     },
+     "fact": {
+      "zh-Hans": "GitHub 789 星",
+      "zh-Hant": "GitHub 789 星",
+      "en": "789 stars on GitHub",
+      "ja": "GitHub スター 789",
+      "ko": "GitHub 스타 789개",
+      "ms": "789 bintang di GitHub",
+      "vi": "789 sao trên GitHub",
+      "fr": "789 étoiles sur GitHub",
+      "es": "789 estrellas en GitHub",
+      "de": "789 Sterne auf GitHub"
+     },
+     "url": "https://github.com/huami1314/Facet",
+     "src": "github.com",
+     "date": "2026-12-12",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-13",
    "path": "digest/2026-12-13/",
