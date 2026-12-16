@@ -1,6 +1,1212 @@
 {
- "latest": "2026-12-14",
+ "latest": "2026-12-16",
  "digests": [
+  {
+   "date": "2026-12-16",
+   "path": "digest/2026-12-16/",
+   "kind": "daily",
+   "auto": true,
+   "cutoff": "2026-12-15T23:30:00Z",
+   "generated": "2026-12-16T10:16:27Z",
+   "new_count": 89,
+   "title": {
+    "zh-Hans": "早间技术热点 · 2026-12-16",
+    "zh-Hant": "早間技術熱點 · 2026-12-16",
+    "en": "Morning tech digest · 2026-12-16",
+    "ja": "朝のテックダイジェスト · 2026-12-16",
+    "ko": "아침 테크 다이제스트 · 2026-12-16",
+    "ms": "Ringkasan teknologi pagi · 2026-12-16",
+    "vi": "Bản tin công nghệ buổi sáng · 2026-12-16",
+    "fr": "Digest tech du matin · 2026-12-16",
+    "es": "Resumen tecnológico matinal · 2026-12-16",
+    "de": "Morgendlicher Tech-Digest · 2026-12-16"
+   },
+   "lede": {
+    "zh-Hans": "上海时间 2026-12-16 07:30 自动生成：从上一期以来 OPC Radar 新收录的 89 条信号里，按热度挑出最值得看的内容。",
+    "zh-Hant": "上海時間 2026-12-16 07:30 自動生成：從上一期以來 OPC Radar 新收錄的 89 條信號裡，按熱度挑出最值得看的內容。",
+    "en": "Generated automatically at 07:30 Asia/Shanghai on 2026-12-16: the hottest of the 89 signals OPC Radar picked up since the previous issue.",
+    "ja": "2026-12-16 07:30（上海時間）に自動生成：前号以降に OPC Radar が新たに拾った 89 件のシグナルから、注目度の高いものを選びました。",
+    "ko": "2026-12-16 07:30(상하이 시간)에 자동 생성: 지난 호 이후 OPC Radar가 새로 수집한 신호 89개 중 가장 주목받는 것을 골랐습니다.",
+    "ms": "Dijana secara automatik pada 07:30 waktu Shanghai, 2026-12-16: isyarat paling hangat daripada 89 isyarat baharu yang dikutip OPC Radar sejak isu sebelumnya.",
+    "vi": "Tự động tạo lúc 07:30 giờ Thượng Hải ngày 2026-12-16: những tín hiệu nổi bật nhất trong 89 tín hiệu mới OPC Radar thu thập từ số trước.",
+    "fr": "Généré automatiquement à 07:30 heure de Shanghai le 2026-12-16 : les plus marquants des 89 signaux repérés par OPC Radar depuis le numéro précédent.",
+    "es": "Generado automáticamente a las 07:30 hora de Shanghái del 2026-12-16: lo más destacado de las 89 señales que OPC Radar recogió desde el número anterior.",
+    "de": "Automatisch erstellt um 07:30 Uhr Shanghai-Zeit am 2026-12-16: das Wichtigste aus 89 neuen Signalen, die OPC Radar seit der letzten Ausgabe gesammelt hat."
+   },
+   "label": {
+    "zh-Hans": "早间技术热点",
+    "zh-Hant": "早間技術熱點",
+    "en": "Morning tech digest",
+    "ja": "朝のテックダイジェスト",
+    "ko": "아침 테크 다이제스트",
+    "ms": "Ringkasan teknologi pagi",
+    "vi": "Bản tin công nghệ buổi sáng",
+    "fr": "Digest tech du matin",
+    "es": "Resumen tecnológico matinal",
+    "de": "Morgendlicher Tech-Digest"
+   },
+   "top": [
+    {
+     "id": "hn-50889013",
+     "title": {
+      "zh-Hans": "深层Seek-v4.1-Flash-1214",
+      "zh-Hant": "深層Seek-v4.1-Flash-1214",
+      "en": "DeepSeek-v4.1-Flash-1214",
+      "ja": "DeepSeek-v4.1-フラッシュ-1214",
+      "ko": "DeepSeek-v4.1 플래시-1214",
+      "ms": "(Inggris) DeepSeek-v4.1-Flash-1214",
+      "vi": "DeepSek-v4.1-Fsh-1214",
+      "fr": "DeepSeek-v4.1-Flash-1214",
+      "es": "DeepSeek-v4.1-Flash-1214",
+      "de": "DeepSeek-v4.1-Flash-1214"
+     },
+     "summary": {
+      "zh-Hans": "Hacker News 上的链接，原文来自 api-docs.deepseek.com。",
+      "zh-Hant": "Hacker News 上的連結，原文來自 api-docs.deepseek.com。",
+      "en": "Shared on Hacker News; original at api-docs.deepseek.com.",
+      "ja": "Hacker News で共有されたリンク。元記事は api-docs.deepseek.com にあります。",
+      "ko": "Hacker News에서 공유된 링크입니다. 원문은 api-docs.deepseek.com에 있습니다.",
+      "ms": "Dikongsi di Hacker News; artikel asal di api-docs.deepseek.com.",
+      "vi": "Được chia sẻ trên Hacker News; bài gốc tại api-docs.deepseek.com.",
+      "fr": "Partagé sur Hacker News ; original sur api-docs.deepseek.com.",
+      "es": "Compartido en Hacker News; original en api-docs.deepseek.com.",
+      "de": "Geteilt auf Hacker News; Original auf api-docs.deepseek.com."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 2325 分 · 997 条评论",
+      "zh-Hant": "Hacker News 2325 分 · 997 則留言",
+      "en": "2325 points · 997 comments on Hacker News",
+      "ja": "Hacker News 2325 ポイント · コメント 997 件",
+      "ko": "Hacker News 2325점 · 댓글 997개",
+      "ms": "2325 mata · 997 komen di Hacker News",
+      "vi": "2325 điểm · 997 bình luận trên Hacker News",
+      "fr": "2325 points · 997 commentaires sur Hacker News",
+      "es": "2325 puntos · 997 comentarios en Hacker News",
+      "de": "2325 Punkte · 997 Kommentare auf Hacker News"
+     },
+     "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+     "src": "api-docs.deepseek.com",
+     "date": "2026-12-14",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50889013"
+     ],
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50888574",
+     "title": {
+      "zh-Hans": "GitHub 赞助商仍不给开源devs上千美元",
+      "zh-Hant": "GitHub 贊助商仍不給開源devs上千美元",
+      "en": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "ja": "GitHub のスポンサーは、オープンソースの開発者に数千ドルも支払いません。",
+      "ko": "GitHub 스폰서는 여전히 수천 달러를 지불하지 않고 소스 devs를 엽니 다",
+      "ms": "\\\"GitHub Sponsors\\\" masih belum membayar ribuan dolar untuk membuka sumber devs",
+      "vi": "Nhà tài trợ GitHub vẫn không trả hàng ngàn đô la để mở mã nguồn devs",
+      "fr": "GitHub Sponsors ne paie toujours pas des milliers de dollars à des devs open source",
+      "es": "GitHub Sponsors todavía no está pagando miles de dólares para los devs de código abierto",
+      "de": "GitHub Sponsors zahlt immer noch nicht Tausende von Dollar an Open-Source-Entwickler"
+     },
+     "summary": {
+      "en": "recently GitHub Sponsors took a $1k fee on a $1k donation from @hyperknot, while GitHub quickly fixed that bug due to bad publicity, they’re still ignoring another bug I reported in 2025 that’s…",
+      "zh-Hans": "最近GitHub赞助商从@hyperknot的1美元捐款中收取了1美元的费用,而GitHub由于宣传不良而迅速修好了这个bug,",
+      "ja": "最近、GitHubスポンサーは@hyperknotから$ 1kの寄付で$ 1kの手数料を払っていましたが、GitHubは悪い宣伝のためにバグを迅速に修正しましたが、2025で報告した別のバグはまだ無視しています...",
+      "ko": "최근 GitHub Sponsors는 @hyperknot에서 $ 1k 기부금에 $ 1k 수수료를 가져왔다. GitHub는 나쁜 공개로 인해 버그를 신속하게 고정하면서 여전히 2025에보고 된 다른 버그를 무시하고 있습니다 ...",
+      "ms": "Baru-baru ini GitHub Sponsors mengambil biaya $1k pada donasi $1k dari @hyperknot, sementara GitHub dengan cepat memperbaiki bug itu karena publisitas buruk, mereka masih mengabaikan bug lain yang saya laporkan pada tahun 2025 yang...",
+      "vi": "Gần đây, các nhà tài trợ GitHub Spesonsors đã nhận một khoản phí $1k đóng góp từ @hyperknot, trong khi GitHub nhanh chóng sửa chữa lỗi này vì công khai xấu, họ vẫn lờ đi một lỗi khác mà tôi báo cáo vào năm 2025...",
+      "fr": "récemment GitHub sponsors pris un frais de $1k sur un don de $1k de @hyperknot, tandis que GitHub a rapidement corrigé ce bug en raison de mauvaise publicité, ils sont toujours ignorer un autre bug que j'ai rapporté en 2025 que...",
+      "es": "Recientemente GitHub Sponsors tomó un cargo de $1k en una donación de $1k de @hyperknot, mientras que GitHub rápidamente solucionó ese error debido a mala publicidad, todavía están ignorando otro error que reporté en 2025 que...",
+      "de": "Vor kurzem nahmen GitHub Sponsoren eine Gebühr von $ 1k für eine Spende von @hyperknot, während GitHub diesen Fehler aufgrund schlechter Werbung schnell behoben hat, ignorieren sie immer noch einen anderen Fehler, den ich im Jahr 2025 gemeldet habe.",
+      "zh-Hant": "最近GitHub贊助商從@hyperknot的1美元捐款中收取了1美元的費用,而GitHub由於宣傳不良而迅速修好了這個bug,"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 1757 分 · 278 条评论",
+      "zh-Hant": "Hacker News 1757 分 · 278 則留言",
+      "en": "1757 points · 278 comments on Hacker News",
+      "ja": "Hacker News 1757 ポイント · コメント 278 件",
+      "ko": "Hacker News 1757점 · 댓글 278개",
+      "ms": "1757 mata · 278 komen di Hacker News",
+      "vi": "1757 điểm · 278 bình luận trên Hacker News",
+      "fr": "1757 points · 278 commentaires sur Hacker News",
+      "es": "1757 puntos · 278 comentarios en Hacker News",
+      "de": "1757 Punkte · 278 Kommentare auf Hacker News"
+     },
+     "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+     "src": "tadhglewis.dev",
+     "date": "2026-12-14",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50888574"
+     ],
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50899404",
+     "title": {
+      "zh-Hans": "GPT-6.3 Astra是一只在视频创作和3D建模上的野兽.",
+      "zh-Hant": "GPT-6.3 Astra是一隻在影片創作和3D建模上的野獸.",
+      "en": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "ja": "GPT-6.3 Astraは、ビデオ作成と3Dモデリングで獣です",
+      "ko": "GPT-6.3 Astra는 비디오 제작 및 3D 모델링에서 짐승입니다.",
+      "ms": "Andika GPT-6.3 Astra adalah binatang buas dalam pembuatan video dan pemodelan 3D",
+      "vi": "GPT-6.3 Astra là một con thú tại tạo ra video và mô hình 3D",
+      "fr": "GPT-6.3 Astra est une bête à la création vidéo et à la modélisation 3D",
+      "es": "GPT-6.3 Astra es una bestia en la creación de vídeo y modelado 3D",
+      "de": "GPT-6.3 Astra ist ein Biest bei der Videoerstellung und 3D-Modellierung"
+     },
+     "summary": {
+      "en": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for 2D and 3D…",
+      "zh-Hans": "Astra是其2D和3D的天赋.",
+      "ja": "それは一般的に約48時間利用可能であるが、それはすぐにOpenAIの新しいGPT-6.3 Astraの最も印象的な機能の1つが2Dと3Dのためのその才能であることを明らかになっています...",
+      "ko": "일반적으로 약 48 시간 동안 사용할 수 있지만, OpenAI의 새로운 GPT-6.3 Astra의 가장 인상적인 기능 중 하나는 2D 및 3D에 대한 재능입니다 ...",
+      "ms": "Ini hanya tersedia selama sekitar 48 jam, tetapi dengan cepat menjadi jelas bahwa salah satu kemampuan yang paling mengesankan dari GPT-6.3 Astra baru OpenAI adalah bakatnya untuk 2D dan 3D...",
+      "vi": "Thường thì nó chỉ có trong khoảng 48 giờ, nhưng rõ ràng là một trong những khả năng gây ấn tượng nhất của GPT-6.3 Astra là tài năng của nó cho 2D và 3D...",
+      "fr": "Il n'était généralement disponible que pendant environ 48 heures, mais il devient vite évident que l'une des capacités les plus impressionnantes d'OpenAIs nouveau GPT-6.3 Astra est son talent pour 2D et 3D...",
+      "es": "Sólo ha estado disponible generalmente durante aproximadamente 48 horas, pero rápidamente se está haciendo evidente que una de las capacidades más impresionantes del nuevo GPT-6.3 Astra es su talento para 2D y 3D...",
+      "de": "Es ist nur seit etwa 48 Stunden verfügbar, aber es wird schnell offensichtlich, dass eine der beeindruckendsten Fähigkeiten von OpenAIs neuem GPT-6.3 Astra sein Talent für 2D und 3D ist.",
+      "zh-Hant": "Astra是其2D和3D的天賦."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 899 分 · 429 条评论",
+      "zh-Hant": "Hacker News 899 分 · 429 則留言",
+      "en": "899 points · 429 comments on Hacker News",
+      "ja": "Hacker News 899 ポイント · コメント 429 件",
+      "ko": "Hacker News 899점 · 댓글 429개",
+      "ms": "899 mata · 429 komen di Hacker News",
+      "vi": "899 điểm · 429 bình luận trên Hacker News",
+      "fr": "899 points · 429 commentaires sur Hacker News",
+      "es": "899 puntos · 429 comentarios en Hacker News",
+      "de": "899 Punkte · 429 Kommentare auf Hacker News"
+     },
+     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+     "src": "simonwillison.net",
+     "date": "2026-12-15",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50899404"
+     ],
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50890747",
+     "title": {
+      "zh-Hans": "问韩:如何应对AI焦虑?.",
+      "zh-Hant": "問韓:如何應對AI焦慮?.",
+      "en": "Ask HN: How do you deal with AI anxiety?",
+      "ja": "HNを尋ねる:AI不安に対処する方法は?",
+      "ko": "HN: AI 불안을 어떻게 처리합니까?",
+      "ms": "Tanya HN: Bagaimana Anda mengatasi kekhawatiran AI?",
+      "vi": "Bạn đối phó thế nào với nỗi lo lắng của Al?",
+      "fr": "Demandez à HN: Comment traitez-vous l'anxiété de l'IA?",
+      "es": "Pregúntele a HN: ¿Cómo lidiar con la ansiedad de IA?",
+      "de": "Fragen Sie HN: Wie gehen Sie mit KI-Angst um?"
+     },
+     "summary": {
+      "en": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by…",
+      "zh-Hans": "过去几年来,我一直很疲惫,因为我被分成两部分,一方面试图说服自己,AI的歇斯底里有很大一部分是部分制造的(很多的星际迷航,谎言由.",
+      "ja": "最後の数年は、AIの誇大部分が部分的に製造されていることを自分自身を説得しようとしている間に分割されているので、私を疲れていました(多くの占星術、嘘をつく...",
+      "ko": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by…",
+      "ms": "Beberapa tahun terakhir telah melelahkan bagi saya karena saya telah terpecah antara mencoba untuk meyakinkan diri sendiri bahwa bagian besar dari hipe AI sebagian diproduksi (banyak astroturfing, berbohong oleh ...",
+      "vi": "Vài năm qua đã làm tôi kiệt sức vì tôi đã bị chia cắt giữa việc cố gắng thuyết phục bản thân rằng một phần lớn của tổ chức Al hype là một phần sản xuất (một phần của việc đo độ cao thiên thể, nói dối bởi...",
+      "fr": "Les deux dernières années ont été épuisantes pour moi car j'ai été divisé entre essayer de me convaincre qu'une grande partie de l'hype AI est en partie fabriqué (un...",
+      "es": "Los últimos dos años han sido agotadores para mí ya que he estado dividido entre tratar de convencerme de que una gran parte de la hipa AI está parcialmente fabricada (mucho astr...",
+      "de": "Die letzten paar Jahre waren anstrengend für mich, da ich gespalten war zwischen dem Versuch, mich davon zu überzeugen, dass ein großer Teil des KI-Hypes teilweise hergestellt wird (viel Astroturfing, liegend).",
+      "zh-Hant": "過去幾年來,我一直很疲憊,因為我被分成兩部分,一方面試圖說服自己,AI的歇斯底里有很大一部分是部分製造的(很多的星際迷航,謊言由."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 669 分 · 750 条评论",
+      "zh-Hant": "Hacker News 669 分 · 750 則留言",
+      "en": "669 points · 750 comments on Hacker News",
+      "ja": "Hacker News 669 ポイント · コメント 750 件",
+      "ko": "Hacker News 669점 · 댓글 750개",
+      "ms": "669 mata · 750 komen di Hacker News",
+      "vi": "669 điểm · 750 bình luận trên Hacker News",
+      "fr": "669 points · 750 commentaires sur Hacker News",
+      "es": "669 puntos · 750 comentarios en Hacker News",
+      "de": "669 Punkte · 750 Kommentare auf Hacker News"
+     },
+     "url": "https://news.ycombinator.com/item?id=50890747",
+     "src": "news.ycombinator.com",
+     "date": "2026-12-14",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50909348",
+     "title": {
+      "zh-Hans": "打开Pilot 1.0",
+      "zh-Hant": "開啟Pilot 1.0",
+      "en": "OpenPilot 1.0",
+      "ja": "オープンパイロット 1.0",
+      "ko": "오픈파이어 1.0",
+      "ms": "BukaPilot 1.0",
+      "vi": "OpenPlot 1. 0",
+      "fr": "OpenPilot 1.0",
+      "es": "OpenPilot 1.0",
+      "de": "OpenPilot 1.0"
+     },
+     "summary": {
+      "en": "Ten years after the launch of the openpilot alpha, openpilot 1.0 is here: steering, gas, and brakes from one end-to-end driving model.",
+      "zh-Hans": "开通驾驶α推出十年后,开通驾驶1.0就在这里:从一个端到端的驱动模型中制导,燃气,制动.",
+      "ja": "openpilot alpha の起動から 10 年後、openpilot 1.0 は 1 つのエンドツーエンドの運転モデルからのステアリング、ガスおよびブレーキです。",
+      "ko": "openpilot 알파의 발사 후에 10 년, openpilot 1.0는 여기 있습니다: 1개의 끝에 끝 구동 모형에서 조타, 가스 및 브레이크.",
+      "ms": "Sepuluh tahun setelah peluncuran openpilot alpha, openpilot 1.0 ada di sini: kemudi, gas, dan rem dari satu model penggerak end-to-end.",
+      "vi": "Mười năm sau khi phi công Alpha mở, phi công 1. 1. 0 ở đây: lái, ga và phanh từ mô hình lái cuối đến cuối.",
+      "fr": "Dix ans après le lancement du pilote ouvert alpha, le pilote ouvert 1.0 est ici : direction, gaz et freins d'un modèle de conduite de bout en bout.",
+      "es": "Diez años después del lanzamiento del alfa openpilot, openpilot 1.0 está aquí: dirección, gas y frenos de un modelo de conducción de extremo a extremo.",
+      "de": "Zehn Jahre nach dem Start des openpilot alpha ist openpilot 1.0 da: Lenkung, Gas und Bremsen aus einem End-to-End-Fahrmodell.",
+      "zh-Hant": "開通駕駛α推出十年後,開通駕駛1.0就在這裡:從一個端到端的驅動模型中制導,燃氣,制動."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 573 分 · 224 条评论",
+      "zh-Hant": "Hacker News 573 分 · 224 則留言",
+      "en": "573 points · 224 comments on Hacker News",
+      "ja": "Hacker News 573 ポイント · コメント 224 件",
+      "ko": "Hacker News 573점 · 댓글 224개",
+      "ms": "573 mata · 224 komen di Hacker News",
+      "vi": "573 điểm · 224 bình luận trên Hacker News",
+      "fr": "573 points · 224 commentaires sur Hacker News",
+      "es": "573 puntos · 224 comentarios en Hacker News",
+      "de": "573 Punkte · 224 Kommentare auf Hacker News"
+     },
+     "url": "https://blog.comma.ai/openpilot1.0/",
+     "src": "blog.comma.ai",
+     "date": "2026-12-15",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50909348"
+     ],
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50911482",
+     "title": {
+      "zh-Hans": "双子座决定2",
+      "zh-Hant": "雙子座決定2",
+      "en": "Gemini Decision 2",
+      "ja": "ジェミニの決定 2",
+      "ko": "Gemini 결정 2",
+      "ms": "Pengambilan Keputusan Gemini 2",
+      "vi": "Quyết định của Song Tử 2",
+      "fr": "Décision Gemini 2",
+      "es": "Decisión Gemini 2",
+      "de": "Zwillingsbeschluss 2"
+     },
+     "summary": {
+      "en": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+      "zh-Hans": "双子座决定2:更快的前沿决定 API升级 长文、多式联运和路由任务大有收获",
+      "ja": "Gemini Decision 2:長いコンテキスト、マルチモーダル、およびルーティングタスクで大きな利益とより速く、フロンティアの意思決定APIのアップグレード。",
+      "ko": "Gemini Decision 2: 더 빠르고, 더 빠른, 더 빠른 Decisions API 업그레이드는 긴 텍스트, 다중 상태 및 라우팅 작업에서 큰 이득.",
+      "ms": "Keputusan Gemini 2: yang lebih cepat, keputusan perbatasan API upgrade dengan keuntungan besar dalam panjang-konteks, multimodal, dan routing tugas.",
+      "vi": "Quyết định thứ 2 là một quyết định nhanh hơn, biên giới nâng cấp ARI với lợi thế lớn trong văn bản dài, đa động tác và công việc định tuyến.",
+      "fr": "Décision Gemini 2 : une mise à niveau plus rapide de l'API de décisions frontalières avec de grands gains dans les tâches de long-contexte, multimodal et de routage.",
+      "es": "Gemini Decisión 2: una actualización más rápida de la API de Decisiones de frontera con grandes ganancias en tareas de largo contexto, multimodal y de enrutamiento.",
+      "de": "Zwillinge Entscheidung 2: ein schnelleres, Border Decisions API-Upgrade mit großen Vorteilen bei Long-Kontext-, Multimodal- und Routing-Aufgaben.",
+      "zh-Hant": "雙子座決定2:更快的前沿決定 API升級 長文、多式聯運和路由任務大有收穫"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 163 分 · 59 条评论",
+      "zh-Hant": "Hacker News 163 分 · 59 則留言",
+      "en": "163 points · 59 comments on Hacker News",
+      "ja": "Hacker News 163 ポイント · コメント 59 件",
+      "ko": "Hacker News 163점 · 댓글 59개",
+      "ms": "163 mata · 59 komen di Hacker News",
+      "vi": "163 điểm · 59 bình luận trên Hacker News",
+      "fr": "163 points · 59 commentaires sur Hacker News",
+      "es": "163 puntos · 59 comentarios en Hacker News",
+      "de": "163 Punkte · 59 Kommentare auf Hacker News"
+     },
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+     "src": "blog.google",
+     "date": "2026-12-15",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50911482"
+     ],
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50910525",
+     "title": {
+      "zh-Hans": "隐私和安全通知:健康100个人健康记录隐私政策",
+      "zh-Hant": "隱私和安全通知:健康100個人健康記錄隱私政策",
+      "en": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "ja": "プライバシーとセキュリティの通知: Health100 Personal Health Recordsプライバシーポリシー",
+      "ko": "개인정보 및 보안 고지: Health100 Personal Health Records 개인 정보 보호 정책",
+      "ms": "Pemberitahuan Privasi dan Keamanan: Kebijakan Privasi Catatan Kesehatan Pribadi Kesehatan Kesehatan Kesehatan Kesehatan Kesehatan Kesehatan Kesehatan Kesehatan Kesehatan Kesehatan Kesehatan Kesehatan Kesehatan Kesehatan Kesehatan Kesehatan Kesehatan Kesehatan Kesehatan Kesehatan Kesehatan Kesehatan Kesehatan Kesehatan Kesehatan Kesehatan Kesehatan Kesehatan",
+      "vi": "Bình luận về quyền riêng tư và an ninh: Sức khỏe 100",
+      "fr": "Avis de confidentialité et de sécurité : Santé100 Dossiers personnels de santé Politique de confidentialité",
+      "es": "Aviso de privacidad y seguridad: Health100 Personal Health Records Política de privacidad",
+      "de": "Datenschutz- und Sicherheitshinweis: Health100 Personal Health Records Datenschutzerklärung"
+     },
+     "summary": {
+      "en": "Health100 is a health app and web platform connecting health records, prescriptions, appointments and benefits with Haio, your personal AI health assistant.",
+      "zh-Hans": "Health100是一个健康应用和网络平台,将健康记录,处方,预约和福利与您个人AI健康助理Haio连接起来.",
+      "ja": "Health100は、健康記録、処方箋、予約と利点をHuao、あなたの個人的なAIの健康アシスタントと接続する健康アプリとWebプラットフォームです。",
+      "ko": "Health100은 건강 앱과 웹 플랫폼으로 건강 기록, 처방전, 약속 및 혜택을 Haio, 개인 AI 건강 보조.",
+      "ms": "Health100 adalah aplikasi kesehatan dan platform web yang menghubungkan catatan kesehatan, resep, janji temu dan manfaat dengan Haio, asisten kesehatan AI pribadi Anda.",
+      "vi": "Health100 là một ứng dụng sức khỏe và nền tảng web kết nối hồ sơ sức khỏe, kê đơn thuốc, hẹn và lợi ích với Haio, trợ lý y tế cá nhân của bạn.",
+      "fr": "Health100 est une application de santé et une plate-forme Web reliant les dossiers de santé, les ordonnances, les rendez-vous et les avantages avec Haio, votre assistant personnel en santé de l'IA.",
+      "es": "Health100 es una aplicación de salud y una plataforma web que conecta registros de salud, recetas, citas y beneficios con Haio, su asistente de salud de AI personal.",
+      "de": "Health100 ist eine Gesundheits-App und Web-Plattform, die Gesundheitsakten, Rezepte, Termine und Vorteile mit Haio, Ihrem persönlichen KI-Gesundheitsassistenten, verbindet.",
+      "zh-Hant": "Health100是一個健康應用和網路平臺,將健康記錄,處方,預約和福利與您個人AI健康助理Haio連線起來."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 331 分 · 98 条评论",
+      "zh-Hant": "Hacker News 331 分 · 98 則留言",
+      "en": "331 points · 98 comments on Hacker News",
+      "ja": "Hacker News 331 ポイント · コメント 98 件",
+      "ko": "Hacker News 331점 · 댓글 98개",
+      "ms": "331 mata · 98 komen di Hacker News",
+      "vi": "331 điểm · 98 bình luận trên Hacker News",
+      "fr": "331 points · 98 commentaires sur Hacker News",
+      "es": "331 puntos · 98 comentarios en Hacker News",
+      "de": "331 Punkte · 98 Kommentare auf Hacker News"
+     },
+     "url": "https://www.health100.com/phr_privacy_policy",
+     "src": "health100.com",
+     "date": "2026-12-15",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50910525"
+     ],
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50882876",
+     "title": {
+      "zh-Hans": "我离开Canonical并计划支持纳米比亚的开源软件",
+      "zh-Hant": "我離開Canonical並計劃支援奈米比亞的開源軟體",
+      "en": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "ja": "NamibiaでオープンソースソフトウェアをサポートするためのCanonicalと計画を残しています",
+      "ko": "나는 Canonical를 떠나고 나미비아의 오픈 소스 소프트웨어를 지원할 계획이다",
+      "ms": "Saya meninggalkan Canonical dan berencana mendukung perangkat lunak sumber terbuka di Namibia",
+      "vi": "Tôi rời Canonical và dự định ủng hộ phần mềm mã nguồn mở ở Namibia",
+      "fr": "Je quitte Canonical et la planification pour soutenir les logiciels libres en Namibie",
+      "es": "Me voy Canónico y planeo apoyar el software de código abierto en Namibia",
+      "de": "Ich verlasse Canonical und plane, Open Source Software in Namibia zu unterstützen"
+     },
+     "summary": {
+      "en": "I joined Canonical five-and-a-half years ago, to become a director of engineering and the company’s head of documentation.",
+      "zh-Hans": "我五年半前加入了Canonical公司,成为工程主任和该公司的文件负责人。",
+      "ja": "キヤノンの5年半前から入社し、エンジニアリングのディレクターとなり、会社のドキュメントの責任者に就任しました。",
+      "ko": "저는 Canonical Five-and-a-half years ago에 합류했습니다. 엔지니어링 책임자이자 문서 책임자입니다.",
+      "ms": "Saya bergabung dengan Canonical lima setengah tahun yang lalu, untuk menjadi direktur teknik dan kepala dokumentasi perusahaan.",
+      "vi": "Tôi đã gia nhập Canonical 5 năm rưỡi trước, để trở thành giám đốc kỹ thuật và người đứng đầu công ty.",
+      "fr": "J'ai rejoint Canonical il y a cinq ans et demi, pour devenir directeur de l'ingénierie et chef de la documentation de l'entreprise.",
+      "es": "Me uní a Canonical hace cinco años y medio, para convertirme en director de ingeniería y jefe de documentación de la compañía.",
+      "de": "Ich bin vor fünfeinhalb Jahren zu Canonical gekommen, um Director of Engineering und Head of Documentation des Unternehmens zu werden.",
+      "zh-Hant": "我五年半前加入了Canonical公司,成為工程主任和該公司的檔案負責人。"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 619 分 · 167 条评论",
+      "zh-Hant": "Hacker News 619 分 · 167 則留言",
+      "en": "619 points · 167 comments on Hacker News",
+      "ja": "Hacker News 619 ポイント · コメント 167 件",
+      "ko": "Hacker News 619점 · 댓글 167개",
+      "ms": "619 mata · 167 komen di Hacker News",
+      "vi": "619 điểm · 167 bình luận trên Hacker News",
+      "fr": "619 points · 167 commentaires sur Hacker News",
+      "es": "619 puntos · 167 comentarios en Hacker News",
+      "de": "619 Punkte · 167 Kommentare auf Hacker News"
+     },
+     "url": "https://vurt.org/articles/leaving-canonical/",
+     "src": "vurt.org",
+     "date": "2026-12-13",
+     "extra": [
+      "https://news.ycombinator.com/item?id=50882876"
+     ],
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    }
+   ],
+   "more": [
+    {
+     "id": "hn-50905666",
+     "title": {
+      "zh-Hans": "LLM 时代的贡献",
+      "zh-Hant": "LLM 時代的貢獻",
+      "en": "Go Contributions in the LLM Era",
+      "ja": "LLM Eraへの貢献",
+      "ko": "LLM Era의 기여",
+      "ms": "Kontribusi-kontribusi Fuhrer Go di Era LLM",
+      "vi": "Hãy đóng góp vào thế kỷ thứ hai",
+      "fr": "Go Contributions à l'ère du LLM",
+      "es": "Go Contributions in the LLM Era",
+      "de": "Go Beiträge in der LLM-Ära"
+     },
+     "summary": {
+      "en": "Expectations of and policy for LLM-generated contributions to Go.",
+      "zh-Hans": "对LLM产生的对Go的贡献的期望和政策。",
+      "ja": "LLM-generated 貢献のための政策と政策の期待",
+      "ko": "LLM-generated 기여에 대한 기대와 정책.",
+      "ms": "Pengharapan dan kebijakan untuk kontribusi yang dihasilkan LLM untuk Go.",
+      "vi": "Mong đợi và chính sách cho các khoản đóng góp đã được tạo ra cho Go.",
+      "fr": "Attentes et politiques concernant les contributions générées par la LLM à Go.",
+      "es": "Expectations of and policy for LLM-generated contributions to Go.",
+      "de": "Erwartungen und Politik für LLM-generierte Beiträge zu Go.",
+      "zh-Hant": "對LLM產生的對Go的貢獻的期望和政策。"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 323 分 · 109 条评论",
+      "zh-Hant": "Hacker News 323 分 · 109 則留言",
+      "en": "323 points · 109 comments on Hacker News",
+      "ja": "Hacker News 323 ポイント · コメント 109 件",
+      "ko": "Hacker News 323점 · 댓글 109개",
+      "ms": "323 mata · 109 komen di Hacker News",
+      "vi": "323 điểm · 109 bình luận trên Hacker News",
+      "fr": "323 points · 109 commentaires sur Hacker News",
+      "es": "323 puntos · 109 comentarios en Hacker News",
+      "de": "323 Punkte · 109 Kommentare auf Hacker News"
+     },
+     "url": "https://go.dev/blog/llm-era",
+     "src": "go.dev",
+     "date": "2026-12-15",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50893169",
+     "title": {
+      "zh-Hans": "双子星特工",
+      "zh-Hant": "雙子星特工",
+      "en": "Gemini Agent",
+      "ja": "ジェミニエージェント",
+      "ko": "Gemini 에이전트",
+      "ms": "Agen Gemini Gemini",
+      "vi": "Đại diện Song Tử",
+      "fr": "Agent Gemini",
+      "es": "Gemini Agent",
+      "de": "Gemini-Agent"
+     },
+     "summary": {
+      "en": "Meet the new Gemini agent: personal, proactive, and powerful. Get morning briefs, delegate tasks, and stay ahead effortlessly.",
+      "zh-Hans": "见新的双子星特工:个人的,主动的,和强大的. 得到早间简报, 代表任务, 并坚持不懈。",
+      "ja": "Gemini エージェント: パーソナル、プロアクティブ、そして強力です。 朝のブリーフを手に入れ、タスクを委任し、楽にとどまりましょう。",
+      "ko": "새로운 Gemini 대리인을 만나십시오: 개인, proactive, 및 강력한. 아침을 짧고, delegate 작업을하고, 노력의 앞을 유지하십시오.",
+      "ms": "Kenalkan agen Gemini yang baru: pribadi, proaktif, dan kuat. Dapatkan pengarahan pagi, tugas delegasi, dan tetap maju tanpa usaha.",
+      "vi": "Gặp đặc vụ Song Tử mới: cá nhân, chủ động và quyền lực. Hãy mua quần áo buổi sáng, giao phó nhiệm vụ, và cố gắng hết sức.",
+      "fr": "Rencontrez le nouvel agent Gemini : personnel, proactif et puissant. Obtenez des briefings du matin, délèguez des tâches, et restez en avance sans effort.",
+      "es": "Conoce al nuevo agente Gemini: personal, proactivo y poderoso. Obtenga información matinal, delegue tareas y manténgase adelante sin esfuerzo.",
+      "de": "Treffen Sie den neuen Gemini-Agenten: persönlich, proaktiv und leistungsstark. Holen Sie sich Morgenbriefs, delegieren Sie Aufgaben und bleiben Sie mühelos voraus.",
+      "zh-Hant": "見新的雙子星特工:個人的,主動的,和強大的. 得到早間簡報, 代表任務, 並堅持不懈。"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 624 分 · 312 条评论",
+      "zh-Hant": "Hacker News 624 分 · 312 則留言",
+      "en": "624 points · 312 comments on Hacker News",
+      "ja": "Hacker News 624 ポイント · コメント 312 件",
+      "ko": "Hacker News 624점 · 댓글 312개",
+      "ms": "624 mata · 312 komen di Hacker News",
+      "vi": "624 điểm · 312 bình luận trên Hacker News",
+      "fr": "624 points · 312 commentaires sur Hacker News",
+      "es": "624 puntos · 312 comentarios en Hacker News",
+      "de": "624 Punkte · 312 Kommentare auf Hacker News"
+     },
+     "url": "https://gemini.google/overview/agent/",
+     "src": "gemini.google",
+     "date": "2026-12-14",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50883914",
+     "title": {
+      "zh-Hans": "年轻观众对AI制作的内容失去兴趣",
+      "zh-Hant": "年輕觀眾對AI製作的內容失去興趣",
+      "en": "Young viewers are losing interest in AI-made content",
+      "ja": "若き視聴者がAIのコンテンツに興味を失います",
+      "ko": "Young Viewers는 AI-made 콘텐츠에 관심을 잃고 있습니다.",
+      "ms": "Para pemirsa muda kehilangan minat pada konten buatan AI",
+      "vi": "Khán giả trẻ đang mất hứng thú với nội dung của AI",
+      "fr": "Les jeunes téléspectateurs perdent de l'intérêt pour le contenu de l'IA",
+      "es": "Los jóvenes espectadores están perdiendo interés en el contenido de AI",
+      "de": "Junge Zuschauer verlieren Interesse an KI-gemachten Inhalten"
+     },
+     "summary": {
+      "en": "A study finds Gen Alpha and Gen Z don’t want to see AI-generated film or TV, and it's only gotten more pronounced over the past year.",
+      "zh-Hans": "研究发现Gen Alpha和Gen Z不想看AI制作的电影或电视,",
+      "ja": "Gen AlphaとGen ZがAIで生成された映画やTVを見たくないという研究で、過去1年間でより顕著になりました。",
+      "ko": "연구에 따르면 Gen Alpha와 Gen Z는 AI-generated 영화 또는 TV를보고 싶지 않으며 작년에 더 많은 발음을 받았습니다.",
+      "ms": "Sebuah penelitian menemukan Gen Alpha dan Gen Z tidak ingin melihat film atau TV yang diproduksi secara AI, dan film ini hanya lebih diucapkan selama setahun terakhir.",
+      "vi": "Một nghiên cứu tìm thấy Gen Alpha và Gen Z không muốn xem phim hay TV được tạo ra bởi AI, và nó chỉ được phát âm nhiều hơn trong năm qua.",
+      "fr": "Une étude révèle que Gen Alpha et Gen Z ne veulent pas voir le film ou la télévision généré par l'IA, et qu'il n'a été plus prononcé que l'année dernière.",
+      "es": "Un estudio encuentra que Gen Alpha y Gen Z no quieren ver película o televisión generada por AI, y sólo se ha vuelto más pronunciado durante el último año.",
+      "de": "Eine Studie stellt fest, dass Gen Alpha und Gen Z keine KI-generierten Filme oder Fernseher sehen wollen, und es ist nur im letzten Jahr ausgeprägter geworden.",
+      "zh-Hant": "研究發現Gen Alpha和Gen Z不想看AI製作的電影或電視,"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 583 分 · 814 条评论",
+      "zh-Hant": "Hacker News 583 分 · 814 則留言",
+      "en": "583 points · 814 comments on Hacker News",
+      "ja": "Hacker News 583 ポイント · コメント 814 件",
+      "ko": "Hacker News 583점 · 댓글 814개",
+      "ms": "583 mata · 814 komen di Hacker News",
+      "vi": "583 điểm · 814 bình luận trên Hacker News",
+      "fr": "583 points · 814 commentaires sur Hacker News",
+      "es": "583 puntos · 814 comentarios en Hacker News",
+      "de": "583 Punkte · 814 Kommentare auf Hacker News"
+     },
+     "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+     "src": "kidscreen.com",
+     "date": "2026-12-14",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50906767",
+     "title": {
+      "zh-Hans": "Anthropic和OpenAI SDKs将我的Go二进制大小炸了75 MB",
+      "zh-Hant": "Anthropic和OpenAI SDKs將我的Go二進位制大小炸了75 MB",
+      "en": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "ja": "Anthropic と OpenAI SDK が 75 MB で Go のバイナリサイズを汚しました",
+      "ko": "Anthropic 및 OpenAI SDK는 75 MB에 의해 내 이동 이진 크기를 표백합니다.",
+      "ms": "SDK Antropika dan OpenAI meledakkan ukuran biner Go-ku sebesar 75 MB",
+      "vi": "Antropic và OpenAI SDKs cho nổ tung kích thước nhị phân của tôi bởi 75 MB",
+      "fr": "Les SDK Anthropiques et OpenAI ont fait exploser ma taille binaire Go de 75 Mo",
+      "es": "Los SDKs Antrópicos y OpenAI volaron mi tamaño binario Go por 75 MB",
+      "de": "Die Anthropic und OpenAI SDKs sprengten meine Go Binärgröße um 75 MB"
+     },
+     "summary": {
+      "en": "A rant about software engineering, plus some details about Go dead-code elimination",
+      "zh-Hans": "一个关于软件工程的怒吼, 加上一些关于去死代码消除的细节",
+      "ja": "ソフトウェアエンジニアリング、およびGoデッドコード除去に関するいくつかの詳細に関する保証",
+      "ko": "소프트웨어 엔지니어링에 대한 rant, 그리고 Go dead-code 제거에 대한 몇 가지 세부 사항",
+      "ms": "A rant tentang rekayasa perangkat lunak, ditambah beberapa rincian tentang Go dead-code eliminasi",
+      "vi": "Một vụ ẩu đả về kỹ thuật phần mềm, cộng với một số chi tiết về việc loại trừ mật mã chết",
+      "fr": "Une rante sur l'ingénierie logicielle, plus quelques détails sur l'élimination de Go dead-code",
+      "es": "Un truco sobre ingeniería de software, más algunos detalles sobre la eliminación de código muerto Go",
+      "de": "Eine Tirade über Software Engineering, plus einige Details über Go Dead-Code Eliminierung",
+      "zh-Hant": "一個關於軟體工程的怒吼, 加上一些關於去死程式碼消除的細節"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 165 分 · 100 条评论",
+      "zh-Hant": "Hacker News 165 分 · 100 則留言",
+      "en": "165 points · 100 comments on Hacker News",
+      "ja": "Hacker News 165 ポイント · コメント 100 件",
+      "ko": "Hacker News 165점 · 댓글 100개",
+      "ms": "165 mata · 100 komen di Hacker News",
+      "vi": "165 điểm · 100 bình luận trên Hacker News",
+      "fr": "165 points · 100 commentaires sur Hacker News",
+      "es": "165 puntos · 100 comentarios en Hacker News",
+      "de": "165 Punkte · 100 Kommentare auf Hacker News"
+     },
+     "url": "https://jo3-l.dev/posts/chonky-sdk/",
+     "src": "jo3-l.dev",
+     "date": "2026-12-15",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50908326",
+     "title": {
+      "zh-Hans": "问HN:你在使用同事的感官码工具吗?",
+      "zh-Hant": "問HN:你在使用同事的感官碼工具嗎?",
+      "en": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "ja": "HN を尋ねる: 同僚のバイコードされたツールを使っていますか?",
+      "ko": "HN에게 물어보십시오: 당신은 당신의 co-workers vibecoded 공구를 사용하고 있습니까?",
+      "ms": "Apa kau menggunakan alat-alat penggetaran rekan kerjamu?",
+      "vi": "Bạn có đang sử dụng các công cụ cảm biến được mã hóa không?",
+      "fr": "Demandez à HN: Utilisez-vous les outils vibecoded de vos collègues de travail?",
+      "es": "Pregúntele a HN: ¿Está usando las herramientas codificadas por sus compañeros de trabajo?",
+      "de": "Fragen Sie HN: Verwenden Sie vibecodierte Tools Ihrer Mitarbeiter?"
+     },
+     "summary": {
+      "en": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc...",
+      "zh-Hans": "我可能并不孤单地坐着 坐在很多演示 气温编码的内部工具 东西自动化 某些重复的工作流程,等等...",
+      "ja": "私はおそらく、特定の反復ワークフローを自動化するために、仮想化された内部ツールの多くのデモを通して座っていません...",
+      "ko": "나는 아마 vibecoded 내부 도구의 많은 데모를 통해 앉아있을뿐만 아니라 특정 반복 작업 흐름을 자동화 할 ...",
+      "ms": "Aku mungkin tidak sendirian dalam duduk melalui banyak demo vibecoded alat-alat internal Hal-hal untuk automated tertentu repetitif alur kerja, dll ...",
+      "vi": "Có lẽ tôi không ngồi một mình trong quá trình thử nghiệm của rất nhiều công cụ nội bộ được mã hóa để tự động hóa một số dòng công việc lặp đi lặp lại, vv...",
+      "fr": "Je ne suis probablement pas seul à être assis à travers beaucoup de démos d'outils internes vibecoded Des choses pour automatiser certains workflows répétitifs, etc...",
+      "es": "Probablemente no estoy solo en sentarme a través de muchas demos de herramientas internas codificadas Cosas para automatizar ciertos flujos de trabajo repetitivos, etc...",
+      "de": "Ich bin wahrscheinlich nicht allein im Sitzen durch viele Demos von vibecodierten internen Tools Dinge, um bestimmte sich wiederholende Workflows zu automatisieren, etc ...",
+      "zh-Hant": "我可能並不孤單地坐著 坐在很多演示 氣溫編碼的內部工具 東西自動化 某些重複的工作流程,等等..."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 224 分 · 212 条评论",
+      "zh-Hant": "Hacker News 224 分 · 212 則留言",
+      "en": "224 points · 212 comments on Hacker News",
+      "ja": "Hacker News 224 ポイント · コメント 212 件",
+      "ko": "Hacker News 224점 · 댓글 212개",
+      "ms": "224 mata · 212 komen di Hacker News",
+      "vi": "224 điểm · 212 bình luận trên Hacker News",
+      "fr": "224 points · 212 commentaires sur Hacker News",
+      "es": "224 puntos · 212 comentarios en Hacker News",
+      "de": "224 Punkte · 212 Kommentare auf Hacker News"
+     },
+     "url": "https://news.ycombinator.com/item?id=50908326",
+     "src": "news.ycombinator.com",
+     "date": "2026-12-15",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50905922",
+     "title": {
+      "zh-Hans": "代理 API 中的浏览器",
+      "zh-Hant": "代理 API 中的瀏覽器",
+      "en": "Browser in the Agent API",
+      "ja": "Agent API のブラウザー",
+      "ko": "Agent API의 브라우저",
+      "ms": "Pelayar di API Agen",
+      "vi": "Trình duyệt trong đặc vụ API",
+      "fr": "Navigateur dans l'API Agent",
+      "es": "Navegador en la API de agente",
+      "de": "Browser in der Agent API"
+     },
+     "summary": {
+      "zh-Hans": "Hacker News 上的链接，原文来自 perplexity.ai。",
+      "zh-Hant": "Hacker News 上的連結，原文來自 perplexity.ai。",
+      "en": "Shared on Hacker News; original at perplexity.ai.",
+      "ja": "Hacker News で共有されたリンク。元記事は perplexity.ai にあります。",
+      "ko": "Hacker News에서 공유된 링크입니다. 원문은 perplexity.ai에 있습니다.",
+      "ms": "Dikongsi di Hacker News; artikel asal di perplexity.ai.",
+      "vi": "Được chia sẻ trên Hacker News; bài gốc tại perplexity.ai.",
+      "fr": "Partagé sur Hacker News ; original sur perplexity.ai.",
+      "es": "Compartido en Hacker News; original en perplexity.ai.",
+      "de": "Geteilt auf Hacker News; Original auf perplexity.ai."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 91 分 · 55 条评论",
+      "zh-Hant": "Hacker News 91 分 · 55 則留言",
+      "en": "91 points · 55 comments on Hacker News",
+      "ja": "Hacker News 91 ポイント · コメント 55 件",
+      "ko": "Hacker News 91점 · 댓글 55개",
+      "ms": "91 mata · 55 komen di Hacker News",
+      "vi": "91 điểm · 55 bình luận trên Hacker News",
+      "fr": "91 points · 55 commentaires sur Hacker News",
+      "es": "91 puntos · 55 comentarios en Hacker News",
+      "de": "91 Punkte · 55 Kommentare auf Hacker News"
+     },
+     "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+     "src": "perplexity.ai",
+     "date": "2026-12-15",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50890140",
+     "title": {
+      "zh-Hans": "GPUI 工具包 1.0",
+      "zh-Hant": "GPUI 工具包 1.0",
+      "en": "GPUI Kit 1.0",
+      "ja": "GPUIのキット1.0",
+      "ko": "GPUI 키트 1.0",
+      "ms": "IPUI GPUI Kit 1.0",
+      "vi": "GPUI Kit 1.0",
+      "fr": "Trousse GPUI 1.0",
+      "es": "GPUI Kit 1.0",
+      "de": "GPUI Kit 1.0"
+     },
+     "summary": {
+      "en": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
+      "zh-Hans": "通过使用GPUI来构建奇幻跨平台桌面应用程序的 Rust GUI 组件.",
+      "ja": "GPUIを使用して素晴らしいクロスプラットフォームのデスクトップアプリケーションを構築するためのRust GUIコンポーネント。",
+      "ko": "GPUI를 사용하여 환상적인 크로스 플랫폼 데스크톱 응용 프로그램을 구축하기위한 Rust GUI 구성 요소.",
+      "ms": "Komponen GUI Rust untuk membangun aplikasi desktop lintas platform yang fantastis dengan menggunakan GPUI.",
+      "vi": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
+      "fr": "Composants GUI Rust pour construire une application de bureau multiplateforme fantastique en utilisant GPUI.",
+      "es": "Componentes de óxido GUI para construir fantástica aplicación de escritorio multiplataforma utilizando GPUI.",
+      "de": "Rust GUI-Komponenten für den Aufbau einer fantastischen plattformübergreifenden Desktop-Anwendung mithilfe von GPUI.",
+      "zh-Hant": "透過使用GPUI來構建奇幻跨平臺桌面應用程式的 Rust GUI 元件."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 245 分 · 68 条评论",
+      "zh-Hant": "Hacker News 245 分 · 68 則留言",
+      "en": "245 points · 68 comments on Hacker News",
+      "ja": "Hacker News 245 ポイント · コメント 68 件",
+      "ko": "Hacker News 245점 · 댓글 68개",
+      "ms": "245 mata · 68 komen di Hacker News",
+      "vi": "245 điểm · 68 bình luận trên Hacker News",
+      "fr": "245 points · 68 commentaires sur Hacker News",
+      "es": "245 puntos · 68 comentarios en Hacker News",
+      "de": "245 Punkte · 68 Kommentare auf Hacker News"
+     },
+     "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+     "src": "github.com",
+     "date": "2026-12-14",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50892409",
+     "title": {
+      "zh-Hans": "告诉国会: 开放模型没有身份检查",
+      "zh-Hant": "告訴國會: 開放模型沒有身份檢查",
+      "en": "Tell Congress: No ID Checks for Open Models",
+      "ja": "議会に通知:オープンモデルのIDチェックはありません",
+      "ko": "의회 : 열려있는 모델에 대한 ID 확인 없음",
+      "ms": "Kongres: Tidak Ada Cek ID untuk Model Terbuka",
+      "vi": "Nói với Quốc hội: Không kiểm tra ID cho mô hình mở",
+      "fr": "Dites au Congrès : aucune vérification d'identité pour les modèles ouverts",
+      "es": "Diga al Congreso: No hay cheques de identificación para los modelos abiertos",
+      "de": "Sagen Sie dem Kongress: Keine ID-Checks für offene Modelle"
+     },
+     "summary": {
+      "en": "The TRACE Act would make people hand over personal details before downloading certain open AI models. Ask your representative to oppose it as written.",
+      "zh-Hans": "《TRACE法》规定,在下载某些开放的AI模型之前,人们必须交出个人详情。 叫你的代表反对写成",
+      "ja": "TRACE法は、特定のオープンAIモデルをダウンロードする前に、個人的に詳細を渡すことができます。 代表者に書面で反対するように依頼してください。",
+      "ko": "TRACE 법은 특정 오픈 AI 모델을 다운로드하기 전에 개인 정보를 통해 사람들이 손을 만들 것입니다. 자주 묻는 질문",
+      "ms": "TRACE Act akan membuat orang menyerahkan rincian pribadi sebelum mengunduh model AI terbuka tertentu. Minta wakilmu untuk menentangnya seperti tertulis.",
+      "vi": "Đạo luật LACE sẽ khiến người ta bàn giao các chi tiết cá nhân trước khi tải một số mô hình AI mở. Yêu cầu đại diện của bạn phản đối như đã viết.",
+      "fr": "La loi TRACE obligerait les gens à transmettre leurs données personnelles avant de télécharger certains modèles d'IA ouverts. Demandez à votre représentant de s'y opposer tel qu'écrit.",
+      "es": "La Ley TRACE haría que la gente entregara detalles personales antes de descargar ciertos modelos de AI abiertos. Pídale a su representante que se oponga a él como escrito.",
+      "de": "Der TRACE Act würde Menschen dazu bringen, persönliche Daten abzugeben, bevor sie bestimmte offene KI-Modelle herunterladen. Bitten Sie Ihren Vertreter, sich wie geschrieben dagegen auszusprechen.",
+      "zh-Hant": "《TRACE法》規定,在下載某些開放的AI模型之前,人們必須交出個人詳情。 叫你的代表反對寫成"
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 542 分 · 117 条评论",
+      "zh-Hant": "Hacker News 542 分 · 117 則留言",
+      "en": "542 points · 117 comments on Hacker News",
+      "ja": "Hacker News 542 ポイント · コメント 117 件",
+      "ko": "Hacker News 542점 · 댓글 117개",
+      "ms": "542 mata · 117 komen di Hacker News",
+      "vi": "542 điểm · 117 bình luận trên Hacker News",
+      "fr": "542 points · 117 commentaires sur Hacker News",
+      "es": "542 puntos · 117 comentarios en Hacker News",
+      "de": "542 Punkte · 117 Kommentare auf Hacker News"
+     },
+     "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+     "src": "osaidefense.org",
+     "date": "2026-12-14",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50888073",
+     "title": {
+      "zh-Hans": "Google Antigravity CLI:以~3.5h写成的287GB,用于25 MB背景任务日志",
+      "zh-Hant": "Google Antigravity CLI:以~3.5h寫成的287GB,用於25 MB背景任務日誌",
+      "en": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "ja": "Google Antigravity CLI: 287 GB で書かれています ~3.5h 25 MB の背景タスクログ",
+      "ko": "Google Antigravity CLI : 25 MB 배경 작업 로그에 대한 ~3.5h에 기록 된 287 GB",
+      "ms": "KLI Antigravitasi Google Google: 287 GB ditulis dalam ~3.5h untuk log tugas latar belakang 25 MB",
+      "vi": "Google Antigravity CLI: 287 GB được viết trong ~3.5h cho một bản ghi 25 MB nhiệm vụ nền",
+      "fr": "Google Antigravity CLI: 287 Go écrit en ~3.5h pour un journal des tâches de fond de 25 Mo",
+      "es": "Google Antigravity CLI: 287 GB escrito en ~3.5h para un registro de tareas de 25 MB",
+      "de": "Google Antigravity CLI: 287 GB in ~3,5h für ein 25 MB Hintergrund-Taskprotokoll geschrieben"
+     },
+     "summary": {
+      "en": "Antigravity CLI brings the reasoning, execution, and orchestration capabilities of Antigravity agent harness directly into your terminal.",
+      "zh-Hans": "Antigravity CLI将Antigravity代理的推理,执行,和管弦能力直接拉入你的终端.",
+      "ja": "Antigravity CLI は、Antigravity エージェントハーネスの推論、実行、およびオーケストレーション機能を端末に直接提供します。",
+      "ko": "Antigravity CLI는 터미널에 직접 Antigravity 에이전트 하네스의 이유, 실행, 관현 기능을 제공합니다.",
+      "ms": "CLI Antigravitasi menyebabkan penalaran, eksekusi, dan kemampuan orkestrasi agen Antigravitasi memanfaatkan langsung ke terminal Anda.",
+      "vi": "Ứng dụng chống trọng lực CRI mang lại lý luận, hành hình, và khả năng dàn âm thanh của tác nhân kháng trọng lực được gắn trực tiếp vào thiết bị cuối.",
+      "fr": "Antigravity CLI apporte les capacités de raisonnement, d'exécution et d'orchestration de l'agent Antigravity harnais directement dans votre terminal.",
+      "es": "Antigravity CLI trae las capacidades de razonamiento, ejecución y orquestación del arnés de agente antigravedad directamente a su terminal.",
+      "de": "Antigravity CLI bringt die Argumentations-, Ausführungs- und Orchestrierungsfunktionen von Antigravity Agent direkt in Ihr Terminal.",
+      "zh-Hant": "Antigravity CLI將Antigravity代理的推理,執行,和管絃能力直接拉入你的終端."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 545 分 · 230 条评论",
+      "zh-Hant": "Hacker News 545 分 · 230 則留言",
+      "en": "545 points · 230 comments on Hacker News",
+      "ja": "Hacker News 545 ポイント · コメント 230 件",
+      "ko": "Hacker News 545점 · 댓글 230개",
+      "ms": "545 mata · 230 komen di Hacker News",
+      "vi": "545 điểm · 230 bình luận trên Hacker News",
+      "fr": "545 points · 230 commentaires sur Hacker News",
+      "es": "545 puntos · 230 comentarios en Hacker News",
+      "de": "545 Punkte · 230 Kommentare auf Hacker News"
+     },
+     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+     "src": "github.com",
+     "date": "2026-12-14",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "hn-50890044",
+     "title": {
+      "zh-Hans": "深搜索 v4.1 使用一小时后闪光1214",
+      "zh-Hant": "深搜尋 v4.1 使用一小時後閃光1214",
+      "en": "DeepSeek v4.1 Flash 1214 after an hour of use",
+      "ja": "DeepSeekのv4.1 使用時間の後のフラッシュ1214",
+      "ko": "딥스카이 v4.1 플래시 1214 사용 시간 후",
+      "ms": "DeepSeek v4.1 Flash Flash Flash 1214 setelah satu jam digunakan",
+      "vi": "DeepSek v4. 1 Flash 1214 sau một giờ sử dụng",
+      "fr": "DeepSeek v4.1 Flash 1214 après une heure d'utilisation",
+      "es": "DeepSeek v4.1 Flash 1214 después de una hora de uso",
+      "de": "DeepSeek v4.1 Flash 1214 nach einer Stunde Nutzung"
+     },
+     "summary": {
+      "en": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. $0.034 per million input tokens, $0.44 per million output tokens.",
+      "zh-Hans": "DeepSeek V4.1 Flash 1214是DeepSeek12月14日更新的编码代理和计算机使用. 每百万个输入令牌0.34美元,每百万个输出令牌0.44美元.",
+      "ja": "DeepSeek V4.1 Flash 1214 は DeepSeek の 12 月 14 日 更新 コーディングエージェントとコンピューターの使用. 1,000,000の入力トークンあたりの$ 0.034、百万の出力トークンごとの$ 0.044。",
+      "ko": "DeepSeek V4.1 Flash 1214는 DeepSeek의 12 월 14 업데이트 코딩 에이전트 및 컴퓨터 사용. 백만개의 입력 토큰 당 $0.034, 백만개의 출력 토큰 당 $0.44.",
+      "ms": "update 14 Desember untuk agen coding dan penggunaan komputer. 10.034 per juta token input, $0.44 per juta token output.",
+      "vi": "DeepSek V4.1 Flash 1214 là cập nhật 14 tháng 12 cho các nhân viên mã hóa và máy vi tính. $0.034 mỗi triệu thẻ tín dụng, $0.44 trên một triệu thẻ đầu ra.",
+      "fr": "DeepSeek V4.1 Flash 1214 est DeepSeekS mis à jour le 14 décembre pour les agents de codage et l'utilisation de l'ordinateur. 0,034 $ par million de jetons d'entrée, 0,44 $ par million de jetons de sortie.",
+      "es": "DeepSeek V4.1 Flash 1214 es la actualización del 14 de diciembre de DeepSeek para agentes de codificación y uso de computadora. $0.034 por millón de fichas de entrada, $0.44 por millón de fichas de salida.",
+      "de": "DeepSeek V4.1 Flash 1214 ist DeepSeeks Update vom 14. Dezember für Codierungsagenten und Computernutzung. $0,034 pro Million Input-Token, $0,44 pro Million Output-Token.",
+      "zh-Hant": "DeepSeek V4.1 Flash 1214是DeepSeek12月14日更新的編碼代理和計算機使用. 每百萬個輸入令牌0.34美元,每百萬個輸出令牌0.44美元."
+     },
+     "fact": {
+      "zh-Hans": "Hacker News 186 分 · 77 条评论",
+      "zh-Hant": "Hacker News 186 分 · 77 則留言",
+      "en": "186 points · 77 comments on Hacker News",
+      "ja": "Hacker News 186 ポイント · コメント 77 件",
+      "ko": "Hacker News 186점 · 댓글 77개",
+      "ms": "186 mata · 77 komen di Hacker News",
+      "vi": "186 điểm · 77 bình luận trên Hacker News",
+      "fr": "186 points · 77 commentaires sur Hacker News",
+      "es": "186 puntos · 77 comentarios en Hacker News",
+      "de": "186 Punkte · 77 Kommentare auf Hacker News"
+     },
+     "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+     "src": "openrouter.ai",
+     "date": "2026-12-14",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    }
+   ],
+   "follow": [
+    {
+     "id": "gh-1497050842",
+     "title": {
+      "zh-Hans": "walidboulanouar/freefall",
+      "zh-Hant": "walidboulanouar/freefall",
+      "en": "walidboulanouar/freefall",
+      "ja": "walidboulanouar/freefall",
+      "ko": "walidboulanouar/freefall",
+      "ms": "walidboulanouar/freefall",
+      "vi": "walidboulanouar/freefall",
+      "fr": "walidboulanouar/freefall",
+      "es": "walidboulanouar/freefall",
+      "de": "walidboulanouar/freefall"
+     },
+     "summary": {
+      "en": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "zh-Hans": "#1开源替代OpenAI Skydive. 说话,它点击。 语音+屏幕代理,用于任何模型的macOS工作.",
+      "ja": "OpenAI Skydiveの#1オープンソースの代替品。 話して、クリックします。 どのモデルでも動作するmacOS用のボイス+スクリーンエージェント。",
+      "ko": "OpenAI Skydive의 #1 오픈 소스 대안. 대화, 그것은 클릭. 모든 모델과 함께 작동하는 macOS용 Voice + Screen Agent.",
+      "ms": "Alternatif sumber terbuka #1 untuk OpenAI Skydive. Bicara, klik. Agen layar suara suara + untuk macOS yang bekerja dengan model apapun.",
+      "vi": "Phần mềm thay thế #1 mã nguồn mở cho OpenAI Skydive. Nói đi, nó nhấp chuột. Giọng nói + tác nhân màn hình cho macOS hoạt động với bất kỳ mô hình nào.",
+      "fr": "L'alternative open-source #1 à OpenAI Skydive. Parle, ça clique. Agent voix + écran pour macOS qui fonctionne avec n'importe quel modèle.",
+      "es": "La alternativa #1 de código abierto a OpenAI Skydive. Habla, hace clic. Agente de voz + pantalla para macOS que funciona con cualquier modelo.",
+      "de": "Die #1 Open-Source-Alternative zu OpenAI Skydive. Sprechen, es klickt. Voice + screen agent für macOS, der mit jedem Modell funktioniert.",
+      "zh-Hant": "#1開源替代OpenAI Skydive. 說話,它點選。 語音+螢幕代理,用於任何模型的macOS工作."
+     },
+     "fact": {
+      "zh-Hans": "GitHub 6,999 星",
+      "zh-Hant": "GitHub 6,999 星",
+      "en": "6,999 stars on GitHub",
+      "ja": "GitHub スター 6,999",
+      "ko": "GitHub 스타 6,999개",
+      "ms": "6,999 bintang di GitHub",
+      "vi": "6,999 sao trên GitHub",
+      "fr": "6,999 étoiles sur GitHub",
+      "es": "6,999 estrellas en GitHub",
+      "de": "6,999 Sterne auf GitHub"
+     },
+     "url": "https://github.com/walidboulanouar/freefall",
+     "src": "github.com",
+     "date": "2026-12-15",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "gh-1496974666",
+     "title": {
+      "zh-Hans": "saadkamal/opensky",
+      "zh-Hant": "saadkamal/opensky",
+      "en": "saadkamal/opensky",
+      "ja": "saadkamal/opensky",
+      "ko": "saadkamal/opensky",
+      "ms": "saadkamal/opensky",
+      "vi": "saadkamal/opensky",
+      "fr": "saadkamal/opensky",
+      "es": "saadkamal/opensky",
+      "de": "saadkamal/opensky"
+     },
+     "summary": {
+      "en": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "zh-Hans": "为macOS,Windows和Linux提供OpenAI Skydive最佳开源替代品. 用 ChatGPT 或双子座 Live 通过语音或文本控制您的桌面, 或者用 Ollama 和 Whisper 运行下线 。",
+      "ja": "macOS、Windows、Linux 用の OpenAI Skydive に最適なオープンソースの代替品です。 ChatGPT や Gemini Live でデスクトップを操作したり、 Ollama や Whisper でオフラインで操作したりできます。",
+      "ko": "macOS, Windows 및 Linux 용 OpenAI Skydive에 가장 적합한 오픈 소스 대안. ChatGPT 또는 Gemini Live로 음성 또는 텍스트로 데스크탑을 제어하거나 Ollama 및 Whisper로 오프라인을 실행하십시오.",
+      "ms": "Alternatif open-source terbaik OpenAI Skydive untuk macOS, Windows dan Linux. Kendali desktop Anda melalui suara atau teks dengan ChatGPT atau Gemini Live, atau berjalan offline dengan Ollama dan Whisper.",
+      "vi": "Lựa chọn mã nguồn mở tốt nhất cho OpenAI Skydive cho macOS, Windows và Linux. Điều khiển máy tính của bạn bằng giọng nói hay văn bản với ChatGPT hoặc Song Tử Live, hoặc chạy tắt với Ollama và thì thầm.",
+      "fr": "La meilleure alternative open source à OpenAI Skydive pour macOS, Windows et Linux. Contrôlez votre bureau par voix ou texte avec ChatGPT ou Gemini Live, ou exécutez hors ligne avec Ollama et Whisper.",
+      "es": "La mejor alternativa de código abierto a OpenAI Skydive para macOS, Windows y Linux. Controla tu escritorio por voz o texto con ChatGPT o Gemini Live, o corre sin conexión con Ollama y Whisper.",
+      "de": "Die beste Open-Source-Alternative zu OpenAI Skydive für MacOS, Windows und Linux. Steuere deinen Desktop per Stimme oder Text mit ChatGPT oder Gemini Live oder laufe offline mit Ollama und Whisper.",
+      "zh-Hant": "為macOS,Windows和Linux提供OpenAI Skydive最佳開源替代品. 用 ChatGPT 或雙子座 Live 透過語音或文字控制您的桌面, 或者用 Ollama 和 Whisper 執行下線 。"
+     },
+     "fact": {
+      "zh-Hans": "GitHub 892 星",
+      "zh-Hant": "GitHub 892 星",
+      "en": "892 stars on GitHub",
+      "ja": "GitHub スター 892",
+      "ko": "GitHub 스타 892개",
+      "ms": "892 bintang di GitHub",
+      "vi": "892 sao trên GitHub",
+      "fr": "892 étoiles sur GitHub",
+      "es": "892 estrellas en GitHub",
+      "de": "892 Sterne auf GitHub"
+     },
+     "url": "https://github.com/saadkamal/opensky",
+     "src": "github.com",
+     "date": "2026-12-14",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    },
+    {
+     "id": "gh-1497409915",
+     "title": {
+      "zh-Hans": "icodehq/icode-dive",
+      "zh-Hant": "icodehq/icode-dive",
+      "en": "icodehq/icode-dive",
+      "ja": "icodehq/icode-dive",
+      "ko": "icodehq/icode-dive",
+      "ms": "icodehq/icode-dive",
+      "vi": "icodehq/icode-dive",
+      "fr": "icodehq/icode-dive",
+      "es": "icodehq/icode-dive",
+      "de": "icodehq/icode-dive"
+     },
+     "summary": {
+      "en": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code…",
+      "zh-Hans": "OpenAI Skydive的开源替代:语音第一,本地第一计算机使用控制带代理语音为克劳德代码,Codex,双子座CLI,Cursor,GitHub Copilot,Windsurf,Cline,Amp,Quen代码......",
+      "ja": "OpenAI Skydiveのオープンソースの代替:Claudeコード、Codex、Gemini CLI、Cursor、GitHub Copilot、Windsurf、Cline、Amp、Qwenコードのエージェントボイスで音声優先、ローカルファーストのコンピューター使用ハーネス...",
+      "ko": "오픈 소스 대안 OpenAI Skydive : Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code에 대한 에이전트 목소리와 현지 최초의 컴퓨터 사용 하네스 ...",
+      "ms": "Alternatif Open-source Open-source OpenAI Skydive: voice-first, lokal-pertama penggunaan komputer dengan suara agen untuk Kode Claude, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code...",
+      "vi": "Thay thế mã nguồn mở cho OpenAI Skydive: bộ khai thác máy tính đầu tiên, máy tính địa phương đầu tiên sử dụng với giọng nói đại diện cho Claude Code, Codex, Song Tử CLI, con trỏ, GitHub Cop, Windsurf, Cline, Amp, Qwen...",
+      "fr": "Open-source alternative à OpenAI Skydive : premier harnais d'utilisation de la voix, premier harnais d'utilisation d'ordinateur local avec voix d'agent pour Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code...",
+      "es": "alternativa de código abierto a OpenAI Skydive: arnés de uso de la voz primero, local-primer con voz de agente para Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code...",
+      "de": "Open-Source-Alternative zu OpenAI Skydive: Voice-First, Local-First Computer-Use-Geschirr mit Agent Voice für Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code...",
+      "zh-Hant": "OpenAI Skydive的開源替代:語音第一,本地第一計算機使用控制帶代理語音為克勞德程式碼,Codex,雙子座CLI,Cursor,GitHub Copilot,Windsurf,Cline,Amp,Quen程式碼......"
+     },
+     "fact": {
+      "zh-Hans": "GitHub 332 星",
+      "zh-Hant": "GitHub 332 星",
+      "en": "332 stars on GitHub",
+      "ja": "GitHub スター 332",
+      "ko": "GitHub 스타 332개",
+      "ms": "332 bintang di GitHub",
+      "vi": "332 sao trên GitHub",
+      "fr": "332 étoiles sur GitHub",
+      "es": "332 estrellas en GitHub",
+      "de": "332 Sterne auf GitHub"
+     },
+     "url": "https://github.com/icodehq/icode-dive",
+     "src": "github.com",
+     "date": "2026-12-15",
+     "rw": "",
+     "mt": [
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "ms",
+      "vi",
+      "fr",
+      "es",
+      "de"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-14",
    "path": "digest/2026-12-14/",
